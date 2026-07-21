@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Feishu Whiteboard Design Intent",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "style": { "type": "string", "default": "auto" },
+    "job": {
+      "type": "string",
+      "enum": [
+        "general-report", "stage-review", "project-plan", "management-update", "executive-decision",
+        "product-strategy", "recommendation", "focused-comparison", "technical-system", "workflow",
+        "agent-architecture", "operating-model", "research-analysis", "industry-report", "evidence-review",
+        "data-narrative", "operations-governance", "service-flow", "capability-map", "people-organization",
+        "innovation-vision", "launch-story", "transformation", "creative-strategy", "portfolio-review",
+        "risk-review", "board-update", "campaign-story", "culture-story", "creative-launch",
+        "change-communication"
+      ]
+    },
+    "audience": { "type": "string" },
+    "tone": { "type": "string" },
+    "density": { "enum": ["airy", "balanced", "compact"] },
+    "composition": { "type": "string" },
+    "signals": { "type": "array", "items": { "type": "string" }, "maxItems": 20 }
+  }
+}

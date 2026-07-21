@@ -1,37 +1,52 @@
 #!/usr/bin/env node
 
-import fs from 'node:fs';
-import path from 'node:path';
-import { fileURLToPath } from 'node:url';
-
-const here = path.dirname(fileURLToPath(import.meta.url));
-const skillDir = path.resolve(here, '..');
-const data = JSON.parse(fs.readFileSync(path.join(skillDir, 'assets', 'styles.json'), 'utf8'));
-const required = ['canvas', 'surface', 'surfaceAlt', 'ink', 'muted', 'line', 'primary', 'secondary', 'positive', 'warning'];
+import { readDesignSystem } from './design-system.mjs';
 
 function rgb(hex) {
   if (!/^#[0-9A-F]{6}$/i.test(hex)) throw new Error(`Invalid color: ${hex}`);
-  return [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16) / 255);
+  return [1, 3, 5].map((index) => parseInt(hex.slice(index, index + 2), 16) / 255);
 }
 
 function luminance(hex) {
-  return rgb(hex).map(v => v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4)
-    .reduce((sum, v, i) => sum + v * [0.2126, 0.7152, 0.0722][i], 0);
+  return rgb(hex).map((value) => value <= 0.03928 ? value / 12.92 : ((value + 0.055) / 1.055) ** 2.4)
+    .reduce((sum, value, index) => sum + value * [0.2126, 0.7152, 0.0722][index], 0);
 }
 
 function contrast(a, b) {
-  const [hi, lo] = [luminance(a), luminance(b)].sort((x, y) => y - x);
-  return (hi + 0.05) / (lo + 0.05);
+  const [high, low] = [luminance(a), luminance(b)].sort((x, y) => y - x);
+  return (high + 0.05) / (low + 0.05);
 }
 
-const names = Object.keys(data.styles);
-if (names.length !== 6) throw new Error(`Expected 6 curated styles, found ${names.length}`);
-for (const [slug, style] of Object.entries(data.styles)) {
-  for (const key of required) if (!style.palette[key]) throw new Error(`${slug}: missing ${key}`);
-  for (const value of Object.values(style.palette)) rgb(value);
-  if (contrast(style.palette.ink, style.palette.surface) < 7) throw new Error(`${slug}: weak primary text contrast`);
-  if (contrast(style.palette.muted, style.palette.surface) < 4.5) throw new Error(`${slug}: weak secondary text contrast`);
-  if (!style.geometry || style.motifs.length < 3 || !style.dataRule) throw new Error(`${slug}: incomplete design language`);
-}
-console.log(`ok: ${names.length} style systems have complete tokens and accessible text contrast`);
+const { foundations, components, catalog } = readDesignSystem();
+const styleEntries = Object.entries(catalog.styles);
+if (styleEntries.length !== 8) throw new Error(`Expected 8 design systems, found ${styleEntries.length}`);
+if (Object.keys(components.components).length < 14) throw new Error('Component grammar is incomplete');
+if (foundations.typography.roles.body.size < foundations.medium.minimumReadableBodyPx) throw new Error('Body type violates medium minimum');
 
+for (const [id, style] of styleEntries) {
+  for (const role of foundations.semanticColorRoles) {
+    if (!style.palette[role]) throw new Error(`${id}: missing semantic color ${role}`);
+    rgb(style.palette[role]);
+  }
+  if (contrast(style.palette.ink, style.palette.surface) < foundations.accessibility.minimumBodyContrast) {
+    throw new Error(`${id}: weak primary text contrast`);
+  }
+  if (contrast(style.palette.inkSecondary, style.palette.surface) < foundations.accessibility.minimumBodyContrast) {
+    throw new Error(`${id}: weak secondary text contrast`);
+  }
+  if (contrast(style.palette.brand, style.palette.canvas) < foundations.accessibility.minimumStructuralContrast) {
+    throw new Error(`${id}: brand structure is not distinguishable from canvas`);
+  }
+  if (style.dataViz.categorical.length < 6 || style.dataViz.sequential.length < 5) {
+    throw new Error(`${id}: incomplete data visualization palette`);
+  }
+  for (const value of [...style.dataViz.categorical, ...style.dataViz.sequential]) rgb(value);
+  if (style.dna.signature.length < 4 || Object.keys(style.components).length < 5 || style.avoid.length < 4) {
+    throw new Error(`${id}: incomplete style language`);
+  }
+  if (!style.composition.pageRhythm || !style.typography.scaleMultiplier || !style.geometry.radius) {
+    throw new Error(`${id}: missing composition, typography or geometry system`);
+  }
+}
+
+console.log(`ok: ${styleEntries.length} complete style systems, ${Object.keys(components.components).length} components, accessible semantic tokens`);

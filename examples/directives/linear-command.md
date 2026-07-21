@@ -1,40 +1,101 @@
-# Visual Design Directive
+# Feishu Whiteboard Design Directive
 
-This directive controls visual language only. Preserve the complete source meaning and let the native lark-whiteboard workflow choose the information architecture and rendering route.
+This is a visual design contract, not a content template. Preserve the complete source meaning. The native lark-whiteboard Skill owns information architecture, diagram topology, coordinates and Feishu production.
 
-## Direction
+## 1. Design selection
 
-- Style: **Linear Command** (linear-command)
+- System: **Linear Command** (linear-command)
+- Selection confidence: high
+- Selection evidence: job:technical-system, tone:technical
+- Communication job: technical-system
 - Audience: technical leadership
-- Tone: precise
+- Tone: technical
 - Density: compact
-- Composition bias: system-map
-- Geometry: precise grid, 4-6px radius, compact labels, strong alignment and explicit connectors
-- Motifs: command header; violet node index; thin dependency line; compact status strip
+- Composition request: system-map
 
-## Color roles
+## 2. Design DNA
 
-- Canvas: #F7F7F8
-- Surface: #FFFFFF
-- Alternate surface: #EFF0F7
-- Primary ink: #202124
-- Secondary text: #696B73
-- Rules and borders: #D7D8E0
-- Primary structure: #5E6AD2
-- Secondary structure: #3D45A5
-- Positive status: #16856B
-- Warning or unresolved status: #8A5A3B
+- Promise: Make system state, dependency and ownership immediately traceable.
+- Hierarchy: Precise grid, compact labels and explicit connectors.
+- Rhythm: Command-like, dense enough for systems, never visually noisy.
+- Signature motifs: command header; violet node index; thin dependency line; compact status strip
+- Grid: 12-column precise grid
+- Asymmetry: medium
+- Page rhythm: system header, topology, state and dependency close
+- Closing behavior: status or ownership strip aligned to the system grid
 
-Color semantics: Use violet consistently for active structure; semantic status colors appear only in status-bearing components.
+## 3. Color system
 
-## Composition requirements
+- canvas: #F7F7F8
+- surface: #FFFFFF
+- surfaceRaised: #FFFFFF
+- surfaceSubtle: #EFF0F7
+- ink: #202124
+- inkSecondary: #696B73
+- border: #D7D8E0
+- divider: #E5E6EB
+- brand: #5E6AD2
+- brandStrong: #3D45A5
+- brandSoft: #E8E9FF
+- info: #5363D5
+- success: #16856B
+- warning: #8A5A3B
+- danger: #B74245
+- highlight: #7D57C2
 
-- Build a coherent overview from 2-5 major regions; nest supporting detail instead of stacking every topic as a full-width row.
-- Use both horizontal and vertical space. Let content-rich regions span more area and short regions share a row.
-- Select visual grammar by meaning: metrics, trends, matrices, lanes, timelines, connected flows, tables or narrative fields.
-- Do not repeat one card pattern across the page. Do not create empty grid cells or narrow closing strips.
-- Preserve important information. Expand or recompose rather than shrinking type or deleting content.
+- Peer data: violet family.
+- Exceptions: status colors only in state-bearing components.
+- Categorical sequence: #5E6AD2, #7B61D1, #4C84D3, #2E9B80, #B7793E, #747780.
+- Sequential scale: #EFEFFF, #DADCFB, #B8BCEF, #8C94E1, #5E6AD2.
+- Labels: direct labels, compact but never below minimum size.
+- Never use color alone for status; pair it with direct text, shape or position.
 
-## Production requirements
+## 4. Typography and spacing
 
-Use native editable Feishu shapes and the lark-whiteboard route appropriate to the diagram. Apply solid colors only; no gradients, filters, blur or opacity. Keep body text at least 16px, wrap by meaning, and connect arrows to node boundaries. Render and inspect locally, write to Feishu, query the live board back, and correct overflow, clipping, overlap, weak alignment, unjustified whitespace and unbalanced page weight before delivery.
+- display: 43px / 53px, weight 700
+- pageTitle: 33px / 43px, weight 700
+- sectionTitle: 24px / 31px, weight 700
+- cardTitle: 19px / 26px, weight 700
+- body: 17px / 25px, weight 400
+- caption: 15px / 22px, weight 400
+- label: 14px / 20px, weight 600
+- metricXL: 45px / 53px, weight 700
+- metricL: 33px / 41px, weight 700
+
+- Outer margin: 48px; gutter: 16px; region gap: 20px.
+- Panel padding: 20px; internal gap: 12px; title/subtitle gap: 12px.
+- Target 4-8 major regions. Use 4 columns as a bias, not a forced grid.
+- Keep at least 16px from text to container edge and 12px from text to rules.
+- Wrap on semantic boundaries. Never shrink body text below 16px.
+
+## 5. Geometry and component language
+
+- Radius: 4px; border: 1px cool-gray; connector: 2px violet, orthogonal when useful.
+- Enclosure: structured; rule character: precise.
+- Candidate components (not mandatory modules):
+- **capability-map** — Show a system of abilities, layers or domains and their relationship. Variant: layered modules with compact technical labels. Use only when the source contains the required semantic structure.
+- **process-chain** — Show ordered transformation, handoff or value flow. Variant: indexed nodes and explicit boundary-connected arrows. Use only when the source contains the required semantic structure.
+- **status-board** — Scan several named objects by explicit state. Variant: console-like rows with fixed state column. Use only when the source contains the required semantic structure.
+- Choose visual grammar from meaning. Metrics require measurements, progress requires a denominator, trends require ordered observations, and a variance bridge requires a start, signed contributors and an end.
+
+## 6. Composition behavior
+
+- Build one coherent overview from content-shaped regions; do not convert every section into a full-width row.
+- Use both axes. Short modules share a row; dense modules receive more area; related evidence stays near the claim it supports.
+- Vary grammar by meaning: narrative field, metric, chart, table, matrix, lane, topology, sequence or evidence rail.
+- Do not create empty cells, stretched one-line bars, a narrow closing strip or a needlessly long canvas.
+- Preserve important information by recomposing, nesting or widening. Never delete evidence to satisfy a visual ratio.
+
+## 7. Style-specific prohibitions
+
+- soft lifestyle illustration
+- unattached arrows
+- ambiguous layer hierarchy
+- decorative gradients
+
+## 8. Feishu production and quality gate
+
+- Use native editable text and shapes. Use solid colors only; forbid gradient, filter, blur, opacity, mask, clipPath.
+- Attach directional connectors to node boundaries and preserve a clear reading path.
+- Render and inspect locally, write to Feishu, query the live board back, and inspect the exported image.
+- Reject text overflow, clipping, text on rules, accidental overlap, misaligned peers, unjustified whitespace, weak page closure, meaningless color variation and content loss.

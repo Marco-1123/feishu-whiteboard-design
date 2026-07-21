@@ -1,8 +1,9 @@
 {
-  "style": "apple-studio",
-  "density": "balanced",
+  "style": "auto",
+  "job": "executive-decision",
+  "audience": "executive committee",
+  "tone": "premium",
+  "density": "airy",
   "composition": "decision-overview",
-  "audience": "executive",
-  "tone": "formal"
+  "signals": ["single recommendation", "trade-offs", "few decisive metrics"]
 }
-

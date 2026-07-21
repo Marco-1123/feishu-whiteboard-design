@@ -1,0 +1,110 @@
+{
+  "version": 2,
+  "components": {
+    "title-block": {
+      "purpose": "Establish entry, context and reading promise.",
+      "anatomy": ["page title", "optional subtitle", "optional metadata line"],
+      "layout": "left aligned by default; subtitle sits below with the shared title-subtitle gap",
+      "limits": { "titleLines": 2, "subtitleLines": 2 },
+      "avoid": ["title inside a decorative card", "subtitle touching title", "three competing headlines"]
+    },
+    "statement-block": {
+      "purpose": "Make one source-supported conclusion or recommendation unmistakable.",
+      "anatomy": ["semantic label", "statement", "optional qualifier"],
+      "layout": "wide field with one anchor rail or outline; content vertically balanced",
+      "limits": { "statements": 1, "bodyLines": 3 },
+      "avoid": ["invented conclusion", "empty qualifier line", "full-saturation fill behind long text"]
+    },
+    "metric-card": {
+      "purpose": "Expose a measured result, target, delta or operating state.",
+      "anatomy": ["metric label", "value", "unit or comparison", "optional status"],
+      "layout": "value dominates; peer metrics share baseline, height and color semantics",
+      "limits": { "valueLines": 1, "supportLines": 2 },
+      "avoid": ["turning prose into a fake metric", "different colors for peer metrics without meaning"]
+    },
+    "progress-group": {
+      "purpose": "Compare completion or attainment against a common scale.",
+      "anatomy": ["label", "track", "fill", "direct value"],
+      "layout": "shared origin and scale; direct value aligned at the bar end or common right edge",
+      "limits": { "items": [2, 6] },
+      "avoid": ["progress bars for values without a denominator", "mixed scales without annotation"]
+    },
+    "trend-chart": {
+      "purpose": "Show change over an ordered interval.",
+      "anatomy": ["time axis", "series", "direct labels", "optional target line"],
+      "layout": "plot receives more area than legend or decoration",
+      "limits": { "series": [1, 3], "pointsPerSeries": [3, 12] },
+      "avoid": ["invented intermediate points", "decorative curves without data", "undifferentiated series"]
+    },
+    "status-board": {
+      "purpose": "Scan several named objects by explicit state.",
+      "anatomy": ["object", "state label", "short reason", "optional owner"],
+      "layout": "repeat a compact state-bearing row or tile; state stays in a stable position",
+      "limits": { "items": [3, 8] },
+      "avoid": ["color-only state", "mixing status and category colors"]
+    },
+    "comparison-matrix": {
+      "purpose": "Compare alternatives across shared criteria.",
+      "anatomy": ["alternatives", "criteria", "evidence", "optional recommendation"],
+      "layout": "criteria form a common axis; recommendation emphasis does not obscure comparison",
+      "limits": { "alternatives": [2, 5], "criteria": [2, 6] },
+      "avoid": ["parallel prose with no shared dimensions", "highlighting every row"]
+    },
+    "process-chain": {
+      "purpose": "Show ordered transformation, handoff or value flow.",
+      "anatomy": ["stages", "boundary connectors", "optional inputs and outputs"],
+      "layout": "nodes are sized by content within a common stage family; arrows touch boundaries",
+      "limits": { "stages": [3, 7] },
+      "avoid": ["floating arrows", "equal boxes for radically different content", "connectors as decoration"]
+    },
+    "swimlane": {
+      "purpose": "Show responsibility and cross-role handoff.",
+      "anatomy": ["lane owners", "ordered actions", "handoffs", "decision points"],
+      "layout": "owner labels form one axis and time or flow forms the other",
+      "limits": { "lanes": [2, 5], "steps": [3, 10] },
+      "avoid": ["lanes without owners", "crossing connectors when routing can be simplified"]
+    },
+    "roadmap": {
+      "purpose": "Show phases, milestones and evolving focus over time.",
+      "anatomy": ["time periods", "phase goals", "milestones", "dependencies"],
+      "layout": "time is one stable axis; milestones align to their actual phase",
+      "limits": { "phases": [3, 6] },
+      "avoid": ["using a roadmap for unordered categories", "duplicating actions below the roadmap"]
+    },
+    "capability-map": {
+      "purpose": "Show a system of abilities, layers or domains and their relationship.",
+      "anatomy": ["domains", "capabilities", "layers or dependencies", "optional maturity"],
+      "layout": "group by stable domain or layer; use enclosure and alignment before connectors",
+      "limits": { "domains": [2, 6], "capabilities": [4, 20] },
+      "avoid": ["one identical card per capability", "fake hierarchy"]
+    },
+    "evidence-table": {
+      "purpose": "Preserve dense factual comparison, source or audit detail.",
+      "anatomy": ["row key", "facts", "optional source", "optional implication"],
+      "layout": "tabular baselines and restrained rules; numeric columns align consistently",
+      "limits": { "rows": [2, 8], "columns": [2, 6] },
+      "avoid": ["card-per-cell", "center aligned paragraphs", "decorative row colors"]
+    },
+    "variance-bridge": {
+      "purpose": "Explain how a start value changes into an end value.",
+      "anatomy": ["start", "signed contributors", "running baseline", "end"],
+      "layout": "bar position and height encode magnitude; labels sit outside bars when contrast is weak",
+      "limits": { "contributors": [2, 6] },
+      "avoid": ["equal-height boxes", "a sequence of numbers without a running baseline"]
+    },
+    "risk-register": {
+      "purpose": "Expose sourced uncertainty, impact and response.",
+      "anatomy": ["risk", "impact or likelihood", "response", "optional owner"],
+      "layout": "severity is explicit through label plus position or scale; not color alone",
+      "limits": { "items": [1, 6] },
+      "avoid": ["generating a risk region when no risk exists", "warning color for ordinary notes"]
+    },
+    "action-plan": {
+      "purpose": "Turn a decision into owned next steps.",
+      "anatomy": ["action", "owner", "time", "success signal"],
+      "layout": "compact rows, checkpoints or phase-linked actions; no empty metadata placeholders",
+      "limits": { "items": [1, 8] },
+      "avoid": ["repeating actions already clear in a roadmap", "generic verbs with no object"]
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "style": "auto",
+  "job": "operations-governance",
+  "audience": "operations team",
+  "tone": "operational",
+  "density": "compact",
+  "composition": "operating-dashboard",
+  "signals": ["status", "service level", "ownership", "exceptions"]
+}

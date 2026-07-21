@@ -1,8 +1,9 @@
 {
-  "style": "linear-command",
+  "style": "auto",
+  "job": "technical-system",
+  "audience": "technical leadership",
+  "tone": "technical",
   "density": "compact",
   "composition": "system-map",
-  "audience": "technical leadership",
-  "tone": "precise"
+  "signals": ["architecture", "dependencies", "states", "handoffs"]
 }
-

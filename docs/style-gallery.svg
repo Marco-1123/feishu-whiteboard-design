@@ -1,67 +1,237 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1120">
-  <rect width="1800" height="1120" fill="#F3F4F6"/>
-  <text x="70" y="72" font-size="40" font-weight="700" fill="#1F2329">Feishu Whiteboard Design Director</text>
-  <text x="70" y="108" font-size="20" fill="#646A73">Six curated visual systems · style controls expression, native whiteboard controls content</text>
-
-  <g transform="translate(70 150)">
-    <rect width="520" height="420" rx="8" fill="#F5F7FA" stroke="#D9E1F2" stroke-width="2"/>
-    <rect x="28" y="28" width="464" height="86" rx="6" fill="#FFFFFF" stroke="#D9E1F2"/><rect x="28" y="28" width="8" height="86" rx="4" fill="#3370FF"/>
-    <text x="52" y="58" font-size="16" font-weight="700" fill="#3370FF">FEISHU BLUE</text><text x="52" y="91" font-size="22" font-weight="700" fill="#1F2329">阶段结果清晰，行动进入闭环</text>
-    <rect x="28" y="140" width="140" height="106" rx="6" fill="#FFFFFF" stroke="#D9E1F2"/><text x="48" y="174" font-size="15" fill="#646A73">目标进度</text><text x="48" y="218" font-size="34" font-weight="700" fill="#3370FF">78%</text>
-    <rect x="184" y="140" width="308" height="106" rx="6" fill="#EEF3FF"/><text x="206" y="176" font-size="18" font-weight="700" fill="#1F2329">统一口径 → 稳定复用</text><text x="206" y="208" font-size="15" fill="#646A73">蓝白工作汇报默认风格</text>
-    <line x1="48" y1="300" x2="466" y2="300" stroke="#D9E1F2" stroke-width="2"/><circle cx="88" cy="300" r="12" fill="#3370FF"/><circle cx="254" cy="300" r="12" fill="#3370FF"/><circle cx="420" cy="300" r="12" fill="#0F8F6F"/>
-    <text x="48" y="346" font-size="17" font-weight="700" fill="#1F2329">正式 · 清晰 · 通用</text><text x="48" y="376" font-size="15" fill="#646A73">复盘、规划、经营汇报</text>
-  </g>
-
-  <g transform="translate(640 150)">
-    <rect width="520" height="420" rx="8" fill="#F5F5F7" stroke="#D2D2D7" stroke-width="2"/>
-    <text x="32" y="58" font-size="16" font-weight="700" fill="#0071E3">APPLE STUDIO</text><text x="32" y="104" font-size="29" font-weight="700" fill="#1D1D1F">少而准确的决策表达</text><text x="32" y="136" font-size="16" fill="#6E6E73">空间、层级和单一强调色建立质感</text>
-    <rect x="32" y="170" width="456" height="112" rx="8" fill="#FFFFFF" stroke="#D2D2D7"/><text x="56" y="206" font-size="15" font-weight="700" fill="#0071E3">RECOMMENDATION</text><text x="56" y="246" font-size="22" font-weight="700" fill="#1D1D1F">方案 A 作为长期底座</text>
-    <rect x="32" y="306" width="218" height="72" rx="8" fill="#FFFFFF" stroke="#D2D2D7"/><text x="52" y="337" font-size="15" fill="#6E6E73">稳定性</text><text x="188" y="337" font-size="20" font-weight="700" fill="#1D1D1F">强</text>
-    <rect x="270" y="306" width="218" height="72" rx="8" fill="#EAF3FC"/><text x="290" y="337" font-size="15" fill="#6E6E73">长期价值</text><text x="426" y="337" font-size="20" font-weight="700" fill="#0071E3">高</text>
-  </g>
-
-  <g transform="translate(1210 150)">
-    <rect width="520" height="420" rx="6" fill="#F7F7F8" stroke="#D7D8E0" stroke-width="2"/>
-    <rect x="28" y="28" width="464" height="54" rx="4" fill="#202124"/><text x="48" y="62" font-size="17" font-weight="700" fill="#FFFFFF">LINEAR COMMAND · SYSTEM MAP</text>
-    <rect x="28" y="108" width="128" height="88" rx="5" fill="#EFF0F7" stroke="#D7D8E0"/><text x="46" y="140" font-size="16" font-weight="700" fill="#202124">01 INPUT</text><text x="46" y="170" font-size="14" fill="#696B73">context</text>
-    <line x1="156" y1="152" x2="196" y2="152" stroke="#5E6AD2" stroke-width="3"/>
-    <rect x="196" y="108" width="128" height="88" rx="5" fill="#EEF0FF" stroke="#5E6AD2"/><text x="214" y="140" font-size="16" font-weight="700" fill="#202124">02 ROUTE</text><text x="214" y="170" font-size="14" fill="#696B73">intent</text>
-    <line x1="324" y1="152" x2="364" y2="152" stroke="#5E6AD2" stroke-width="3"/>
-    <rect x="364" y="108" width="128" height="88" rx="5" fill="#EFF0F7" stroke="#D7D8E0"/><text x="382" y="140" font-size="16" font-weight="700" fill="#202124">03 ACT</text><text x="382" y="170" font-size="14" fill="#696B73">output</text>
-    <text x="28" y="246" font-size="18" font-weight="700" fill="#202124">Operating status</text>
-    <rect x="28" y="270" width="464" height="42" rx="4" fill="#FFFFFF" stroke="#D7D8E0"/><circle cx="50" cy="291" r="6" fill="#16856B"/><text x="68" y="297" font-size="15" fill="#202124">All production routes stable</text>
-    <rect x="28" y="326" width="220" height="54" rx="4" fill="#FFFFFF" stroke="#D7D8E0"/><text x="48" y="358" font-size="15" fill="#696B73">Latency</text><text x="190" y="358" font-size="18" font-weight="700" fill="#5E6AD2">30s</text>
-    <rect x="272" y="326" width="220" height="54" rx="4" fill="#FFFFFF" stroke="#D7D8E0"/><text x="292" y="358" font-size="15" fill="#696B73">Coverage</text><text x="430" y="358" font-size="18" font-weight="700" fill="#5E6AD2">5/5</text>
-  </g>
-
-  <g transform="translate(70 620)">
-    <rect width="520" height="420" rx="2" fill="#F7F3EA" stroke="#C9D2DA" stroke-width="2"/>
-    <text x="28" y="52" font-size="15" font-weight="700" fill="#245B8A">01 / EDITORIAL DATA</text><text x="28" y="94" font-size="28" font-weight="700" fill="#17212B">从证据到判断</text>
-    <line x1="28" y1="116" x2="492" y2="116" stroke="#245B8A" stroke-width="3"/>
-    <text x="28" y="154" font-size="16" fill="#65717C">连续四周</text><text x="182" y="154" font-size="16" fill="#65717C">每周节省</text><text x="350" y="154" font-size="16" fill="#65717C">异常外发</text>
-    <text x="28" y="198" font-size="30" font-weight="700" fill="#245B8A">稳定</text><text x="182" y="198" font-size="30" font-weight="700" fill="#245B8A">16h</text><text x="350" y="198" font-size="30" font-weight="700" fill="#245B8A">0</text>
-    <rect x="28" y="236" width="464" height="68" fill="#FFFCF6" stroke="#C9D2DA"/><text x="48" y="264" font-size="16" font-weight="700" fill="#17212B">关键变化</text><text x="48" y="289" font-size="15" fill="#65717C">入口扩展转向治理与复用</text>
-    <text x="28" y="346" font-size="17" font-weight="700" fill="#A35F32">待解决：跨团队指标口径仍需统一</text><line x1="28" y1="372" x2="492" y2="372" stroke="#C9D2DA"/>
-  </g>
-
-  <g transform="translate(640 620)">
-    <rect width="520" height="420" rx="8" fill="#F3F6F4" stroke="#CFDDD7" stroke-width="2"/>
-    <text x="30" y="54" font-size="16" font-weight="700" fill="#1F8C72">JADE OPERATIONS</text><text x="30" y="94" font-size="27" font-weight="700" fill="#1F2925">能力进入运营闭环</text>
-    <rect x="30" y="128" width="460" height="58" rx="6" fill="#1F8C72"/><text x="52" y="164" font-size="17" font-weight="700" fill="#FFFFFF">任务触发 · 查询 · 分析 · 复盘</text>
-    <rect x="30" y="206" width="216" height="76" rx="6" fill="#FFFFFF" stroke="#CFDDD7"/><text x="50" y="238" font-size="17" font-weight="700" fill="#1F2925">能力层</text><text x="50" y="264" font-size="14" fill="#66716C">五项生产 Skill</text>
-    <rect x="274" y="206" width="216" height="76" rx="6" fill="#E7F2EE"/><text x="294" y="238" font-size="17" font-weight="700" fill="#1F2925">知识层</text><text x="294" y="264" font-size="14" fill="#66716C">口径与案例</text>
-    <circle cx="86" cy="340" r="18" fill="#1F8C72"/><line x1="104" y1="340" x2="212" y2="340" stroke="#356D61" stroke-width="3"/><circle cx="230" cy="340" r="18" fill="#1F8C72"/><line x1="248" y1="340" x2="356" y2="340" stroke="#356D61" stroke-width="3"/><circle cx="374" cy="340" r="18" fill="#16856B"/>
-    <text x="30" y="388" font-size="16" font-weight="700" fill="#1F2925">统一口径 → 固定复盘 → 团队复用</text>
-  </g>
-
-  <g transform="translate(1210 620)">
-    <rect width="520" height="420" rx="4" fill="#F7F4EC" stroke="#C9D1EA" stroke-width="2"/>
-    <rect x="0" y="0" width="520" height="94" rx="4" fill="#315EFB"/><text x="30" y="42" font-size="16" font-weight="700" fill="#FFFFFF">COBALT SIGNAL</text><text x="30" y="76" font-size="26" font-weight="700" fill="#FFFFFF">从能用到可复制</text>
-    <text x="30" y="142" font-size="58" font-weight="700" fill="#315EFB">03</text><text x="128" y="128" font-size="18" font-weight="700" fill="#181B25">高价值专项</text><text x="128" y="154" font-size="15" fill="#646A78">验证端到端闭环</text>
-    <rect x="30" y="190" width="220" height="78" rx="4" fill="#E8EDFF"/><text x="50" y="224" font-size="17" font-weight="700" fill="#181B25">统一指标</text><text x="50" y="250" font-size="14" fill="#646A78">跨团队可比较</text>
-    <rect x="270" y="190" width="220" height="78" rx="4" fill="#FFFFFF" stroke="#C9D1EA"/><text x="290" y="224" font-size="17" font-weight="700" fill="#181B25">双周复盘</text><text x="290" y="250" font-size="14" fill="#646A78">案例持续更新</text>
-    <rect x="30" y="292" width="460" height="60" rx="4" fill="#193BA8"/><text x="50" y="329" font-size="17" font-weight="700" fill="#FFFFFF">稳定能力 → 团队基础设施</text>
-    <rect x="30" y="372" width="160" height="24" rx="2" fill="#C4513D"/><text x="202" y="390" font-size="14" fill="#646A78">只标记明确例外</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="2160" height="1220" viewBox="0 0 2160 1220">
+<rect width="2160" height="1220" fill="#EEF1F5"/>
+<text x="64" y="72" font-size="40" font-weight="700" fill="#1F2329">Feishu Whiteboard Design Systems</text>
+<text x="64" y="108" font-size="18" fill="#646A73">Eight complete visual languages: foundations, semantic color, components, data visualization and composition</text>
+<g transform="translate(64 150)">
+<rect width="487" height="480" rx="6" fill="#F5F7FA" stroke="#D9E1F2" stroke-width="2"/>
+<rect x="24" y="24" width="439" height="72" rx="6" fill="#FFFFFF" stroke="#D9E1F2"/>
+<rect x="24" y="24" width="8" height="72" rx="4" fill="#3370FF"/>
+<text x="48" y="52" font-size="13" font-weight="700" fill="#3370FF">WORK-PLATFORM</text>
+<text x="48" y="82" font-size="24" font-weight="700" fill="#1F2329">Feishu Blue</text>
+<text x="24" y="125" font-size="14" fill="#646A73"><tspan x="24" dy="0">Fast comprehension in a familiar Feishu work context.</tspan></text>
+<rect x="24" y="154" width="128" height="116" rx="6" fill="#FFFFFF" stroke="#D9E1F2"/>
+<text x="40" y="180" font-size="14" fill="#646A73">KEY SIGNAL</text>
+<text x="40" y="226" font-size="40" font-weight="700" fill="#3370FF">78%</text>
+<text x="40" y="252" font-size="13" fill="#646A73">target progress</text>
+<rect x="166" y="154" width="297" height="116" rx="6" fill="#EEF3FF" stroke="#D9E1F2"/>
+<text x="184" y="183" font-size="16" font-weight="650" fill="#1F2329">Design rhythm</text>
+<text x="184" y="207" font-size="13" fill="#646A73"><tspan x="184" dy="0">Regular, aligned and operationally</tspan><tspan x="184" dy="16">calm.</tspan></text>
+<line x1="184" y1="238" x2="443" y2="238" stroke="#E5EAF2" stroke-width="2"/>
+<circle cx="200" cy="238" r="7" fill="#3370FF"/><circle cx="421" cy="238" r="7" fill="#0F8F6F"/>
+<rect x="24" y="288" width="439" height="104" rx="6" fill="#FFFFFF" stroke="#D9E1F2"/>
+<text x="40" y="316" font-size="15" font-weight="650" fill="#1F2329">Semantic palette</text>
+<rect x="40" y="336" width="38" height="30" rx="4" fill="#3370FF"/>
+<rect x="90" y="336" width="38" height="30" rx="4" fill="#1456D9"/>
+<rect x="140" y="336" width="38" height="30" rx="4" fill="#2B6DEB"/>
+<rect x="190" y="336" width="38" height="30" rx="4" fill="#0F8F6F"/>
+<rect x="240" y="336" width="38" height="30" rx="4" fill="#9A5B13"/>
+<rect x="290" y="336" width="38" height="30" rx="4" fill="#C43A31"/>
+<rect x="340" y="336" width="38" height="30" rx="4" fill="#7356BF"/>
+<text x="40" y="382" font-size="12" fill="#646A73">structure · information · status · exception</text>
+<rect x="24" y="410" width="439" height="42" rx="6" fill="#DCE7FF"/>
+<text x="40" y="436" font-size="13" font-weight="650" fill="#1456D9">review-dashboard  ·  stage-report</text>
+</g>
+<g transform="translate(579 150)">
+<rect width="487" height="480" rx="8" fill="#F5F5F7" stroke="#D2D2D7" stroke-width="2"/>
+<rect x="24" y="24" width="439" height="72" rx="8" fill="#FFFFFF" stroke="#D2D2D7"/>
+<rect x="24" y="24" width="8" height="72" rx="4" fill="#0071E3"/>
+<text x="48" y="52" font-size="13" font-weight="700" fill="#0071E3">PREMIUM-MINIMAL</text>
+<text x="48" y="82" font-size="27" font-weight="700" fill="#1D1D1F">Apple Studio</text>
+<text x="24" y="125" font-size="14" fill="#6E6E73"><tspan x="24" dy="0">Make a small number of important decisions feel</tspan><tspan x="24" dy="17">inevitable and precise.</tspan></text>
+<rect x="24" y="154" width="128" height="116" rx="8" fill="#FFFFFF" stroke="#D2D2D7"/>
+<text x="40" y="180" font-size="14" fill="#6E6E73">KEY SIGNAL</text>
+<text x="40" y="226" font-size="40" font-weight="700" fill="#0071E3">78%</text>
+<text x="40" y="252" font-size="13" fill="#6E6E73">target progress</text>
+<rect x="166" y="154" width="297" height="116" rx="8" fill="#F0F3F7" stroke="#D2D2D7"/>
+<text x="184" y="183" font-size="16" font-weight="650" fill="#1D1D1F">Design rhythm</text>
+<text x="184" y="207" font-size="13" fill="#6E6E73"><tspan x="184" dy="0">Calm fields, decisive pauses and</tspan><tspan x="184" dy="16">one controlled accent.</tspan></text>
+<line x1="184" y1="238" x2="443" y2="238" stroke="#E5E5EA" stroke-width="2"/>
+<circle cx="200" cy="238" r="7" fill="#0071E3"/><circle cx="421" cy="238" r="7" fill="#18836D"/>
+<rect x="24" y="288" width="439" height="104" rx="8" fill="#FFFFFF" stroke="#D2D2D7"/>
+<text x="40" y="316" font-size="15" font-weight="650" fill="#1D1D1F">Semantic palette</text>
+<rect x="40" y="336" width="38" height="30" rx="4" fill="#0071E3"/>
+<rect x="90" y="336" width="38" height="30" rx="4" fill="#0058B0"/>
+<rect x="140" y="336" width="38" height="30" rx="4" fill="#2B78C5"/>
+<rect x="190" y="336" width="38" height="30" rx="4" fill="#18836D"/>
+<rect x="240" y="336" width="38" height="30" rx="4" fill="#8A5B20"/>
+<rect x="290" y="336" width="38" height="30" rx="4" fill="#B53A3A"/>
+<rect x="340" y="336" width="38" height="30" rx="4" fill="#6E5DB7"/>
+<text x="40" y="382" font-size="12" fill="#6E6E73">structure · information · status · exception</text>
+<rect x="24" y="410" width="439" height="42" rx="8" fill="#E4F1FF"/>
+<text x="40" y="436" font-size="13" font-weight="650" fill="#0058B0">executive-decision  ·  recommendation-board</text>
+</g>
+<g transform="translate(1094 150)">
+<rect width="487" height="480" rx="4" fill="#F7F7F8" stroke="#D7D8E0" stroke-width="2"/>
+<rect x="24" y="24" width="439" height="72" rx="4" fill="#FFFFFF" stroke="#D7D8E0"/>
+<rect x="24" y="24" width="8" height="72" rx="4" fill="#5E6AD2"/>
+<text x="48" y="52" font-size="13" font-weight="700" fill="#5E6AD2">TECHNICAL-SYSTEM</text>
+<text x="48" y="82" font-size="24" font-weight="700" fill="#202124">Linear Command</text>
+<text x="24" y="125" font-size="14" fill="#696B73"><tspan x="24" dy="0">Make system state, dependency and ownership immediately</tspan><tspan x="24" dy="17">traceable.</tspan></text>
+<rect x="24" y="154" width="128" height="116" rx="4" fill="#FFFFFF" stroke="#D7D8E0"/>
+<text x="40" y="180" font-size="14" fill="#696B73">KEY SIGNAL</text>
+<text x="40" y="226" font-size="40" font-weight="700" fill="#5E6AD2">78%</text>
+<text x="40" y="252" font-size="13" fill="#696B73">target progress</text>
+<rect x="166" y="154" width="297" height="116" rx="4" fill="#EFF0F7" stroke="#D7D8E0"/>
+<text x="184" y="183" font-size="16" font-weight="650" fill="#202124">Design rhythm</text>
+<text x="184" y="207" font-size="13" fill="#696B73"><tspan x="184" dy="0">Command-like, dense enough for</tspan><tspan x="184" dy="16">systems, never visually noisy.</tspan></text>
+<line x1="184" y1="238" x2="443" y2="238" stroke="#E5E6EB" stroke-width="2"/>
+<circle cx="200" cy="238" r="7" fill="#5E6AD2"/><circle cx="421" cy="238" r="7" fill="#16856B"/>
+<rect x="24" y="288" width="439" height="104" rx="4" fill="#FFFFFF" stroke="#D7D8E0"/>
+<text x="40" y="316" font-size="15" font-weight="650" fill="#202124">Semantic palette</text>
+<rect x="40" y="336" width="38" height="30" rx="4" fill="#5E6AD2"/>
+<rect x="90" y="336" width="38" height="30" rx="4" fill="#3D45A5"/>
+<rect x="140" y="336" width="38" height="30" rx="4" fill="#5363D5"/>
+<rect x="190" y="336" width="38" height="30" rx="4" fill="#16856B"/>
+<rect x="240" y="336" width="38" height="30" rx="4" fill="#8A5A3B"/>
+<rect x="290" y="336" width="38" height="30" rx="4" fill="#B74245"/>
+<rect x="340" y="336" width="38" height="30" rx="4" fill="#7D57C2"/>
+<text x="40" y="382" font-size="12" fill="#696B73">structure · information · status · exception</text>
+<rect x="24" y="410" width="439" height="42" rx="4" fill="#E8E9FF"/>
+<text x="40" y="436" font-size="13" font-weight="650" fill="#3D45A5">system-map  ·  workflow</text>
+</g>
+<g transform="translate(1609 150)">
+<rect width="487" height="480" rx="2" fill="#F7F3EA" stroke="#C9D2DA" stroke-width="2"/>
+<rect x="24" y="24" width="439" height="72" rx="2" fill="#FFFCF6" stroke="#C9D2DA"/>
+<rect x="24" y="24" width="8" height="72" rx="4" fill="#245B8A"/>
+<text x="48" y="52" font-size="13" font-weight="700" fill="#245B8A">RESEARCH-EDITORIAL</text>
+<text x="48" y="82" font-size="24" font-weight="700" fill="#17212B">Editorial Data</text>
+<text x="24" y="125" font-size="14" fill="#65717C"><tspan x="24" dy="0">Let evidence accumulate into a clear editorial argument.</tspan></text>
+<rect x="24" y="154" width="128" height="116" rx="2" fill="#FFFCF6" stroke="#C9D2DA"/>
+<text x="40" y="180" font-size="14" fill="#65717C">KEY SIGNAL</text>
+<text x="40" y="226" font-size="40" font-weight="700" fill="#245B8A">78%</text>
+<text x="40" y="252" font-size="13" fill="#65717C">target progress</text>
+<rect x="166" y="154" width="297" height="116" rx="2" fill="#E9EEF3" stroke="#C9D2DA"/>
+<text x="184" y="183" font-size="16" font-weight="650" fill="#17212B">Design rhythm</text>
+<text x="184" y="207" font-size="13" fill="#65717C"><tspan x="184" dy="0">Columnar, evidence-rich and</tspan><tspan x="184" dy="16">intentionally paced.</tspan></text>
+<line x1="184" y1="238" x2="443" y2="238" stroke="#D9E0E5" stroke-width="2"/>
+<circle cx="200" cy="238" r="7" fill="#245B8A"/><circle cx="421" cy="238" r="7" fill="#387866"/>
+<rect x="24" y="288" width="439" height="104" rx="2" fill="#FFFCF6" stroke="#C9D2DA"/>
+<text x="40" y="316" font-size="15" font-weight="650" fill="#17212B">Semantic palette</text>
+<rect x="40" y="336" width="38" height="30" rx="4" fill="#245B8A"/>
+<rect x="90" y="336" width="38" height="30" rx="4" fill="#173F63"/>
+<rect x="140" y="336" width="38" height="30" rx="4" fill="#326D9D"/>
+<rect x="190" y="336" width="38" height="30" rx="4" fill="#387866"/>
+<rect x="240" y="336" width="38" height="30" rx="4" fill="#A35F32"/>
+<rect x="290" y="336" width="38" height="30" rx="4" fill="#A63D3D"/>
+<rect x="340" y="336" width="38" height="30" rx="4" fill="#725A9C"/>
+<text x="40" y="382" font-size="12" fill="#65717C">structure · information · status · exception</text>
+<rect x="24" y="410" width="439" height="42" rx="2" fill="#DDE8F1"/>
+<text x="40" y="436" font-size="13" font-weight="650" fill="#173F63">editorial-dashboard  ·  research-landscape</text>
+</g>
+<g transform="translate(64 658)">
+<rect width="487" height="480" rx="6" fill="#F3F6F4" stroke="#CFDDD7" stroke-width="2"/>
+<rect x="24" y="24" width="439" height="72" rx="6" fill="#FFFFFF" stroke="#CFDDD7"/>
+<rect x="24" y="24" width="8" height="72" rx="4" fill="#1F8C72"/>
+<text x="48" y="52" font-size="13" font-weight="700" fill="#1F8C72">OPERATIONAL-SYSTEM</text>
+<text x="48" y="82" font-size="24" font-weight="700" fill="#1F2925">Jade Operations</text>
+<text x="24" y="125" font-size="14" fill="#66716C"><tspan x="24" dy="0">Turn complex operating responsibilities into a calm,</tspan><tspan x="24" dy="17">reusable system.</tspan></text>
+<rect x="24" y="154" width="128" height="116" rx="6" fill="#FFFFFF" stroke="#CFDDD7"/>
+<text x="40" y="180" font-size="14" fill="#66716C">KEY SIGNAL</text>
+<text x="40" y="226" font-size="40" font-weight="700" fill="#1F8C72">78%</text>
+<text x="40" y="252" font-size="13" fill="#66716C">target progress</text>
+<rect x="166" y="154" width="297" height="116" rx="6" fill="#E7F2EE" stroke="#CFDDD7"/>
+<text x="184" y="183" font-size="16" font-weight="650" fill="#1F2925">Design rhythm</text>
+<text x="184" y="207" font-size="13" fill="#66716C"><tspan x="184" dy="0">Steady, modular and process-aware.</tspan></text>
+<line x1="184" y1="238" x2="443" y2="238" stroke="#DFE8E4" stroke-width="2"/>
+<circle cx="200" cy="238" r="7" fill="#1F8C72"/><circle cx="421" cy="238" r="7" fill="#167A5F"/>
+<rect x="24" y="288" width="439" height="104" rx="6" fill="#FFFFFF" stroke="#CFDDD7"/>
+<text x="40" y="316" font-size="15" font-weight="650" fill="#1F2925">Semantic palette</text>
+<rect x="40" y="336" width="38" height="30" rx="4" fill="#1F8C72"/>
+<rect x="90" y="336" width="38" height="30" rx="4" fill="#356D61"/>
+<rect x="140" y="336" width="38" height="30" rx="4" fill="#347C8B"/>
+<rect x="190" y="336" width="38" height="30" rx="4" fill="#167A5F"/>
+<rect x="240" y="336" width="38" height="30" rx="4" fill="#9A6238"/>
+<rect x="290" y="336" width="38" height="30" rx="4" fill="#B44343"/>
+<rect x="340" y="336" width="38" height="30" rx="4" fill="#5D65B3"/>
+<text x="40" y="382" font-size="12" fill="#66716C">structure · information · status · exception</text>
+<rect x="24" y="410" width="439" height="42" rx="6" fill="#DDF1EA"/>
+<text x="40" y="436" font-size="13" font-weight="650" fill="#356D61">operating-model  ·  service-blueprint</text>
+</g>
+<g transform="translate(579 658)">
+<rect width="487" height="480" rx="3" fill="#F7F4EC" stroke="#C9D1EA" stroke-width="2"/>
+<rect x="24" y="24" width="439" height="72" rx="3" fill="#FFFFFF" stroke="#C9D1EA"/>
+<rect x="24" y="24" width="8" height="72" rx="4" fill="#315EFB"/>
+<text x="48" y="52" font-size="13" font-weight="700" fill="#315EFB">BOLD-STRATEGY</text>
+<text x="48" y="82" font-size="27" font-weight="700" fill="#181B25">Cobalt Signal</text>
+<text x="24" y="125" font-size="14" fill="#646A78"><tspan x="24" dy="0">Create controlled visual energy around a strategic</tspan><tspan x="24" dy="17">shift.</tspan></text>
+<rect x="24" y="154" width="128" height="116" rx="3" fill="#FFFFFF" stroke="#C9D1EA"/>
+<text x="40" y="180" font-size="14" fill="#646A78">KEY SIGNAL</text>
+<text x="40" y="226" font-size="40" font-weight="700" fill="#315EFB">78%</text>
+<text x="40" y="252" font-size="13" fill="#646A78">target progress</text>
+<rect x="166" y="154" width="297" height="116" rx="3" fill="#E8EDFF" stroke="#C9D1EA"/>
+<text x="184" y="183" font-size="16" font-weight="650" fill="#181B25">Design rhythm</text>
+<text x="184" y="207" font-size="13" fill="#646A78"><tspan x="184" dy="0">Confident asymmetry with clear</tspan><tspan x="184" dy="16">structural counterweights.</tspan></text>
+<line x1="184" y1="238" x2="443" y2="238" stroke="#DDE2F1" stroke-width="2"/>
+<circle cx="200" cy="238" r="7" fill="#315EFB"/><circle cx="421" cy="238" r="7" fill="#16836C"/>
+<rect x="24" y="288" width="439" height="104" rx="3" fill="#FFFFFF" stroke="#C9D1EA"/>
+<text x="40" y="316" font-size="15" font-weight="650" fill="#181B25">Semantic palette</text>
+<rect x="40" y="336" width="38" height="30" rx="4" fill="#315EFB"/>
+<rect x="90" y="336" width="38" height="30" rx="4" fill="#193BA8"/>
+<rect x="140" y="336" width="38" height="30" rx="4" fill="#3E6BE8"/>
+<rect x="190" y="336" width="38" height="30" rx="4" fill="#16836C"/>
+<rect x="240" y="336" width="38" height="30" rx="4" fill="#9C641F"/>
+<rect x="290" y="336" width="38" height="30" rx="4" fill="#C4513D"/>
+<rect x="340" y="336" width="38" height="30" rx="4" fill="#7A4FC2"/>
+<text x="40" y="382" font-size="12" fill="#646A78">structure · information · status · exception</text>
+<rect x="24" y="410" width="439" height="42" rx="3" fill="#DDE5FF"/>
+<text x="40" y="436" font-size="13" font-weight="650" fill="#193BA8">transformation-story  ·  vision-board</text>
+</g>
+<g transform="translate(1094 658)">
+<rect width="487" height="480" rx="4" fill="#17181B" stroke="#454851" stroke-width="2"/>
+<rect x="24" y="24" width="439" height="72" rx="4" fill="#292B30" stroke="#454851"/>
+<rect x="24" y="24" width="8" height="72" rx="4" fill="#8B93FF"/>
+<text x="48" y="52" font-size="13" font-weight="700" fill="#8B93FF">DARK-EXECUTIVE</text>
+<text x="48" y="82" font-size="24" font-weight="700" fill="#F5F5F7">Graphite Boardroom</text>
+<text x="24" y="125" font-size="14" fill="#B8BBC4"><tspan x="24" dy="0">Concentrate attention on consequential signals in a</tspan><tspan x="24" dy="17">high-stakes review.</tspan></text>
+<rect x="24" y="154" width="128" height="116" rx="4" fill="#222327" stroke="#454851"/>
+<text x="40" y="180" font-size="14" fill="#B8BBC4">KEY SIGNAL</text>
+<text x="40" y="226" font-size="40" font-weight="700" fill="#8B93FF">78%</text>
+<text x="40" y="252" font-size="13" fill="#B8BBC4">target progress</text>
+<rect x="166" y="154" width="297" height="116" rx="4" fill="#30323A" stroke="#454851"/>
+<text x="184" y="183" font-size="16" font-weight="650" fill="#F5F5F7">Design rhythm</text>
+<text x="184" y="207" font-size="13" fill="#B8BBC4"><tspan x="184" dy="0">Compressed, deliberate and</tspan><tspan x="184" dy="16">cinematic without decoration.</tspan></text>
+<line x1="184" y1="238" x2="443" y2="238" stroke="#363941" stroke-width="2"/>
+<circle cx="200" cy="238" r="7" fill="#8B93FF"/><circle cx="421" cy="238" r="7" fill="#58B89A"/>
+<rect x="24" y="288" width="439" height="104" rx="4" fill="#222327" stroke="#454851"/>
+<text x="40" y="316" font-size="15" font-weight="650" fill="#F5F5F7">Semantic palette</text>
+<rect x="40" y="336" width="38" height="30" rx="4" fill="#8B93FF"/>
+<rect x="90" y="336" width="38" height="30" rx="4" fill="#B8BDFF"/>
+<rect x="140" y="336" width="38" height="30" rx="4" fill="#8CA5FF"/>
+<rect x="190" y="336" width="38" height="30" rx="4" fill="#58B89A"/>
+<rect x="240" y="336" width="38" height="30" rx="4" fill="#D7A65A"/>
+<rect x="290" y="336" width="38" height="30" rx="4" fill="#E27871"/>
+<rect x="340" y="336" width="38" height="30" rx="4" fill="#D3B7FF"/>
+<text x="40" y="382" font-size="12" fill="#B8BBC4">structure · information · status · exception</text>
+<rect x="24" y="410" width="439" height="42" rx="4" fill="#303557"/>
+<text x="40" y="436" font-size="13" font-weight="650" fill="#F5F5F7">board-update  ·  portfolio-dashboard</text>
+</g>
+<g transform="translate(1609 658)">
+<rect width="487" height="480" rx="4" fill="#FFF7F4" stroke="#E7CAC4" stroke-width="2"/>
+<rect x="24" y="24" width="439" height="72" rx="4" fill="#FFFFFF" stroke="#E7CAC4"/>
+<rect x="24" y="24" width="8" height="72" rx="4" fill="#E04B3F"/>
+<text x="48" y="52" font-size="13" font-weight="700" fill="#E04B3F">EXPRESSIVE-EDITORIAL</text>
+<text x="48" y="82" font-size="27" font-weight="700" fill="#251B1A">Signal Coral</text>
+<text x="24" y="125" font-size="14" fill="#6F625F"><tspan x="24" dy="0">Bring human energy and memorable emphasis to an internal</tspan><tspan x="24" dy="17">story without losing structure.</tspan></text>
+<rect x="24" y="154" width="128" height="116" rx="4" fill="#FFFFFF" stroke="#E7CAC4"/>
+<text x="40" y="180" font-size="14" fill="#6F625F">KEY SIGNAL</text>
+<text x="40" y="226" font-size="40" font-weight="700" fill="#E04B3F">78%</text>
+<text x="40" y="252" font-size="13" fill="#6F625F">target progress</text>
+<rect x="166" y="154" width="297" height="116" rx="4" fill="#FFE9E3" stroke="#E7CAC4"/>
+<text x="184" y="183" font-size="16" font-weight="650" fill="#251B1A">Design rhythm</text>
+<text x="184" y="207" font-size="13" fill="#6F625F"><tspan x="184" dy="0">Editorially playful, strongly</tspan><tspan x="184" dy="16">aligned and information-first.</tspan></text>
+<line x1="184" y1="238" x2="443" y2="238" stroke="#F0DCD7" stroke-width="2"/>
+<circle cx="200" cy="238" r="7" fill="#E04B3F"/><circle cx="421" cy="238" r="7" fill="#16806A"/>
+<rect x="24" y="288" width="439" height="104" rx="4" fill="#FFFFFF" stroke="#E7CAC4"/>
+<text x="40" y="316" font-size="15" font-weight="650" fill="#251B1A">Semantic palette</text>
+<rect x="40" y="336" width="38" height="30" rx="4" fill="#E04B3F"/>
+<rect x="90" y="336" width="38" height="30" rx="4" fill="#A72F2A"/>
+<rect x="140" y="336" width="38" height="30" rx="4" fill="#3D6FD9"/>
+<rect x="190" y="336" width="38" height="30" rx="4" fill="#16806A"/>
+<rect x="240" y="336" width="38" height="30" rx="4" fill="#A8610B"/>
+<rect x="290" y="336" width="38" height="30" rx="4" fill="#B92D38"/>
+<rect x="340" y="336" width="38" height="30" rx="4" fill="#7C5CE7"/>
+<text x="40" y="382" font-size="12" fill="#6F625F">structure · information · status · exception</text>
+<rect x="24" y="410" width="439" height="42" rx="4" fill="#FFE1DC"/>
+<text x="40" y="436" font-size="13" font-weight="650" fill="#A72F2A">change-story  ·  campaign-overview</text>
+</g>
 </svg>

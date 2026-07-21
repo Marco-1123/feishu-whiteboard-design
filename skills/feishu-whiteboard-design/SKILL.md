@@ -1,39 +1,50 @@
 ---
 name: feishu-whiteboard-design
 description: >
-  Direct the visual design of editable Feishu/Lark whiteboards, including automatic style selection,
-  restrained color systems, typography hierarchy, spacing, geometry and composition guidance. Use
-  together with the native lark-whiteboard Skill whenever a whiteboard, OnePage, infographic,
-  dashboard, process, comparison, roadmap or visual report should look polished and consistent.
-  This Skill does not summarize source material or draw the board itself; lark-whiteboard remains
-  responsible for content interpretation, diagram construction, Feishu writing and final inspection.
+  Create a complete visual design direction for editable Feishu/Lark whiteboards: automatically
+  select a design system, then define semantic color, typography, spacing, grid, geometry,
+  component language, data visualization, composition rhythm and visual quality gates. Use with the
+  native lark-whiteboard Skill for polished OnePages, reports, dashboards, processes, roadmaps,
+  comparisons, architecture maps and visual summaries. This Skill is the design director only; it
+  does not summarize source material, choose the factual narrative, draw SVG or write the board.
 ---
 
 # Feishu Whiteboard Design Director
 
-Act as the design director, then hand production to the native `lark-whiteboard` Skill. Never replace
-its content reasoning or rendering workflow.
+Produce a visual design contract, then hand the complete source and that contract to native
+`lark-whiteboard`. Style governs expression; source semantics govern structure.
 
 ## Workflow
 
-1. Read the complete source material without shortening it.
-2. Infer the audience, formality, information density and dominant visual relationship. Do not ask the
-   user to choose unless they explicitly want control.
-3. Read [style-library.md](references/style-library.md) and select one style. Default to
-   `feishu-blue` for ordinary work reports. Honour an explicitly named style.
-4. Create `design-intent.json` with only visual decisions:
+### 1. Diagnose the communication job
+
+Read the complete source. Infer:
+
+- dominant job: report/review, decision, technical system, research, operations, vision or story;
+- audience and formality;
+- evidence density and data types;
+- dominant relationships: comparison, time, flow, hierarchy, causality, status or spatial grouping.
+
+Do not summarize or reorganize the source in this Skill.
+
+### 2. Create a design intent
+
+Read [style-profiles.md](references/style-profiles.md). Choose automatically unless the user names a
+style. Use `auto` when confidence is uncertain; the selector has a safe work-report fallback.
 
 ```json
 {
-  "style": "feishu-blue",
+  "style": "auto",
+  "job": "stage-review",
+  "audience": "management",
+  "tone": "formal",
   "density": "balanced",
   "composition": "auto",
-  "audience": "management",
-  "tone": "formal"
+  "signals": ["阶段复盘", "指标", "下一阶段规划"]
 }
 ```
 
-5. Expand it into a deterministic visual directive:
+Validate the shape against `assets/design-intent.schema.json` conceptually, then run:
 
 ```bash
 node "$SKILL_DIR/scripts/build-design-directive.mjs" \
@@ -41,29 +52,52 @@ node "$SKILL_DIR/scripts/build-design-directive.mjs" \
   --output design-directive.md
 ```
 
-6. Read [native-whiteboard-handoff.md](references/native-whiteboard-handoff.md), then invoke the
-   native `lark-whiteboard` Skill with both the **complete source material** and
-   `design-directive.md`. The native Skill owns the narrative structure, diagram type, coordinates,
-   SVG/DSL/Mermaid route, writing and Feishu-side verification.
-7. Inspect the live Feishu board. Reject text overflow, clipping, accidental overlap, weak hierarchy,
-   unbalanced whitespace, repeated card grids or a needlessly long canvas. Correct through the native
-   whiteboard workflow without changing factual content.
+The output is a complete contract covering design DNA, semantic colors, typography, spacing, grid,
+geometry, candidate components, data visualization, composition and quality gates.
 
-## Boundaries
+### 3. Apply the system, not a template
 
-- Never summarize, drop, merge, rank or rewrite evidence merely to fit a design.
+Read only the references relevant to the task:
+
+- Always: [foundations.md](references/foundations.md) and [quality-standard.md](references/quality-standard.md).
+- Data or metrics: [data-visualization.md](references/data-visualization.md).
+- Complex mixed content: [composition-system.md](references/composition-system.md).
+- Diagram/component choice: [component-language.md](references/component-language.md).
+
+Candidate components in the directive are conditional. Use a metric only for a measured value, a
+trend only for ordered observations, a progress bar only with a denominator, and a variance bridge
+only with start, signed contributors and end. Never invent data to satisfy a visual idea.
+
+### 4. Hand production to native whiteboard
+
+Read [native-whiteboard-handoff.md](references/native-whiteboard-handoff.md). Pass exactly:
+
+1. the complete source material, unchanged and unabridged;
+2. `design-directive.md`.
+
+Native `lark-whiteboard` owns information architecture, topology, coordinates, rendering route,
+editable node generation, Feishu writing and live-board inspection.
+
+### 5. Art-direct the result
+
+Inspect the queried Feishu image against the directive and [quality-standard.md](references/quality-standard.md).
+Reject factual loss, text overflow, weak hierarchy, accidental holes, long vertical stacking,
+meaningless color variation, repeated card grids or a closing region with insufficient visual mass.
+Correct through the native whiteboard workflow without rewriting source truth.
+
+## Non-negotiable boundaries
+
+- Never summarize, drop, merge, rank or rewrite evidence to fit a design.
 - Never generate SVG, DSL, Mermaid, OpenAPI nodes or coordinates in this Skill.
-- Never force fixed semantic modules such as evidence/risk/action when the material does not need them.
-- Never treat a style as a rigid page template. Style controls visual language; content controls
-  topology and spatial composition.
-- Never ask the user to choose versions, engines, palettes or templates by default.
-- Never call an older structured whiteboard renderer. Use `lark-whiteboard` for production.
-- Preserve editable native shapes and follow all medium constraints from `lark-whiteboard`.
+- Never force generic evidence/risk/action modules when the source does not require them.
+- Never ask users to select engines, templates or palettes by default.
+- Never treat a style as a fixed layout. A design system is a coherent set of choices, not a page mold.
+- Never call the legacy structured whiteboard renderer. Use native `lark-whiteboard` for production.
+- Preserve editable native shapes and obey every medium constraint from `lark-whiteboard`.
 
-## References
+## System assets
 
-- [style-library.md](references/style-library.md): automatic style selection and six visual systems.
-- [design-principles.md](references/design-principles.md): universal hierarchy, spacing and color rules.
-- [composition-guidance.md](references/composition-guidance.md): non-template spatial guidance.
-- [native-whiteboard-handoff.md](references/native-whiteboard-handoff.md): exact two-Skill contract.
-
+- `assets/foundations.json`: medium, grid, spacing, type, density and accessibility primitives.
+- `assets/styles.json`: eight complete visual systems and automatic-selection signals.
+- `assets/components.json`: semantic component grammar and misuse constraints.
+- `assets/design-intent.schema.json`: design-intent contract.

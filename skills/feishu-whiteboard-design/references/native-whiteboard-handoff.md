@@ -1,6 +1,7 @@
 # Native Whiteboard Handoff
 
-This Skill and `lark-whiteboard` have separate ownership.
+The design system and `lark-whiteboard` have separate ownership. Neither may silently absorb the
+other's responsibilities.
 
 ## Design director owns
 
@@ -10,6 +11,7 @@ This Skill and `lark-whiteboard` have separate ownership.
 - spacing and geometry language;
 - density and composition bias;
 - visual review criteria.
+- component appearance and data-visualization semantics.
 
 ## Native lark-whiteboard owns
 
@@ -35,10 +37,13 @@ Use this instruction:
 > the source's important information and choose the most meaningful diagram topology. Do not force
 > generic evidence/risk/action sections, do not reduce everything to equal cards, and do not ask the
 > user to select a renderer or template. Render, inspect, correct, write to Feishu, query it back and
-> inspect the live result.
+> inspect the live result. Candidate components in the directive are allowed only when their semantic
+> prerequisites exist in the source.
 
 ## Conflict rule
 
 Content truth and native medium constraints outrank aesthetics. The directive may change visual form,
 never source meaning. If a visual rule would require information loss, expand or recompose the board.
 
+If the directive and native route disagree on implementation, preserve the directive's semantic roles
+and visual character while following the native route's technical constraints.

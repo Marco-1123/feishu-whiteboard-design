@@ -1,132 +1,413 @@
 {
-  "version": 1,
+  "version": 2,
   "styles": {
     "feishu-blue": {
       "name": "Feishu Blue",
-      "level": "restrained",
+      "family": "work-platform",
+      "expression": "restrained",
       "formality": "high",
-      "useWhen": ["work report", "stage review", "plan", "general business", "unknown"],
-      "palette": {
-        "canvas": "#F5F7FA",
-        "surface": "#FFFFFF",
-        "surfaceAlt": "#EEF3FF",
-        "ink": "#1F2329",
-        "muted": "#646A73",
-        "line": "#D9E1F2",
-        "primary": "#3370FF",
-        "secondary": "#1456D9",
-        "positive": "#0F8F6F",
-        "warning": "#9A5B13"
+      "selection": {
+        "jobs": ["general-report", "stage-review", "project-plan", "management-update"],
+        "audiences": ["management", "team", "cross-functional"],
+        "tones": ["formal", "neutral", "clear"],
+        "keywords": ["复盘", "汇报", "规划", "项目", "阶段", "经营"],
+        "fallbackRank": 1
       },
-      "geometry": "clean white modules, 4-8px radius, thin blue-gray rules, occasional blue left rail",
-      "motifs": ["blue section rail", "numbered tabs", "soft-blue metric band", "hairline dividers"],
-      "dataRule": "Use one blue scale for peers; reserve teal and amber only for explicit positive or warning semantics."
+      "dna": {
+        "promise": "Fast comprehension in a familiar Feishu work context.",
+        "hierarchy": "Blue navigation anchors, white content surfaces and quiet blue-gray dividers.",
+        "rhythm": "Regular, aligned and operationally calm.",
+        "signature": ["blue section rail", "numbered tabs", "soft-blue metric band", "hairline dividers"]
+      },
+      "palette": {
+        "canvas": "#F5F7FA", "surface": "#FFFFFF", "surfaceRaised": "#FFFFFF", "surfaceSubtle": "#EEF3FF",
+        "ink": "#1F2329", "inkSecondary": "#646A73", "border": "#D9E1F2", "divider": "#E5EAF2",
+        "brand": "#3370FF", "brandStrong": "#1456D9", "brandSoft": "#DCE7FF", "info": "#2B6DEB",
+        "success": "#0F8F6F", "warning": "#9A5B13", "danger": "#C43A31", "highlight": "#7356BF"
+      },
+      "typography": { "scaleMultiplier": 1, "titleWeight": 700, "bodyWeight": 400, "numeralStyle": "clear-blue", "defaultAlignment": "left" },
+      "spacing": { "densityBias": "balanced", "panelPadding": 24, "sectionGap": 28, "internalGap": 12 },
+      "geometry": { "radius": 6, "border": "1px blue-gray", "connector": "2px blue with boundary attachment", "rule": "hairline", "enclosure": "light" },
+      "composition": {
+        "grid": "12-column regular grid",
+        "asymmetry": "low-to-medium",
+        "preferredArchetypes": ["review-dashboard", "stage-report", "plan-overview", "operating-map"],
+        "pageRhythm": "anchor statement, mixed evidence field, decisive close",
+        "closing": "full-width or visually balanced next-step region"
+      },
+      "components": {
+        "statement-block": "white field with blue left rail",
+        "metric-card": "white surface with blue value and quiet status tag",
+        "process-chain": "soft-blue nodes with numbered stage tabs",
+        "comparison-matrix": "blue header rule and one blue-soft recommendation row",
+        "status-board": "compact white rows with direct status labels"
+      },
+      "dataViz": {
+        "categorical": ["#3370FF", "#5B8FF9", "#63B2EE", "#5AD8A6", "#9270CA", "#F6BD16"],
+        "sequential": ["#E8F0FF", "#C9DAFF", "#91B4FF", "#5B8CFF", "#1456D9"],
+        "peerSeries": "single blue family",
+        "exception": "warning or danger only for sourced exception",
+        "grid": "light blue-gray",
+        "label": "direct labels in ink or inkSecondary"
+      },
+      "avoid": ["rainbow peer cards", "heavy dark panels", "oversized decorative headings", "floating status color"]
     },
     "apple-studio": {
       "name": "Apple Studio",
-      "level": "restrained",
+      "family": "premium-minimal",
+      "expression": "restrained",
       "formality": "high",
-      "useWhen": ["executive summary", "product strategy", "decision", "comparison", "premium minimal"],
-      "palette": {
-        "canvas": "#F5F5F7",
-        "surface": "#FFFFFF",
-        "surfaceAlt": "#F0F3F7",
-        "ink": "#1D1D1F",
-        "muted": "#6E6E73",
-        "line": "#D2D2D7",
-        "primary": "#0071E3",
-        "secondary": "#3A7BD5",
-        "positive": "#18836D",
-        "warning": "#8A5B20"
+      "selection": {
+        "jobs": ["executive-decision", "product-strategy", "recommendation", "focused-comparison"],
+        "audiences": ["executive", "management", "external"],
+        "tones": ["premium", "minimal", "confident"],
+        "keywords": ["决策", "建议", "战略", "产品", "选择", "高管"],
+        "fallbackRank": 3
       },
-      "geometry": "large calm fields, 6-8px radius, generous internal padding, few but decisive rules",
-      "motifs": ["large statement field", "quiet comparison table", "single blue recommendation outline", "spacious metric row"],
-      "dataRule": "Keep peer data monochrome or blue; use a second semantic color only when the source defines a real status difference."
+      "dna": {
+        "promise": "Make a small number of important decisions feel inevitable and precise.",
+        "hierarchy": "Large typography and spatial separation carry more weight than borders.",
+        "rhythm": "Calm fields, decisive pauses and one controlled accent.",
+        "signature": ["large statement field", "quiet comparison table", "single blue recommendation outline", "spacious metric row"]
+      },
+      "palette": {
+        "canvas": "#F5F5F7", "surface": "#FFFFFF", "surfaceRaised": "#FFFFFF", "surfaceSubtle": "#F0F3F7",
+        "ink": "#1D1D1F", "inkSecondary": "#6E6E73", "border": "#D2D2D7", "divider": "#E5E5EA",
+        "brand": "#0071E3", "brandStrong": "#0058B0", "brandSoft": "#E4F1FF", "info": "#2B78C5",
+        "success": "#18836D", "warning": "#8A5B20", "danger": "#B53A3A", "highlight": "#6E5DB7"
+      },
+      "typography": { "scaleMultiplier": 1.08, "titleWeight": 700, "bodyWeight": 400, "numeralStyle": "large-neutral", "defaultAlignment": "left" },
+      "spacing": { "densityBias": "airy", "panelPadding": 32, "sectionGap": 40, "internalGap": 16 },
+      "geometry": { "radius": 8, "border": "1px neutral-gray", "connector": "1-2px neutral or blue", "rule": "minimal", "enclosure": "selective" },
+      "composition": {
+        "grid": "12-column grid with broad spans",
+        "asymmetry": "medium",
+        "preferredArchetypes": ["executive-decision", "recommendation-board", "product-strategy", "focused-comparison"],
+        "pageRhythm": "large claim, quiet evidence, singular recommendation",
+        "closing": "clear conclusion field with generous bottom breathing room"
+      },
+      "components": {
+        "statement-block": "large unfilled field or white surface with one blue edge",
+        "metric-card": "border-light card with oversized neutral value",
+        "comparison-matrix": "quiet table with only the recommendation outlined in blue",
+        "action-plan": "few spacious decision rows",
+        "trend-chart": "thin blue line, direct labels, nearly invisible grid"
+      },
+      "dataViz": {
+        "categorical": ["#0071E3", "#5AC8FA", "#34C759", "#AF52DE", "#FF9F0A", "#8E8E93"],
+        "sequential": ["#EAF4FF", "#CBE5FF", "#93C8F7", "#4A9CE6", "#0071E3"],
+        "peerSeries": "blue plus neutral gray",
+        "exception": "one semantic accent only when materially important",
+        "grid": "minimal neutral separators",
+        "label": "direct labels with generous offset"
+      },
+      "avoid": ["dense operating inventories", "many outlined cards", "multiple accent colors", "decorative badges"]
     },
     "linear-command": {
       "name": "Linear Command",
-      "level": "balanced",
+      "family": "technical-system",
+      "expression": "balanced",
       "formality": "high",
-      "useWhen": ["technical system", "agent architecture", "workflow", "engineering", "operating model"],
-      "palette": {
-        "canvas": "#F7F7F8",
-        "surface": "#FFFFFF",
-        "surfaceAlt": "#EFF0F7",
-        "ink": "#202124",
-        "muted": "#696B73",
-        "line": "#D7D8E0",
-        "primary": "#5E6AD2",
-        "secondary": "#3D45A5",
-        "positive": "#16856B",
-        "warning": "#8A5A3B"
+      "selection": {
+        "jobs": ["technical-system", "workflow", "agent-architecture", "operating-model"],
+        "audiences": ["technical", "product", "team"],
+        "tones": ["technical", "precise", "systematic"],
+        "keywords": ["架构", "系统", "Agent", "流程", "链路", "工程"],
+        "fallbackRank": 2
       },
-      "geometry": "precise grid, 4-6px radius, compact labels, strong alignment and explicit connectors",
-      "motifs": ["command header", "violet node index", "thin dependency line", "compact status strip"],
-      "dataRule": "Use violet consistently for active structure; semantic status colors appear only in status-bearing components."
+      "dna": {
+        "promise": "Make system state, dependency and ownership immediately traceable.",
+        "hierarchy": "Precise grid, compact labels and explicit connectors.",
+        "rhythm": "Command-like, dense enough for systems, never visually noisy.",
+        "signature": ["command header", "violet node index", "thin dependency line", "compact status strip"]
+      },
+      "palette": {
+        "canvas": "#F7F7F8", "surface": "#FFFFFF", "surfaceRaised": "#FFFFFF", "surfaceSubtle": "#EFF0F7",
+        "ink": "#202124", "inkSecondary": "#696B73", "border": "#D7D8E0", "divider": "#E5E6EB",
+        "brand": "#5E6AD2", "brandStrong": "#3D45A5", "brandSoft": "#E8E9FF", "info": "#5363D5",
+        "success": "#16856B", "warning": "#8A5A3B", "danger": "#B74245", "highlight": "#7D57C2"
+      },
+      "typography": { "scaleMultiplier": 0.98, "titleWeight": 700, "bodyWeight": 400, "numeralStyle": "indexed", "defaultAlignment": "left" },
+      "spacing": { "densityBias": "compact", "panelPadding": 20, "sectionGap": 24, "internalGap": 12 },
+      "geometry": { "radius": 4, "border": "1px cool-gray", "connector": "2px violet, orthogonal when useful", "rule": "precise", "enclosure": "structured" },
+      "composition": {
+        "grid": "12-column precise grid",
+        "asymmetry": "medium",
+        "preferredArchetypes": ["system-map", "workflow", "architecture-stack", "operating-console"],
+        "pageRhythm": "system header, topology, state and dependency close",
+        "closing": "status or ownership strip aligned to the system grid"
+      },
+      "components": {
+        "statement-block": "command bar with compact context label",
+        "process-chain": "indexed nodes and explicit boundary-connected arrows",
+        "swimlane": "cool-gray lanes with violet active path",
+        "capability-map": "layered modules with compact technical labels",
+        "status-board": "console-like rows with fixed state column"
+      },
+      "dataViz": {
+        "categorical": ["#5E6AD2", "#7B61D1", "#4C84D3", "#2E9B80", "#B7793E", "#747780"],
+        "sequential": ["#EFEFFF", "#DADCFB", "#B8BCEF", "#8C94E1", "#5E6AD2"],
+        "peerSeries": "violet family",
+        "exception": "status colors only in state-bearing components",
+        "grid": "cool precise rules",
+        "label": "direct labels, compact but never below minimum size"
+      },
+      "avoid": ["soft lifestyle illustration", "unattached arrows", "ambiguous layer hierarchy", "decorative gradients"]
     },
     "editorial-data": {
       "name": "Editorial Data",
-      "level": "balanced",
+      "family": "research-editorial",
+      "expression": "balanced",
       "formality": "high",
-      "useWhen": ["research", "industry analysis", "long report", "evidence-rich review", "data narrative"],
-      "palette": {
-        "canvas": "#F7F3EA",
-        "surface": "#FFFCF6",
-        "surfaceAlt": "#E9EEF3",
-        "ink": "#17212B",
-        "muted": "#65717C",
-        "line": "#C9D2DA",
-        "primary": "#245B8A",
-        "secondary": "#4F789D",
-        "positive": "#387866",
-        "warning": "#A35F32"
+      "selection": {
+        "jobs": ["research-analysis", "industry-report", "evidence-review", "data-narrative"],
+        "audiences": ["management", "research", "external"],
+        "tones": ["editorial", "analytical", "evidence-led"],
+        "keywords": ["研究", "行业", "证据", "洞察", "数据", "报告"],
+        "fallbackRank": 4
       },
-      "geometry": "editorial columns, square or 2px corners, strong section headlines and tabular rhythm",
-      "motifs": ["chapter numeral", "editorial column", "data rail", "evidence footline"],
-      "dataRule": "Use navy for analytical structure and rust only for a sourced exception, decline or risk."
+      "dna": {
+        "promise": "Let evidence accumulate into a clear editorial argument.",
+        "hierarchy": "Chapter numerals, strong headlines, tabular rhythm and restrained analytical color.",
+        "rhythm": "Columnar, evidence-rich and intentionally paced.",
+        "signature": ["chapter numeral", "editorial column", "data rail", "evidence footline"]
+      },
+      "palette": {
+        "canvas": "#F7F3EA", "surface": "#FFFCF6", "surfaceRaised": "#FFFFFF", "surfaceSubtle": "#E9EEF3",
+        "ink": "#17212B", "inkSecondary": "#65717C", "border": "#C9D2DA", "divider": "#D9E0E5",
+        "brand": "#245B8A", "brandStrong": "#173F63", "brandSoft": "#DDE8F1", "info": "#326D9D",
+        "success": "#387866", "warning": "#A35F32", "danger": "#A63D3D", "highlight": "#725A9C"
+      },
+      "typography": { "scaleMultiplier": 1.02, "titleWeight": 700, "bodyWeight": 400, "numeralStyle": "editorial", "defaultAlignment": "left" },
+      "spacing": { "densityBias": "balanced", "panelPadding": 24, "sectionGap": 32, "internalGap": 14 },
+      "geometry": { "radius": 2, "border": "1px desaturated-blue", "connector": "1-2px navy", "rule": "editorial", "enclosure": "selective" },
+      "composition": {
+        "grid": "12-column editorial grid with mixed spans",
+        "asymmetry": "medium-to-high",
+        "preferredArchetypes": ["editorial-dashboard", "research-landscape", "evidence-argument", "data-story"],
+        "pageRhythm": "thesis, evidence cadence, synthesis and sourced exception",
+        "closing": "summary implication or source rail, not a generic footer card"
+      },
+      "components": {
+        "statement-block": "editorial lead paragraph with navy rule",
+        "evidence-table": "tabular field with sparse horizontal rules",
+        "trend-chart": "navy line or bar with direct annotations",
+        "comparison-matrix": "dimension-first table with recommendation note",
+        "variance-bridge": "navy baseline and rust negative contributors"
+      },
+      "dataViz": {
+        "categorical": ["#245B8A", "#4F789D", "#6E8F72", "#A35F32", "#7B668F", "#8C7A56"],
+        "sequential": ["#E7EEF4", "#C7D7E4", "#94B5CE", "#5D89AA", "#245B8A"],
+        "peerSeries": "navy and desaturated companions",
+        "exception": "rust only for sourced decline, exception or risk",
+        "grid": "light editorial rules",
+        "label": "direct labels and evidence footnotes"
+      },
+      "avoid": ["marketing poster color", "large empty hero areas", "card-per-paragraph", "unsourced visual drama"]
     },
     "jade-operations": {
       "name": "Jade Operations",
-      "level": "balanced",
-      "formality": "medium",
-      "useWhen": ["operations", "service flow", "governance", "capability map", "people and organization"],
-      "palette": {
-        "canvas": "#F3F6F4",
-        "surface": "#FFFFFF",
-        "surfaceAlt": "#E7F2EE",
-        "ink": "#1F2925",
-        "muted": "#66716C",
-        "line": "#CFDDD7",
-        "primary": "#1F8C72",
-        "secondary": "#356D61",
-        "positive": "#167A5F",
-        "warning": "#9A6238"
+      "family": "operational-system",
+      "expression": "balanced",
+      "formality": "medium-high",
+      "selection": {
+        "jobs": ["operations-governance", "service-flow", "capability-map", "people-organization"],
+        "audiences": ["management", "operations", "cross-functional"],
+        "tones": ["operational", "calm", "collaborative"],
+        "keywords": ["运营", "治理", "能力", "组织", "服务", "协同"],
+        "fallbackRank": 5
       },
-      "geometry": "calm operational lanes, 6px radius, subtle green bands and compact process nodes",
-      "motifs": ["jade lane header", "capability chip", "operating loop", "owner label"],
-      "dataRule": "Use jade as the common system color; amber is limited to unresolved constraints or operational risk."
+      "dna": {
+        "promise": "Turn complex operating responsibilities into a calm, reusable system.",
+        "hierarchy": "Jade lanes and domain grouping make ownership and reuse visible.",
+        "rhythm": "Steady, modular and process-aware.",
+        "signature": ["jade lane header", "capability chip", "operating loop", "owner label"]
+      },
+      "palette": {
+        "canvas": "#F3F6F4", "surface": "#FFFFFF", "surfaceRaised": "#FFFFFF", "surfaceSubtle": "#E7F2EE",
+        "ink": "#1F2925", "inkSecondary": "#66716C", "border": "#CFDDD7", "divider": "#DFE8E4",
+        "brand": "#1F8C72", "brandStrong": "#356D61", "brandSoft": "#DDF1EA", "info": "#347C8B",
+        "success": "#167A5F", "warning": "#9A6238", "danger": "#B44343", "highlight": "#5D65B3"
+      },
+      "typography": { "scaleMultiplier": 1, "titleWeight": 700, "bodyWeight": 400, "numeralStyle": "operational", "defaultAlignment": "left" },
+      "spacing": { "densityBias": "balanced", "panelPadding": 24, "sectionGap": 28, "internalGap": 12 },
+      "geometry": { "radius": 6, "border": "1px green-gray", "connector": "2px deep-jade", "rule": "soft", "enclosure": "domain-based" },
+      "composition": {
+        "grid": "12-column lane-friendly grid",
+        "asymmetry": "medium",
+        "preferredArchetypes": ["operating-model", "service-blueprint", "capability-landscape", "governance-loop"],
+        "pageRhythm": "operating intent, domains or lanes, loop and accountability close",
+        "closing": "owner, cadence or reuse field that balances the composition"
+      },
+      "components": {
+        "statement-block": "calm white field with jade domain label",
+        "swimlane": "jade lane headers and explicit handoffs",
+        "capability-map": "domain enclosures with compact capability chips",
+        "status-board": "state rows with label plus jade or semantic marker",
+        "action-plan": "owner-aware operating cadence"
+      },
+      "dataViz": {
+        "categorical": ["#1F8C72", "#4A9C89", "#347C8B", "#6F8A5E", "#8B6F9D", "#A87545"],
+        "sequential": ["#E7F4EF", "#CBE7DD", "#94CDBB", "#58AD94", "#1F8C72"],
+        "peerSeries": "jade family",
+        "exception": "amber only for unresolved operational constraint",
+        "grid": "soft green-gray",
+        "label": "direct labels with owner or cadence where relevant"
+      },
+      "avoid": ["celebratory neon color", "anonymous lanes", "process without direction", "too many nested borders"]
     },
     "cobalt-signal": {
       "name": "Cobalt Signal",
-      "level": "bold",
-      "formality": "medium",
-      "useWhen": ["innovation", "launch", "vision", "creative strategy", "high-energy internal sharing"],
-      "palette": {
-        "canvas": "#F7F4EC",
-        "surface": "#FFFFFF",
-        "surfaceAlt": "#E8EDFF",
-        "ink": "#181B25",
-        "muted": "#646A78",
-        "line": "#C9D1EA",
-        "primary": "#315EFB",
-        "secondary": "#193BA8",
-        "positive": "#16836C",
-        "warning": "#C4513D"
+      "family": "bold-strategy",
+      "expression": "bold",
+      "formality": "medium-high",
+      "selection": {
+        "jobs": ["innovation-vision", "launch-story", "transformation", "creative-strategy"],
+        "audiences": ["management", "team", "external"],
+        "tones": ["energetic", "confident", "forward-looking"],
+        "keywords": ["创新", "愿景", "发布", "转型", "增长", "未来"],
+        "fallbackRank": 6
       },
-      "geometry": "confident asymmetry, sharp 2-4px corners, oversized numerals and solid cobalt anchors",
-      "motifs": ["cobalt title slab", "oversized metric", "offset index block", "coral exception marker"],
-      "dataRule": "Cobalt carries the whole composition; coral marks at most one explicit exception or decisive callout per region."
+      "dna": {
+        "promise": "Create controlled visual energy around a strategic shift.",
+        "hierarchy": "Cobalt anchors and oversized numerals lead; neutral fields preserve readability.",
+        "rhythm": "Confident asymmetry with clear structural counterweights.",
+        "signature": ["cobalt title slab", "oversized metric", "offset index block", "coral exception marker"]
+      },
+      "palette": {
+        "canvas": "#F7F4EC", "surface": "#FFFFFF", "surfaceRaised": "#FFFFFF", "surfaceSubtle": "#E8EDFF",
+        "ink": "#181B25", "inkSecondary": "#646A78", "border": "#C9D1EA", "divider": "#DDE2F1",
+        "brand": "#315EFB", "brandStrong": "#193BA8", "brandSoft": "#DDE5FF", "info": "#3E6BE8",
+        "success": "#16836C", "warning": "#9C641F", "danger": "#C4513D", "highlight": "#7A4FC2"
+      },
+      "typography": { "scaleMultiplier": 1.08, "titleWeight": 700, "bodyWeight": 400, "numeralStyle": "oversized-cobalt", "defaultAlignment": "left" },
+      "spacing": { "densityBias": "balanced", "panelPadding": 24, "sectionGap": 32, "internalGap": 14 },
+      "geometry": { "radius": 3, "border": "1px cool-blue", "connector": "2px cobalt", "rule": "strong", "enclosure": "mixed" },
+      "composition": {
+        "grid": "12-column grid with intentional offset spans",
+        "asymmetry": "high but balanced",
+        "preferredArchetypes": ["transformation-story", "vision-board", "launch-overview", "growth-thesis"],
+        "pageRhythm": "bold premise, structured proof, decisive directional close",
+        "closing": "strong cobalt anchor or next-horizon field, never a thin strip"
+      },
+      "components": {
+        "statement-block": "cobalt anchor with concise high-contrast statement",
+        "metric-card": "oversized cobalt value on neutral surface",
+        "roadmap": "offset phase blocks with one continuous cobalt route",
+        "trend-chart": "cobalt primary series and direct endpoint labels",
+        "action-plan": "large numbered commitments"
+      },
+      "dataViz": {
+        "categorical": ["#315EFB", "#6B72E8", "#16A085", "#F0A23B", "#C4513D", "#7A4FC2"],
+        "sequential": ["#E9EDFF", "#C9D4FF", "#91A8FF", "#5E7DFE", "#315EFB"],
+        "peerSeries": "cobalt family before adding categories",
+        "exception": "coral marks at most one decisive exception per region",
+        "grid": "light cool-blue",
+        "label": "bold endpoints and neutral supporting labels"
+      },
+      "avoid": ["multiple saturated slabs", "coral as decoration", "poster-like empty hero", "asymmetry without alignment"]
+    },
+    "graphite-boardroom": {
+      "name": "Graphite Boardroom",
+      "family": "dark-executive",
+      "expression": "restrained-bold",
+      "formality": "very-high",
+      "selection": {
+        "jobs": ["executive-decision", "portfolio-review", "risk-review", "board-update"],
+        "audiences": ["executive", "management"],
+        "tones": ["decisive", "serious", "high-stakes", "dark"],
+        "keywords": ["决策会", "高管", "组合", "重大风险", "董事会", "战情"],
+        "fallbackRank": 8
+      },
+      "dna": {
+        "promise": "Concentrate attention on consequential signals in a high-stakes review.",
+        "hierarchy": "Graphite surfaces, luminous labels and one cool-violet structural accent.",
+        "rhythm": "Compressed, deliberate and cinematic without decoration.",
+        "signature": ["graphite canvas", "luminous metric", "violet decision rail", "high-contrast divider"]
+      },
+      "palette": {
+        "canvas": "#17181B", "surface": "#222327", "surfaceRaised": "#292B30", "surfaceSubtle": "#30323A",
+        "ink": "#F5F5F7", "inkSecondary": "#B8BBC4", "border": "#454851", "divider": "#363941",
+        "brand": "#8B93FF", "brandStrong": "#B8BDFF", "brandSoft": "#303557", "info": "#8CA5FF",
+        "success": "#58B89A", "warning": "#D7A65A", "danger": "#E27871", "highlight": "#D3B7FF"
+      },
+      "typography": { "scaleMultiplier": 1.04, "titleWeight": 700, "bodyWeight": 400, "numeralStyle": "luminous", "defaultAlignment": "left" },
+      "spacing": { "densityBias": "balanced", "panelPadding": 24, "sectionGap": 28, "internalGap": 14 },
+      "geometry": { "radius": 4, "border": "1px graphite-light", "connector": "2px cool-violet", "rule": "high-contrast", "enclosure": "selective" },
+      "composition": {
+        "grid": "12-column disciplined grid",
+        "asymmetry": "medium",
+        "preferredArchetypes": ["board-update", "portfolio-dashboard", "risk-decision", "executive-signal-map"],
+        "pageRhythm": "top signals, decision field, material risks and explicit close",
+        "closing": "strong decision or commitment band with full visual weight"
+      },
+      "components": {
+        "statement-block": "graphite raised surface with violet rail",
+        "metric-card": "luminous value on dark surface with direct delta",
+        "status-board": "dark rows with explicit state labels",
+        "risk-register": "severity labels and restrained amber or red markers",
+        "comparison-matrix": "dark table with one violet recommendation outline"
+      },
+      "dataViz": {
+        "categorical": ["#8B93FF", "#6FA8DC", "#58B89A", "#D7A65A", "#E27871", "#B997D6"],
+        "sequential": ["#303557", "#414A78", "#5864A2", "#707BCB", "#B8BDFF"],
+        "peerSeries": "cool violet family",
+        "exception": "amber and red only for decision-relevant risk",
+        "grid": "graphite divider",
+        "label": "light direct labels; no text on low-contrast chart fills"
+      },
+      "avoid": ["large black voids", "neon rainbow", "low-contrast gray text", "dark theme for routine notices"]
+    },
+    "signal-coral": {
+      "name": "Signal Coral",
+      "family": "expressive-editorial",
+      "expression": "bold",
+      "formality": "medium",
+      "selection": {
+        "jobs": ["campaign-story", "culture-story", "creative-launch", "change-communication"],
+        "audiences": ["team", "external", "cross-functional"],
+        "tones": ["expressive", "human", "optimistic", "creative"],
+        "keywords": ["文化", "创意", "活动", "故事", "品牌", "焕新"],
+        "fallbackRank": 7
+      },
+      "dna": {
+        "promise": "Bring human energy and memorable emphasis to an internal story without losing structure.",
+        "hierarchy": "Warm neutral canvas, coral anchors and blue counterpoints.",
+        "rhythm": "Editorially playful, strongly aligned and information-first.",
+        "signature": ["coral chapter slab", "offset quote field", "blue counterpoint", "large direct label"]
+      },
+      "palette": {
+        "canvas": "#FFF7F4", "surface": "#FFFFFF", "surfaceRaised": "#FFFFFF", "surfaceSubtle": "#FFE9E3",
+        "ink": "#251B1A", "inkSecondary": "#6F625F", "border": "#E7CAC4", "divider": "#F0DCD7",
+        "brand": "#E04B3F", "brandStrong": "#A72F2A", "brandSoft": "#FFE1DC", "info": "#3D6FD9",
+        "success": "#16806A", "warning": "#A8610B", "danger": "#B92D38", "highlight": "#7C5CE7"
+      },
+      "typography": { "scaleMultiplier": 1.06, "titleWeight": 700, "bodyWeight": 400, "numeralStyle": "warm-editorial", "defaultAlignment": "left" },
+      "spacing": { "densityBias": "balanced", "panelPadding": 24, "sectionGap": 32, "internalGap": 14 },
+      "geometry": { "radius": 4, "border": "1px warm-gray", "connector": "2px coral or blue by relationship", "rule": "editorial-bold", "enclosure": "mixed" },
+      "composition": {
+        "grid": "12-column editorial grid with controlled offsets",
+        "asymmetry": "high but grid-bound",
+        "preferredArchetypes": ["change-story", "campaign-overview", "culture-narrative", "creative-launch"],
+        "pageRhythm": "human premise, vivid proof, contrasting voices and memorable close",
+        "closing": "substantial coral or blue synthesis field"
+      },
+      "components": {
+        "statement-block": "warm field with coral chapter marker",
+        "metric-card": "neutral card with coral value only when the metric is the story",
+        "trend-chart": "coral primary series with blue comparison series",
+        "quote-block": "offset editorial field with large direct quotation",
+        "roadmap": "alternating warm-neutral phases on one clear route"
+      },
+      "dataViz": {
+        "categorical": ["#E04B3F", "#3D6FD9", "#16806A", "#E39A2D", "#7C5CE7", "#8A716B"],
+        "sequential": ["#FFF0EC", "#FFD5CD", "#F7A99F", "#EB786D", "#E04B3F"],
+        "peerSeries": "coral family or coral-versus-blue comparison",
+        "exception": "danger remains distinct from brand coral through label and shape",
+        "grid": "warm light rules",
+        "label": "direct labels in ink; avoid white text on mid-tone coral"
+      },
+      "avoid": ["random multicolor cards", "coral warning ambiguity", "playful layout without alignment", "dense audit material"]
     }
   }
 }
-

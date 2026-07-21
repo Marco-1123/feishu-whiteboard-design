@@ -1,8 +1,9 @@
 {
-  "style": "feishu-blue",
+  "style": "auto",
+  "job": "stage-review",
+  "audience": "business management",
+  "tone": "formal",
   "density": "compact",
   "composition": "editorial-dashboard",
-  "audience": "management",
-  "tone": "formal"
+  "signals": ["stage results", "progress metrics", "risks", "next actions"]
 }
-

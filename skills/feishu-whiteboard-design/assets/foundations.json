@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "medium": {
+    "name": "editable-feishu-whiteboard",
+    "canvasPolicy": "content-responsive-onepage",
+    "preferredAspectRange": [1.25, 2.2],
+    "maxAspectWithoutExplicitReason": 2.6,
+    "minimumReadableBodyPx": 16,
+    "forbiddenEffects": ["gradient", "filter", "blur", "opacity", "mask", "clipPath"],
+    "nativePrimitives": ["text", "rectangle", "circle", "straight-connector", "right-angle-connector"]
+  },
+  "grid": {
+    "columns": 12,
+    "outerMargin": { "compact": 48, "balanced": 64, "airy": 80 },
+    "gutter": { "compact": 16, "balanced": 24, "airy": 32 },
+    "regionGap": { "compact": 20, "balanced": 28, "airy": 40 },
+    "baseline": 4
+  },
+  "spacing": {
+    "scale": [4, 8, 12, 16, 24, 32, 40, 48, 64, 80],
+    "componentPadding": { "compact": 16, "balanced": 24, "airy": 32 },
+    "textToRuleMinimum": 12,
+    "textToEdgeMinimum": 16,
+    "titleSubtitleGap": 12,
+    "sectionHeadingGap": 16
+  },
+  "typography": {
+    "fontPolicy": "native-feishu-font-no-explicit-family",
+    "roles": {
+      "display": { "size": 44, "lineHeight": 54, "weight": 700, "maxLines": 2 },
+      "pageTitle": { "size": 34, "lineHeight": 44, "weight": 700, "maxLines": 2 },
+      "sectionTitle": { "size": 24, "lineHeight": 32, "weight": 650, "maxLines": 2 },
+      "cardTitle": { "size": 19, "lineHeight": 27, "weight": 650, "maxLines": 2 },
+      "body": { "size": 17, "lineHeight": 26, "weight": 400, "maxLines": 5 },
+      "caption": { "size": 15, "lineHeight": 22, "weight": 400, "maxLines": 3 },
+      "label": { "size": 14, "lineHeight": 20, "weight": 600, "maxLines": 2 },
+      "metricXL": { "size": 46, "lineHeight": 54, "weight": 700, "maxLines": 1 },
+      "metricL": { "size": 34, "lineHeight": 42, "weight": 700, "maxLines": 1 }
+    },
+    "rules": [
+      "Use size, weight, position and whitespace before color to establish hierarchy.",
+      "Wrap on semantic phrase boundaries and use the available width before adding a line.",
+      "Never shrink body text to solve overflow; reflow or resize the owning region.",
+      "Align equivalent text roles to a shared baseline."
+    ]
+  },
+  "shape": {
+    "radiusScale": [0, 2, 4, 6, 8],
+    "borderWidth": { "hairline": 1, "emphasis": 2, "anchor": 4 },
+    "connectorWidth": { "secondary": 1, "primary": 2 },
+    "elevationPolicy": "use border and surface contrast; no shadow required"
+  },
+  "density": {
+    "airy": { "regions": [2, 4], "columnBias": 2, "bodyLinesPerItem": [1, 3], "spacingMultiplier": 1.25 },
+    "balanced": { "regions": [3, 6], "columnBias": 3, "bodyLinesPerItem": [1, 4], "spacingMultiplier": 1 },
+    "compact": { "regions": [4, 8], "columnBias": 4, "bodyLinesPerItem": [1, 5], "spacingMultiplier": 0.82 }
+  },
+  "semanticColorRoles": [
+    "canvas", "surface", "surfaceRaised", "surfaceSubtle", "ink", "inkSecondary",
+    "border", "divider", "brand", "brandStrong", "brandSoft", "info", "success",
+    "warning", "danger", "highlight"
+  ],
+  "accessibility": {
+    "minimumBodyContrast": 4.5,
+    "minimumLargeTextContrast": 3,
+    "minimumStructuralContrast": 3,
+    "rules": [
+      "Do not rely on color alone; pair status with direct labels, icons, shape or position.",
+      "Keep text off categorical chart fills unless the pairing passes body-text contrast.",
+      "Separate adjacent chart colors with space or a visible border.",
+      "Use direct labels when possible instead of legends that require memory."
+    ]
+  }
+}
