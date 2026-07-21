@@ -3,3 +3,6 @@ node_modules/
 runs/
 diagrams/
 *.log
+examples/linkage-v3/feishu-create-result.json
+examples/linkage-v3/feishu-preview/
+examples/linkage-v3/rendered/*.json

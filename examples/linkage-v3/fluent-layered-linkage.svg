@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1200" viewBox="0 0 1920 1200">
+  <rect width="1920" height="1200" fill="#F3F3F3"/>
+
+  <!-- Header -->
+  <rect x="60" y="50" width="8" height="86" rx="4" fill="#0F6CBD"/>
+  <text x="88" y="91" font-size="40" font-weight="700" fill="#242424">审核智能助手 · 阶段复盘与复用规划</text>
+  <text x="88" y="126" font-size="16" fill="#616161">从群聊入口、分析闭环到团队基础设施的一页全景</text>
+
+  <!-- Core judgement -->
+  <rect x="60" y="160" width="1800" height="118" rx="6" fill="#FFFFFF" stroke="#D1D1D1"/>
+  <rect x="60" y="160" width="8" height="118" rx="4" fill="#0F6CBD"/>
+  <text x="88" y="194" font-size="14" font-weight="700" fill="#0F6CBD">核心判断</text>
+  <text x="88" y="235" font-size="26" font-weight="700" fill="#242424">五项生产能力已经稳定运行；下一阶段重点从“增加入口”转向统一口径、治理闭环与能力复用。</text>
+
+  <!-- Metrics -->
+  <g>
+    <rect x="60" y="302" width="427" height="124" rx="6" fill="#FFFFFF" stroke="#D1D1D1"/>
+    <text x="82" y="333" font-size="14" fill="#616161">人工分析时间</text>
+    <text x="82" y="380" font-size="34" font-weight="700" fill="#0F6CBD">3–4h → 30min</text>
+    <text x="82" y="408" font-size="14" fill="#616161">每周约节约 16 小时</text>
+  </g>
+  <g>
+    <rect x="509" y="302" width="427" height="124" rx="6" fill="#FFFFFF" stroke="#D1D1D1"/>
+    <text x="531" y="333" font-size="14" fill="#616161">首次响应时间</text>
+    <text x="531" y="380" font-size="34" font-weight="700" fill="#0F6CBD">30min → &lt;30s</text>
+    <text x="531" y="408" font-size="14" fill="#616161">常见异常即时响应</text>
+  </g>
+  <g>
+    <rect x="958" y="302" width="427" height="124" rx="6" fill="#FFFFFF" stroke="#D1D1D1"/>
+    <text x="980" y="333" font-size="14" fill="#616161">生产覆盖</text>
+    <text x="980" y="380" font-size="34" font-weight="700" fill="#0F6CBD">5 + 1</text>
+    <text x="980" y="408" font-size="14" fill="#616161">5 个生产场景 + 1 个质量扩展场景</text>
+  </g>
+  <g>
+    <rect x="1407" y="302" width="453" height="124" rx="6" fill="#FFFFFF" stroke="#D1D1D1"/>
+    <text x="1429" y="333" font-size="14" fill="#616161">稳定性</text>
+    <text x="1429" y="380" font-size="34" font-weight="700" fill="#107C10">4 周稳定</text>
+    <text x="1429" y="408" font-size="14" fill="#616161">无错误结论对外发送</text>
+  </g>
+
+  <!-- Main region: capability landscape -->
+  <rect x="60" y="450" width="690" height="430" rx="6" fill="#FFFFFF" stroke="#D1D1D1"/>
+  <text x="84" y="485" font-size="22" font-weight="700" fill="#242424">五项分析能力全景</text>
+  <text x="84" y="512" font-size="14" fill="#616161">能力共用一个对话入口，但保留各自的判断逻辑</text>
+  <rect x="84" y="540" width="312" height="92" rx="6" fill="#E9F2FF" stroke="#B8D7F0"/>
+  <text x="104" y="570" font-size="17" font-weight="700" fill="#242424">量级异常分析</text>
+  <text x="104" y="598" font-size="14" fill="#616161">队列级快速归因</text>
+  <rect x="414" y="540" width="312" height="92" rx="6" fill="#E9F2FF" stroke="#B8D7F0"/>
+  <text x="434" y="570" font-size="17" font-weight="700" fill="#242424">延时分析</text>
+  <text x="434" y="598" font-size="14" fill="#616161">定位日期、小时与主要归因</text>
+  <rect x="84" y="650" width="312" height="92" rx="6" fill="#E9F2FF" stroke="#B8D7F0"/>
+  <text x="104" y="680" font-size="17" font-weight="700" fill="#242424">RR 调整</text>
+  <text x="104" y="708" font-size="14" fill="#616161">识别重复建设和资源占用</text>
+  <rect x="414" y="650" width="312" height="92" rx="6" fill="#E9F2FF" stroke="#B8D7F0"/>
+  <text x="434" y="680" font-size="17" font-weight="700" fill="#242424">任务池查询</text>
+  <text x="434" y="708" font-size="14" fill="#616161">按队列与配置聚合</text>
+  <rect x="84" y="760" width="642" height="92" rx="6" fill="#F4F8FC" stroke="#B8D7F0"/>
+  <text x="104" y="790" font-size="17" font-weight="700" fill="#242424">知识问答 · 持续扩展</text>
+  <text x="104" y="818" font-size="14" fill="#616161">覆盖口径、术语和场景说明，下一阶段提升复盘质量</text>
+
+  <!-- Main region: operating chain -->
+  <rect x="772" y="450" width="640" height="430" rx="6" fill="#FFFFFF" stroke="#D1D1D1"/>
+  <text x="796" y="485" font-size="22" font-weight="700" fill="#242424">自动分析与人工确认链路</text>
+  <text x="796" y="512" font-size="14" fill="#616161">复杂问题附带数据概览、关键证据与继续追问入口</text>
+  <rect x="802" y="548" width="176" height="84" rx="6" fill="#E9F2FF" stroke="#B8D7F0"/>
+  <text x="822" y="580" font-size="16" font-weight="700" fill="#242424">01 群内提问</text>
+  <text x="822" y="607" font-size="13" fill="#616161">问题 + 队列 ID</text>
+  <polyline points="978,590 1010,590" fill="none" stroke="#0F6CBD" stroke-width="2"/>
+  <polygon points="1010,590 1000,584 1000,596" fill="#0F6CBD"/>
+  <rect x="1016" y="548" width="176" height="84" rx="6" fill="#E9F2FF" stroke="#B8D7F0"/>
+  <text x="1036" y="580" font-size="16" font-weight="700" fill="#242424">02 任务识别</text>
+  <text x="1036" y="607" font-size="13" fill="#616161">路由到对应能力</text>
+  <polyline points="1192,590 1224,590" fill="none" stroke="#0F6CBD" stroke-width="2"/>
+  <polygon points="1224,590 1214,584 1214,596" fill="#0F6CBD"/>
+  <rect x="1230" y="548" width="152" height="84" rx="6" fill="#E9F2FF" stroke="#B8D7F0"/>
+  <text x="1250" y="580" font-size="16" font-weight="700" fill="#242424">03 数据查询</text>
+  <text x="1250" y="607" font-size="13" fill="#616161">聚合与校验</text>
+  <polyline points="1306,632 1306,670 1192,670" fill="none" stroke="#0F6CBD" stroke-width="2"/>
+  <polygon points="1192,670 1202,664 1202,676" fill="#0F6CBD"/>
+  <rect x="1016" y="650" width="176" height="84" rx="6" fill="#E9F2FF" stroke="#B8D7F0"/>
+  <text x="1036" y="682" font-size="16" font-weight="700" fill="#242424">04 规则分析</text>
+  <text x="1036" y="709" font-size="13" fill="#616161">证据与结论</text>
+  <polyline points="1016,692 978,692" fill="none" stroke="#0F6CBD" stroke-width="2"/>
+  <polygon points="978,692 988,686 988,698" fill="#0F6CBD"/>
+  <rect x="802" y="650" width="176" height="84" rx="6" fill="#E9F2FF" stroke="#B8D7F0"/>
+  <text x="822" y="682" font-size="16" font-weight="700" fill="#242424">05 输出卡片</text>
+  <text x="822" y="709" font-size="13" fill="#616161">结论 + 追问入口</text>
+  <rect x="802" y="760" width="580" height="90" rx="6" fill="#FFF8E6" stroke="#D6B656"/>
+  <text x="824" y="793" font-size="15" font-weight="700" fill="#7A5700">高风险结论：人工确认后才能对外流转</text>
+  <text x="824" y="822" font-size="13" fill="#616161">日志保留查询输入、分析路径和输出结论，便于回溯</text>
+
+  <!-- Main region: architecture stack -->
+  <rect x="1434" y="450" width="426" height="430" rx="6" fill="#FFFFFF" stroke="#D1D1D1"/>
+  <text x="1458" y="485" font-size="22" font-weight="700" fill="#242424">五层架构与沉淀</text>
+  <text x="1458" y="512" font-size="14" fill="#616161">执行、知识与项目约定各归其位</text>
+  <g>
+    <rect x="1458" y="540" width="378" height="50" rx="5" fill="#E9F2FF" stroke="#B8D7F0"/>
+    <text x="1476" y="571" font-size="15" font-weight="700" fill="#242424">对话编排层</text>
+    <text x="1740" y="571" font-size="13" fill="#616161">统一入口</text>
+    <rect x="1458" y="600" width="378" height="50" rx="5" fill="#E9F2FF" stroke="#B8D7F0"/>
+    <text x="1476" y="631" font-size="15" font-weight="700" fill="#242424">执行层</text>
+    <text x="1740" y="631" font-size="13" fill="#616161">Skill</text>
+    <rect x="1458" y="660" width="378" height="50" rx="5" fill="#E9F2FF" stroke="#B8D7F0"/>
+    <text x="1476" y="691" font-size="15" font-weight="700" fill="#242424">数据层</text>
+    <text x="1740" y="691" font-size="13" fill="#616161">查询与口径</text>
+    <rect x="1458" y="720" width="378" height="50" rx="5" fill="#E9F2FF" stroke="#B8D7F0"/>
+    <text x="1476" y="751" font-size="15" font-weight="700" fill="#242424">输出层</text>
+    <text x="1740" y="751" font-size="13" fill="#616161">卡片与追问</text>
+    <rect x="1458" y="780" width="378" height="50" rx="5" fill="#E9F2FF" stroke="#B8D7F0"/>
+    <text x="1476" y="811" font-size="15" font-weight="700" fill="#242424">知识层</text>
+    <text x="1690" y="811" font-size="13" fill="#616161">Wiki + AGENT.md</text>
+  </g>
+
+  <!-- Closing: roadmap -->
+  <rect x="60" y="904" width="1230" height="238" rx="6" fill="#FFFFFF" stroke="#D1D1D1"/>
+  <text x="84" y="940" font-size="22" font-weight="700" fill="#242424">下一阶段：从稳定运行走向团队复用</text>
+  <text x="84" y="967" font-size="14" fill="#616161">先统一规则，再建立复盘，最后选择高价值专项闭环</text>
+  <line x1="140" y1="1042" x2="1184" y2="1042" stroke="#B8D7F0" stroke-width="4"/>
+  <circle cx="170" cy="1042" r="13" fill="#0F6CBD"/>
+  <circle cx="455" cy="1042" r="13" fill="#0F6CBD"/>
+  <circle cx="740" cy="1042" r="13" fill="#0F6CBD"/>
+  <circle cx="1055" cy="1042" r="13" fill="#107C10"/>
+  <text x="118" y="1008" font-size="15" font-weight="700" fill="#242424">统一指标字典</text>
+  <text x="118" y="1082" font-size="13" fill="#616161">补齐跨团队口径</text>
+  <text x="398" y="1008" font-size="15" font-weight="700" fill="#242424">双周知识复盘</text>
+  <text x="398" y="1082" font-size="13" fill="#616161">固定 Wiki 更新节奏</text>
+  <text x="682" y="1008" font-size="15" font-weight="700" fill="#242424">异常等级与审批</text>
+  <text x="682" y="1082" font-size="13" fill="#616161">明确人工确认边界</text>
+  <text x="982" y="1008" font-size="15" font-weight="700" fill="#242424">3 个高价值专项</text>
+  <text x="982" y="1082" font-size="13" fill="#616161">端到端闭环与复制</text>
+
+  <!-- Closing: risks -->
+  <rect x="1312" y="904" width="548" height="238" rx="6" fill="#FFFFFF" stroke="#D1D1D1"/>
+  <text x="1336" y="940" font-size="22" font-weight="700" fill="#242424">治理风险</text>
+  <text x="1336" y="967" font-size="14" fill="#616161">不阻断推进，但必须进入固定复盘</text>
+  <rect x="1336" y="990" width="500" height="38" rx="5" fill="#FFF8E6" stroke="#D6B656"/>
+  <text x="1354" y="1015" font-size="14" fill="#6B4E00">数据源口径尚未完全统一</text>
+  <rect x="1336" y="1038" width="500" height="38" rx="5" fill="#FFF8E6" stroke="#D6B656"/>
+  <text x="1354" y="1063" font-size="14" fill="#6B4E00">权限边界需要持续验证</text>
+  <rect x="1336" y="1086" width="500" height="38" rx="5" fill="#FFF8E6" stroke="#D6B656"/>
+  <text x="1354" y="1111" font-size="14" fill="#6B4E00">知识库复盘周期尚未固定</text>
+</svg>

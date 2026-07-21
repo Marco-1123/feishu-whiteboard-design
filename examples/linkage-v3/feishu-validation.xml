@@ -1,0 +1,25 @@
+<title>飞书画板高级设计方向与双 Skill 联动验证</title>
+<p>本次验证包含两部分：先比较六套新增候选设计语言，再用“设计指导 Skill + 飞书原生 lark-whiteboard”处理同一份复杂阶段复盘材料。候选风格目前只进入实验区，不会自动影响正式输出。</p>
+
+<h1>一、六套新增候选方向</h1>
+<table>
+  <colgroup><col width="130"/><col width="180"/><col width="260"/></colgroup>
+  <thead><tr><th background-color="light-gray">方向</th><th background-color="light-gray">核心特征</th><th background-color="light-gray">更适合的场景</th></tr></thead>
+  <tbody>
+    <tr><td>Carbon Grid</td><td>强网格、强基线、数据密集</td><td>经营复盘、技术报告、运营数据</td></tr>
+    <tr><td>Fluent Layered</td><td>分层表面、空间关系、稳定秩序</td><td>跨团队规划、能力地图、组合管理</td></tr>
+    <tr><td>Material Expressive</td><td>一个强焦点、形状张力、色调层次</td><td>转型、发布、愿景和变化叙事</td></tr>
+    <tr><td>Geist Mono</td><td>黑白主导、字体精确、技术编辑感</td><td>AI 系统、架构、工程战略</td></tr>
+    <tr><td>Polaris Warm</td><td>温和中性色、进度与责任、可信赖</td><td>服务运营、推广采纳、赋能项目</td></tr>
+    <tr><td>Pajamas Bold</td><td>克制紫色、协作张力、模块化编辑</td><td>组织变化、文化、协作与工作坊</td></tr>
+  </tbody>
+</table>
+<whiteboard type="svg" path="@docs/v3-style-candidates.svg"></whiteboard>
+
+<h1>二、双 Skill 联动实测</h1>
+<p>设计 Skill 只输出 Fluent Layered 的颜色、字阶、间距、网格、组件语义和质量门禁；完整原材料不删减地交给原生 lark-whiteboard，由后者决定信息架构、坐标、SVG 与飞书写入。</p>
+<p><b>本轮保留的信息：</b>四项阶段结果、五项分析能力、完整自动分析链路、人工确认边界、五层架构、Skill/Wiki/AGENT.md 沉淀关系、三项治理风险和四步下一阶段规划。</p>
+<whiteboard type="svg" path="@examples/linkage-v3/fluent-layered-linkage.svg"></whiteboard>
+
+<h1>三、验收重点</h1>
+<p>请重点判断三件事：六套候选中哪些值得进入正式风格库；联动画板的信息完整度是否足够；在没有让设计 Skill 接管内容的情况下，视觉秩序和信息表达是否仍然稳定。</p>
