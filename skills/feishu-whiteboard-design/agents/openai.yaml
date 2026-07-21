@@ -1,0 +1,4 @@
+interface:
+  display_name: "飞书画板设计导演"
+  short_description: "自动选择专业风格、配色与排版语言，并交由飞书原生画板完成创作"
+  default_prompt: "使用飞书画板设计导演确定视觉方案，再调用飞书原生 lark-whiteboard 完成内容生成、写入与检查。"

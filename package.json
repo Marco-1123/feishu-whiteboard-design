@@ -1,0 +1,11 @@
+{
+  "name": "feishu-whiteboard-design",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "validate": "npm test && node skills/feishu-whiteboard-design/scripts/check-design-system.mjs"
+  }
+}
+

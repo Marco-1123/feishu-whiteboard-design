@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "styles": {
+    "feishu-blue": {
+      "name": "Feishu Blue",
+      "level": "restrained",
+      "formality": "high",
+      "useWhen": ["work report", "stage review", "plan", "general business", "unknown"],
+      "palette": {
+        "canvas": "#F5F7FA",
+        "surface": "#FFFFFF",
+        "surfaceAlt": "#EEF3FF",
+        "ink": "#1F2329",
+        "muted": "#646A73",
+        "line": "#D9E1F2",
+        "primary": "#3370FF",
+        "secondary": "#1456D9",
+        "positive": "#0F8F6F",
+        "warning": "#9A5B13"
+      },
+      "geometry": "clean white modules, 4-8px radius, thin blue-gray rules, occasional blue left rail",
+      "motifs": ["blue section rail", "numbered tabs", "soft-blue metric band", "hairline dividers"],
+      "dataRule": "Use one blue scale for peers; reserve teal and amber only for explicit positive or warning semantics."
+    },
+    "apple-studio": {
+      "name": "Apple Studio",
+      "level": "restrained",
+      "formality": "high",
+      "useWhen": ["executive summary", "product strategy", "decision", "comparison", "premium minimal"],
+      "palette": {
+        "canvas": "#F5F5F7",
+        "surface": "#FFFFFF",
+        "surfaceAlt": "#F0F3F7",
+        "ink": "#1D1D1F",
+        "muted": "#6E6E73",
+        "line": "#D2D2D7",
+        "primary": "#0071E3",
+        "secondary": "#3A7BD5",
+        "positive": "#18836D",
+        "warning": "#8A5B20"
+      },
+      "geometry": "large calm fields, 6-8px radius, generous internal padding, few but decisive rules",
+      "motifs": ["large statement field", "quiet comparison table", "single blue recommendation outline", "spacious metric row"],
+      "dataRule": "Keep peer data monochrome or blue; use a second semantic color only when the source defines a real status difference."
+    },
+    "linear-command": {
+      "name": "Linear Command",
+      "level": "balanced",
+      "formality": "high",
+      "useWhen": ["technical system", "agent architecture", "workflow", "engineering", "operating model"],
+      "palette": {
+        "canvas": "#F7F7F8",
+        "surface": "#FFFFFF",
+        "surfaceAlt": "#EFF0F7",
+        "ink": "#202124",
+        "muted": "#696B73",
+        "line": "#D7D8E0",
+        "primary": "#5E6AD2",
+        "secondary": "#3D45A5",
+        "positive": "#16856B",
+        "warning": "#8A5A3B"
+      },
+      "geometry": "precise grid, 4-6px radius, compact labels, strong alignment and explicit connectors",
+      "motifs": ["command header", "violet node index", "thin dependency line", "compact status strip"],
+      "dataRule": "Use violet consistently for active structure; semantic status colors appear only in status-bearing components."
+    },
+    "editorial-data": {
+      "name": "Editorial Data",
+      "level": "balanced",
+      "formality": "high",
+      "useWhen": ["research", "industry analysis", "long report", "evidence-rich review", "data narrative"],
+      "palette": {
+        "canvas": "#F7F3EA",
+        "surface": "#FFFCF6",
+        "surfaceAlt": "#E9EEF3",
+        "ink": "#17212B",
+        "muted": "#65717C",
+        "line": "#C9D2DA",
+        "primary": "#245B8A",
+        "secondary": "#4F789D",
+        "positive": "#387866",
+        "warning": "#A35F32"
+      },
+      "geometry": "editorial columns, square or 2px corners, strong section headlines and tabular rhythm",
+      "motifs": ["chapter numeral", "editorial column", "data rail", "evidence footline"],
+      "dataRule": "Use navy for analytical structure and rust only for a sourced exception, decline or risk."
+    },
+    "jade-operations": {
+      "name": "Jade Operations",
+      "level": "balanced",
+      "formality": "medium",
+      "useWhen": ["operations", "service flow", "governance", "capability map", "people and organization"],
+      "palette": {
+        "canvas": "#F3F6F4",
+        "surface": "#FFFFFF",
+        "surfaceAlt": "#E7F2EE",
+        "ink": "#1F2925",
+        "muted": "#66716C",
+        "line": "#CFDDD7",
+        "primary": "#1F8C72",
+        "secondary": "#356D61",
+        "positive": "#167A5F",
+        "warning": "#9A6238"
+      },
+      "geometry": "calm operational lanes, 6px radius, subtle green bands and compact process nodes",
+      "motifs": ["jade lane header", "capability chip", "operating loop", "owner label"],
+      "dataRule": "Use jade as the common system color; amber is limited to unresolved constraints or operational risk."
+    },
+    "cobalt-signal": {
+      "name": "Cobalt Signal",
+      "level": "bold",
+      "formality": "medium",
+      "useWhen": ["innovation", "launch", "vision", "creative strategy", "high-energy internal sharing"],
+      "palette": {
+        "canvas": "#F7F4EC",
+        "surface": "#FFFFFF",
+        "surfaceAlt": "#E8EDFF",
+        "ink": "#181B25",
+        "muted": "#646A78",
+        "line": "#C9D1EA",
+        "primary": "#315EFB",
+        "secondary": "#193BA8",
+        "positive": "#16836C",
+        "warning": "#C4513D"
+      },
+      "geometry": "confident asymmetry, sharp 2-4px corners, oversized numerals and solid cobalt anchors",
+      "motifs": ["cobalt title slab", "oversized metric", "offset index block", "coral exception marker"],
+      "dataRule": "Cobalt carries the whole composition; coral marks at most one explicit exception or decisive callout per region."
+    }
+  }
+}
+
