@@ -1,0 +1,261 @@
+{
+  "version": "1.0",
+  "communication": {
+    "job": "technical-system",
+    "audience": "technical",
+    "purpose": "解释审核智能助手从触发到交付的工程拓扑、运行指标、治理边界和下一阶段建设重点",
+    "tone": "technical",
+    "density": "compact",
+    "preferredStyle": "linear-command"
+  },
+  "inventory": {
+    "claims": [
+      {
+        "id": "claim_architecture",
+        "text": "系统已形成从统一入口、任务编排、数据查询、智能分析到治理交付的可观测闭环。",
+        "detail": "七段主链路由权限、SLO、证据链和人工复核共同约束。",
+        "importance": "critical",
+        "sourceRef": "paragraph-1"
+      },
+      {
+        "id": "claim_governance",
+        "text": "工程稳定性不只取决于模型效果，更取决于数据契约、权限边界和失败降级。",
+        "importance": "high",
+        "sourceRef": "paragraph-3"
+      }
+    ],
+    "metrics": [
+      {
+        "id": "metric_volume",
+        "label": "周任务量",
+        "value": 12800,
+        "unit": "个",
+        "context": "覆盖生产分析任务",
+        "importance": "high",
+        "direction": "up",
+        "sourceRef": "paragraph-1"
+      },
+      {
+        "id": "metric_success",
+        "label": "任务成功率",
+        "value": 99.3,
+        "unit": "%",
+        "context": "生产链路",
+        "importance": "high",
+        "denominator": 100,
+        "target": 99.5,
+        "direction": "up",
+        "sourceRef": "paragraph-1"
+      },
+      {
+        "id": "metric_latency",
+        "label": "P95 响应",
+        "value": 26,
+        "unit": "秒",
+        "context": "SLO 目标小于 30 秒",
+        "importance": "high",
+        "target": 30,
+        "direction": "down",
+        "sourceRef": "paragraph-1"
+      },
+      {
+        "id": "metric_cache",
+        "label": "缓存命中率",
+        "value": 71,
+        "unit": "%",
+        "context": "查询层",
+        "importance": "medium",
+        "denominator": 100,
+        "direction": "up",
+        "sourceRef": "paragraph-1"
+      },
+      {
+        "id": "metric_retry",
+        "label": "自动重试率",
+        "value": 2.4,
+        "unit": "%",
+        "context": "编排层",
+        "importance": "medium",
+        "direction": "down",
+        "sourceRef": "paragraph-1"
+      },
+      {
+        "id": "metric_budget",
+        "label": "错误预算消耗",
+        "value": 43,
+        "unit": "%",
+        "context": "本月",
+        "importance": "medium",
+        "denominator": 100,
+        "direction": "up",
+        "sourceRef": "paragraph-1"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "evidence_ingress",
+        "text": "入口统一接收群聊关键词、队列 ID 与文档上下文，并完成身份和租户权限校验。",
+        "importance": "high",
+        "sourceRef": "paragraph-2"
+      },
+      {
+        "id": "evidence_orchestration",
+        "text": "编排层按意图路由 6 个业务 Skill，并管理超时、重试和降级。",
+        "importance": "high",
+        "sourceRef": "paragraph-2"
+      },
+      {
+        "id": "evidence_query",
+        "text": "查询层连接 14 个数据源，执行 schema 校验、并发控制、缓存和审计。",
+        "importance": "high",
+        "sourceRef": "paragraph-2"
+      },
+      {
+        "id": "evidence_analysis",
+        "text": "分析层完成异常检测、归因、趋势比较和建议生成。",
+        "importance": "high",
+        "sourceRef": "paragraph-2"
+      },
+      {
+        "id": "evidence_knowledge",
+        "text": "知识层通过 Wiki 与检索增强补充口径、案例和历史结论。",
+        "importance": "medium",
+        "sourceRef": "paragraph-2"
+      },
+      {
+        "id": "evidence_delivery",
+        "text": "治理和交付层执行规则 Lint、敏感检查、人工复核，并输出卡片、报告和日志。",
+        "importance": "high",
+        "sourceRef": "paragraph-2"
+      }
+    ],
+    "risks": [
+      {
+        "id": "risk_schema",
+        "text": "数据 schema 漂移可能导致字段解释错误。",
+        "detail": "需要契约测试和异常字段阻断。",
+        "importance": "high",
+        "status": "重点",
+        "sourceRef": "paragraph-3"
+      },
+      {
+        "id": "risk_permission",
+        "text": "跨租户权限边界仍需持续回归。",
+        "importance": "high",
+        "status": "持续验证",
+        "sourceRef": "paragraph-3"
+      },
+      {
+        "id": "risk_burst",
+        "text": "高峰队列突增可能推高 P95。",
+        "importance": "medium",
+        "status": "观察",
+        "sourceRef": "paragraph-3"
+      }
+    ],
+    "actions": [
+      {
+        "id": "action_contract",
+        "text": "补齐数据契约测试并阻断未知 schema。",
+        "importance": "high",
+        "owner": "数据平台",
+        "time": "两周内",
+        "sourceRef": "paragraph-3"
+      },
+      {
+        "id": "action_breaker",
+        "text": "上线查询熔断与高峰降级策略。",
+        "importance": "high",
+        "owner": "编排平台",
+        "time": "本月",
+        "sourceRef": "paragraph-3"
+      },
+      {
+        "id": "action_slo",
+        "text": "建立端到端 SLO 看板和错误预算告警。",
+        "importance": "high",
+        "owner": "SRE",
+        "time": "本月",
+        "sourceRef": "paragraph-3"
+      },
+      {
+        "id": "action_knowledge",
+        "text": "为知识结论增加来源、时效与质量评分。",
+        "importance": "medium",
+        "owner": "知识治理",
+        "time": "下一阶段",
+        "sourceRef": "paragraph-3"
+      }
+    ],
+    "groups": [
+      {
+        "id": "group_runtime",
+        "title": "生产运行主链路",
+        "summary": "入口、编排、查询、分析、知识、治理、交付",
+        "memberRefs": [
+          "evidence_ingress",
+          "evidence_orchestration",
+          "evidence_query",
+          "evidence_analysis",
+          "evidence_knowledge",
+          "evidence_delivery"
+        ],
+        "importance": "critical"
+      },
+      {
+        "id": "group_guardrails",
+        "title": "横向工程护栏",
+        "summary": "身份权限、数据契约、可观测性、失败降级、人工复核",
+        "memberRefs": [
+          "claim_governance",
+          "risk_schema",
+          "risk_permission",
+          "risk_burst"
+        ],
+        "importance": "high"
+      }
+    ]
+  },
+  "relationships": [
+    { "type": "sequence", "from": "evidence_ingress", "to": "evidence_orchestration" },
+    { "type": "sequence", "from": "evidence_orchestration", "to": "evidence_query" },
+    { "type": "sequence", "from": "evidence_query", "to": "evidence_analysis" },
+    { "type": "sequence", "from": "evidence_analysis", "to": "evidence_knowledge" },
+    { "type": "sequence", "from": "evidence_knowledge", "to": "evidence_delivery" },
+    { "type": "contains", "from": "group_runtime", "to": "evidence_ingress" },
+    { "type": "contains", "from": "group_guardrails", "to": "risk_schema" },
+    { "type": "supports", "from": "metric_success", "to": "claim_architecture" },
+    { "type": "measures", "from": "metric_latency", "to": "claim_architecture" },
+    { "type": "risks", "from": "risk_schema", "to": "claim_architecture" },
+    { "type": "progresses-to", "from": "claim_architecture", "to": "action_slo" }
+  ],
+  "integrity": {
+    "sourceLength": 6800,
+    "requiredRefs": [
+      "claim_architecture",
+      "claim_governance",
+      "metric_volume",
+      "metric_success",
+      "metric_latency",
+      "metric_cache",
+      "metric_retry",
+      "metric_budget",
+      "evidence_ingress",
+      "evidence_orchestration",
+      "evidence_query",
+      "evidence_analysis",
+      "evidence_knowledge",
+      "evidence_delivery",
+      "risk_schema",
+      "risk_permission",
+      "risk_burst",
+      "action_contract",
+      "action_breaker",
+      "action_slo",
+      "action_knowledge",
+      "group_runtime",
+      "group_guardrails"
+    ],
+    "uncertainRefs": ["risk_burst"]
+  }
+}

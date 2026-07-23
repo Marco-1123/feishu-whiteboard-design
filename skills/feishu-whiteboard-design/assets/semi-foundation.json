@@ -1,0 +1,104 @@
+{
+  "version": "1.0",
+  "id": "semi-design-whiteboard-adaptation",
+  "source": {
+    "system": "Semi Design",
+    "maintainer": "DouyinFE / ByteDance MED",
+    "package": "@douyinfe/semi-theme-default",
+    "packageVersion": "2.101.1",
+    "references": [
+      "https://semi.design/en-US/start/introduction",
+      "https://semi.design/en-US/basic/space",
+      "https://semi.design/en-US/basic/typography",
+      "https://semi.design/en-US/basic/grid",
+      "https://semi.design/en-US/show/chart"
+    ]
+  },
+  "principles": [
+    "Use a stable, high-quality default foundation before adding stylistic variation.",
+    "Treat color as semantic state or data encoding, never as decoration.",
+    "Use spacing, type hierarchy and alignment before color to create emphasis.",
+    "Allow composition to vary while tokens and component behavior remain coherent.",
+    "Keep data labels direct and preserve exact values, units, targets and uncertainty."
+  ],
+  "spacing": {
+    "baseScale": [0, 2, 4, 8, 12, 16, 20, 24, 32, 40],
+    "whiteboardScale": [4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80],
+    "rules": [
+      "Use 8 as the default local rhythm and 24 or 32 between major regions.",
+      "Increase outer margin before increasing card padding.",
+      "Do not create an empty grid cell solely to preserve a symmetric template."
+    ]
+  },
+  "typography": {
+    "sourceScale": [12, 14, 16, 18, 20, 24, 28, 32],
+    "weights": [400, 600],
+    "whiteboardMinimumBody": 16,
+    "rules": [
+      "Whiteboard body copy starts at 16px even though product UI may use 14px.",
+      "Use 600 for titles and direct labels; reserve heavier emphasis for the page anchor.",
+      "Wrap at semantic phrase boundaries and consume available width before adding a line."
+    ]
+  },
+  "radius": {
+    "sourceScale": [3, 6, 12],
+    "whiteboardDefault": 6,
+    "rules": [
+      "Use 3 or 6 for work-report surfaces and 12 only for a deliberate soft expression.",
+      "Do not mix unrelated radius families on one board."
+    ]
+  },
+  "semanticColors": {
+    "canvas": "#F9F9F9",
+    "surface": "#FFFFFF",
+    "surfaceSubtle": "#F2F3F5",
+    "ink": "#1C1F23",
+    "inkSecondary": "#555B61",
+    "border": "#E6E8EA",
+    "divider": "#ECEEF0",
+    "brand": "#0064FA",
+    "brandStrong": "#004FB3",
+    "brandSoft": "#EAF5FF",
+    "success": "#3BB346",
+    "warning": "#FC8800",
+    "danger": "#F93920"
+  },
+  "dataPalette": {
+    "categorical": [
+      "#5769FF",
+      "#8ED4E7",
+      "#F58700",
+      "#DCB7FC",
+      "#4A9CF7",
+      "#F3CC35",
+      "#FE8090",
+      "#8BD7D2"
+    ],
+    "extended": [
+      "#83B023",
+      "#E9A5E5",
+      "#30A7CE",
+      "#F9C064",
+      "#B171F9",
+      "#77B6F9",
+      "#C88F02",
+      "#FFAAB2",
+      "#33B0AB",
+      "#B6D781",
+      "#D458D4",
+      "#BCC6FF"
+    ],
+    "rules": [
+      "Use one hue family for peer progress measures.",
+      "Use categorical colors only when categories are genuinely different.",
+      "Use warning and danger only for sourced exceptions and pair them with text labels.",
+      "Do not alternate colors to make repeated cards look less repetitive."
+    ]
+  },
+  "adaptationBoundaries": [
+    "Do not copy interactive controls, shadows or hover states into a whiteboard.",
+    "Do not use web-scale 12px or 14px body copy for report content.",
+    "Do not turn every source item into a bordered component.",
+    "Do not allow the design foundation to override source truth or semantic relationships."
+  ]
+}

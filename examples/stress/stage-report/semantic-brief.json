@@ -1,0 +1,256 @@
+{
+  "version": "1.0",
+  "communication": {
+    "job": "stage-review",
+    "audience": "management",
+    "purpose": "完整呈现 H1 阶段成果、增长趋势、能力驱动、当前问题和 H2 三阶段规划",
+    "tone": "formal",
+    "density": "compact",
+    "preferredStyle": "feishu-blue"
+  },
+  "inventory": {
+    "claims": [
+      {
+        "id": "claim_result",
+        "text": "H1 已形成五层稳定能力闭环，H2 重点从单点效率转向规模化复用与统一治理。",
+        "detail": "成果已验证，下一阶段目标是把口径、质量和扩展机制产品化。",
+        "importance": "critical",
+        "sourceRef": "summary"
+      },
+      {
+        "id": "claim_driver",
+        "text": "增长来自统一入口、自动诊断和 Skill/Wiki/AGENT.md 分层复用。",
+        "importance": "high",
+        "sourceRef": "drivers"
+      },
+      {
+        "id": "claim_h2",
+        "text": "H2 以治理夯实、场景扩展和复盘固化三个阶段推进。",
+        "importance": "high",
+        "sourceRef": "plan"
+      }
+    ],
+    "metrics": [
+      {
+        "id": "metric_skills",
+        "label": "生产 Skill",
+        "value": 5,
+        "unit": "个",
+        "context": "另保留 1 个扩展场景",
+        "importance": "high",
+        "target": 6,
+        "direction": "up",
+        "sourceRef": "results"
+      },
+      {
+        "id": "metric_weekly_active",
+        "label": "周活跃任务",
+        "value": 487,
+        "unit": "个",
+        "context": "H2 目标 650",
+        "importance": "high",
+        "series": [120, 186, 244, 318, 402, 487],
+        "target": 650,
+        "direction": "up",
+        "sourceRef": "results"
+      },
+      {
+        "id": "metric_hours",
+        "label": "每周节省人工时间",
+        "value": 33,
+        "unit": "小时",
+        "context": "由 12 小时提升，H2 目标 45 小时",
+        "importance": "high",
+        "series": [12, 16, 19, 24, 29, 33],
+        "target": 45,
+        "direction": "up",
+        "sourceRef": "results"
+      },
+      {
+        "id": "metric_accuracy",
+        "label": "回答准确率",
+        "value": 92.4,
+        "unit": "%",
+        "context": "H2 目标 95%",
+        "importance": "high",
+        "denominator": 100,
+        "target": 95,
+        "direction": "up",
+        "sourceRef": "results"
+      },
+      {
+        "id": "metric_latency",
+        "label": "关键问题 P95",
+        "value": 26,
+        "unit": "秒",
+        "context": "H2 目标小于 25 秒",
+        "importance": "medium",
+        "target": 25,
+        "direction": "down",
+        "sourceRef": "results"
+      },
+      {
+        "id": "metric_errors",
+        "label": "错误结论外发",
+        "value": 0,
+        "unit": "次",
+        "context": "H1",
+        "importance": "high",
+        "direction": "flat",
+        "sourceRef": "results"
+      },
+      {
+        "id": "metric_p0",
+        "label": "P0 修复",
+        "value": 4,
+        "unit": "个",
+        "context": "H1",
+        "importance": "medium",
+        "direction": "flat",
+        "sourceRef": "results"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "evidence_entry",
+        "text": "统一飞书群入口后，用户无需切换数据平台即可发起任务。",
+        "importance": "high",
+        "sourceRef": "drivers"
+      },
+      {
+        "id": "evidence_automation",
+        "text": "自动查询和诊断把单次分析耗时从 30 分钟降低到 2 分钟。",
+        "importance": "high",
+        "sourceRef": "drivers"
+      },
+      {
+        "id": "evidence_layers",
+        "text": "Skill、Wiki 与 AGENT.md 分层后，执行规则和长期知识可以独立维护。",
+        "importance": "high",
+        "sourceRef": "drivers"
+      },
+      {
+        "id": "evidence_capability",
+        "text": "五层能力覆盖数据查询、诊断分析、知识检索、质量治理和结果交付。",
+        "importance": "high",
+        "sourceRef": "capability"
+      }
+    ],
+    "risks": [
+      {
+        "id": "risk_metric",
+        "text": "跨团队指标口径未完全统一。",
+        "detail": "影响横向比较和管理复盘。",
+        "importance": "high",
+        "status": "7 月闭环",
+        "sourceRef": "problems"
+      },
+      {
+        "id": "risk_freshness",
+        "text": "知识库内容存在时效差异。",
+        "detail": "旧结论需要有效期和复核状态。",
+        "importance": "high",
+        "status": "7 月闭环",
+        "sourceRef": "problems"
+      },
+      {
+        "id": "risk_peak",
+        "text": "高峰任务 P95 仍有波动。",
+        "detail": "需要扩容和降级压测。",
+        "importance": "medium",
+        "status": "8 月验证",
+        "sourceRef": "problems"
+      }
+    ],
+    "actions": [
+      {
+        "id": "action_july",
+        "text": "完成指标字典、知识有效期和 SLO 看板。",
+        "importance": "high",
+        "owner": "数据、知识、SRE",
+        "time": "7 月",
+        "sourceRef": "plan"
+      },
+      {
+        "id": "action_august",
+        "text": "扩展到 3 个高价值团队并完成权限、峰值压测。",
+        "importance": "high",
+        "owner": "产品与平台",
+        "time": "8 月",
+        "sourceRef": "plan"
+      },
+      {
+        "id": "action_september",
+        "text": "固化双周复盘，达到周活跃 650、准确率 95%、P95 小于 25 秒。",
+        "detail": "每周节省人工时间达到 45 小时以上。",
+        "importance": "high",
+        "owner": "业务负责人",
+        "time": "9 月",
+        "sourceRef": "plan"
+      }
+    ],
+    "groups": [
+      {
+        "id": "group_drivers",
+        "title": "三项增长驱动",
+        "summary": "统一入口、自动诊断、分层复用",
+        "memberRefs": ["evidence_entry", "evidence_automation", "evidence_layers"],
+        "importance": "high"
+      },
+      {
+        "id": "group_capability",
+        "title": "五层能力闭环",
+        "summary": "查询、分析、知识、治理、交付",
+        "memberRefs": ["evidence_capability", "metric_skills"],
+        "importance": "high"
+      },
+      {
+        "id": "group_h2",
+        "title": "H2 三阶段路线",
+        "summary": "7 月夯实治理，8 月扩展场景，9 月固化复盘",
+        "memberRefs": ["action_july", "action_august", "action_september"],
+        "importance": "critical"
+      }
+    ]
+  },
+  "relationships": [
+    { "type": "causes", "from": "group_drivers", "to": "metric_hours" },
+    { "type": "supports", "from": "evidence_capability", "to": "claim_result" },
+    { "type": "measures", "from": "metric_weekly_active", "to": "claim_result" },
+    { "type": "measures", "from": "metric_accuracy", "to": "claim_result" },
+    { "type": "risks", "from": "risk_metric", "to": "claim_result" },
+    { "type": "risks", "from": "risk_freshness", "to": "claim_result" },
+    { "type": "progresses-to", "from": "claim_result", "to": "claim_h2" },
+    { "type": "sequence", "from": "action_july", "to": "action_august" },
+    { "type": "sequence", "from": "action_august", "to": "action_september" }
+  ],
+  "integrity": {
+    "sourceLength": 11800,
+    "requiredRefs": [
+      "claim_result",
+      "claim_driver",
+      "claim_h2",
+      "metric_skills",
+      "metric_weekly_active",
+      "metric_hours",
+      "metric_accuracy",
+      "metric_latency",
+      "metric_errors",
+      "metric_p0",
+      "evidence_entry",
+      "evidence_automation",
+      "evidence_layers",
+      "evidence_capability",
+      "risk_metric",
+      "risk_freshness",
+      "risk_peak",
+      "action_july",
+      "action_august",
+      "action_september",
+      "group_drivers",
+      "group_capability",
+      "group_h2"
+    ],
+    "uncertainRefs": ["risk_peak"]
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "version": "1.0",
+  "foundation": {
+    "id": "semi-design-whiteboard-adaptation",
+    "source": "Semi Design 2.101.1",
+    "spacingScale": [
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      32,
+      40,
+      48,
+      64,
+      80
+    ],
+    "typeScale": [
+      12,
+      14,
+      16,
+      18,
+      20,
+      24,
+      28,
+      32
+    ],
+    "radiusScale": [
+      3,
+      6,
+      12
+    ],
+    "dataPalette": [
+      "#5769FF",
+      "#8ED4E7",
+      "#F58700",
+      "#DCB7FC",
+      "#4A9CF7",
+      "#F3CC35",
+      "#FE8090",
+      "#8BD7D2"
+    ],
+    "rules": [
+      "Use a stable, high-quality default foundation before adding stylistic variation.",
+      "Treat color as semantic state or data encoding, never as decoration.",
+      "Use spacing, type hierarchy and alignment before color to create emphasis.",
+      "Allow composition to vary while tokens and component behavior remain coherent.",
+      "Keep data labels direct and preserve exact values, units, targets and uncertainty.",
+      "Use one hue family for peer progress measures.",
+      "Use categorical colors only when categories are genuinely different.",
+      "Use warning and danger only for sourced exceptions and pair them with text labels.",
+      "Do not alternate colors to make repeated cards look less repetitive."
+    ]
+  },
+  "style": {
+    "id": "linear-command",
+    "name": "Linear Command",
+    "confidence": "explicit",
+    "reasons": [
+      "explicit user or agent choice"
+    ],
+    "semanticColors": {
+      "canvas": "#F7F7F8",
+      "surface": "#FFFFFF",
+      "surfaceRaised": "#FFFFFF",
+      "surfaceSubtle": "#EFF0F7",
+      "ink": "#202124",
+      "inkSecondary": "#696B73",
+      "border": "#D7D8E0",
+      "divider": "#E5E6EB",
+      "brand": "#5E6AD2",
+      "brandStrong": "#3D45A5",
+      "brandSoft": "#E8E9FF",
+      "info": "#5363D5",
+      "success": "#16856B",
+      "warning": "#8A5A3B",
+      "danger": "#B74245",
+      "highlight": "#7D57C2"
+    }
+  },
+  "page": {
+    "archetype": "system-map",
+    "aspectRatio": {
+      "target": 1.6,
+      "minimum": 1.35,
+      "maximum": 2.1
+    },
+    "density": "compact",
+    "grid": "12-column precise grid",
+    "balance": "The topology occupies the main field; outcomes, interfaces and maturity signals sit in compact edge regions.",
+    "majorRegionCount": 6
+  },
+  "hierarchy": {
+    "anchorRef": "claim_architecture",
+    "primaryRefs": [
+      "claim_architecture",
+      "group_runtime",
+      "claim_governance",
+      "metric_volume",
+      "metric_success",
+      "metric_latency",
+      "evidence_ingress",
+      "evidence_orchestration",
+      "evidence_query",
+      "evidence_analysis",
+      "evidence_delivery",
+      "risk_schema",
+      "risk_permission",
+      "action_contract",
+      "action_breaker",
+      "action_slo",
+      "group_guardrails"
+    ],
+    "secondaryRefs": [
+      "metric_cache",
+      "metric_retry",
+      "metric_budget",
+      "evidence_knowledge",
+      "risk_burst",
+      "action_knowledge"
+    ],
+    "supportingRefs": []
+  },
+  "regions": [
+    {
+      "id": "anchor",
+      "role": "communication anchor",
+      "component": "statement-block",
+      "sourceRefs": [
+        "claim_architecture"
+      ],
+      "span": "full",
+      "emphasis": "anchor",
+      "readingOrder": 1,
+      "contentPolicy": "verbatim",
+      "minHeight": 112,
+      "maxLines": 4,
+      "adjacentTo": []
+    },
+    {
+      "id": "metrics",
+      "role": "progress and targets",
+      "component": "progress-group",
+      "sourceRefs": [
+        "metric_volume",
+        "metric_success",
+        "metric_latency",
+        "metric_cache",
+        "metric_retry",
+        "metric_budget"
+      ],
+      "span": "full",
+      "emphasis": "primary",
+      "readingOrder": 2,
+      "contentPolicy": "numeric",
+      "minHeight": 132,
+      "maxLines": 3,
+      "adjacentTo": [
+        "anchor"
+      ]
+    },
+    {
+      "id": "structure",
+      "role": "capability topology",
+      "component": "capability-map",
+      "sourceRefs": [
+        "claim_governance",
+        "group_runtime",
+        "group_guardrails"
+      ],
+      "span": "wide",
+      "emphasis": "primary",
+      "readingOrder": 3,
+      "contentPolicy": "relational",
+      "minHeight": 176,
+      "maxLines": 5,
+      "adjacentTo": [
+        "metrics"
+      ]
+    },
+    {
+      "id": "evidence",
+      "role": "supporting evidence",
+      "component": "evidence-table",
+      "sourceRefs": [
+        "evidence_ingress",
+        "evidence_orchestration",
+        "evidence_query",
+        "evidence_analysis",
+        "evidence_delivery",
+        "evidence_knowledge"
+      ],
+      "span": "wide",
+      "emphasis": "secondary",
+      "readingOrder": 4,
+      "contentPolicy": "structured",
+      "minHeight": 128,
+      "maxLines": 5,
+      "adjacentTo": [
+        "structure"
+      ]
+    },
+    {
+      "id": "risks",
+      "role": "risks and constraints",
+      "component": "risk-register",
+      "sourceRefs": [
+        "risk_schema",
+        "risk_permission",
+        "risk_burst"
+      ],
+      "span": "half",
+      "emphasis": "secondary",
+      "readingOrder": 5,
+      "contentPolicy": "structured",
+      "minHeight": 128,
+      "maxLines": 5,
+      "adjacentTo": [
+        "evidence"
+      ]
+    },
+    {
+      "id": "actions",
+      "role": "commitments and next moves",
+      "component": "action-plan",
+      "sourceRefs": [
+        "action_contract",
+        "action_breaker",
+        "action_slo",
+        "action_knowledge"
+      ],
+      "span": "wide",
+      "emphasis": "secondary",
+      "readingOrder": 6,
+      "contentPolicy": "structured",
+      "minHeight": 120,
+      "maxLines": 4,
+      "adjacentTo": [
+        "risks",
+        "structure"
+      ]
+    }
+  ],
+  "componentRules": {
+    "allowed": [
+      "statement-block",
+      "progress-group",
+      "capability-map",
+      "evidence-table",
+      "risk-register",
+      "action-plan"
+    ],
+    "forbidden": [
+      "title-block",
+      "metric-card",
+      "trend-chart",
+      "status-board",
+      "comparison-matrix",
+      "process-chain",
+      "swimlane",
+      "roadmap",
+      "variance-bridge"
+    ],
+    "dataEncodings": [
+      "direct numeric labels with units and context",
+      "length for progress against a real denominator",
+      "semantic risk color paired with explicit status text"
+    ]
+  },
+  "integrity": {
+    "requiredRefs": [
+      "claim_architecture",
+      "claim_governance",
+      "metric_volume",
+      "metric_success",
+      "metric_latency",
+      "metric_cache",
+      "metric_retry",
+      "metric_budget",
+      "evidence_ingress",
+      "evidence_orchestration",
+      "evidence_query",
+      "evidence_analysis",
+      "evidence_knowledge",
+      "evidence_delivery",
+      "risk_schema",
+      "risk_permission",
+      "risk_burst",
+      "action_contract",
+      "action_breaker",
+      "action_slo",
+      "action_knowledge",
+      "group_runtime",
+      "group_guardrails"
+    ],
+    "coveredRefs": [
+      "claim_architecture",
+      "metric_volume",
+      "metric_success",
+      "metric_latency",
+      "metric_cache",
+      "metric_retry",
+      "metric_budget",
+      "claim_governance",
+      "group_runtime",
+      "group_guardrails",
+      "evidence_ingress",
+      "evidence_orchestration",
+      "evidence_query",
+      "evidence_analysis",
+      "evidence_delivery",
+      "evidence_knowledge",
+      "risk_schema",
+      "risk_permission",
+      "risk_burst",
+      "action_contract",
+      "action_breaker",
+      "action_slo",
+      "action_knowledge"
+    ],
+    "uncoveredRefs": [],
+    "policy": "Preserve every required reference. Recompose, nest or widen before omitting information. Supporting references may be compacted but never fabricated."
+  },
+  "qualityGates": [
+    "All critical, high and medium source references are covered",
+    "Canvas aspect ratio stays between 1.35 and 2.10",
+    "No text overflow, clipping, rule collision or unintended overlap",
+    "No accidental empty structural hole or narrow closing strip",
+    "Peer elements share baselines, spacing and color semantics",
+    "Metrics retain label, value, unit and context",
+    "Visual grammar matches the declared semantic relationship",
+    "Body text remains at least 16px",
+    "Live Feishu image is queried and visually inspected after writing"
+  ],
+  "connectionPolicy": {
+    "statusChecksPerTask": 1,
+    "automaticLoginRetries": 0,
+    "writeRetries": 1,
+    "reuseIdempotencyToken": true
+  }
+}

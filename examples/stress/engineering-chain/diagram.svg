@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#F7F7F8"/>
+
+  <text x="80" y="72" font-size="38" font-weight="700" fill="#202124">审核智能助手端到端工程链路</text>
+  <text x="80" y="108" font-size="18" fill="#696B73">从飞书群触发到可信交付：七段主链路、横向工程护栏与生产 SLO</text>
+  <rect x="80" y="132" width="1760" height="88" rx="4" fill="#FFFFFF" stroke="#D7D8E0"/>
+  <rect x="80" y="132" width="8" height="88" rx="4" fill="#5E6AD2"/>
+  <text x="112" y="164" font-size="15" font-weight="600" fill="#5E6AD2">架构判断</text>
+  <text x="112" y="196" font-size="23" font-weight="600" fill="#202124">稳定性来自“链路可观测 + 数据契约 + 权限边界 + 失败降级”，而不只来自模型效果。</text>
+
+  <g>
+    <rect x="80" y="244" width="270" height="102" rx="4" fill="#FFFFFF" stroke="#D7D8E0"/>
+    <text x="104" y="274" font-size="14" font-weight="600" fill="#696B73">周任务量</text>
+    <text x="104" y="316" font-size="32" font-weight="700" fill="#5E6AD2">12,800</text>
+    <text x="224" y="316" font-size="16" fill="#696B73">个</text>
+    <rect x="370" y="244" width="270" height="102" rx="4" fill="#FFFFFF" stroke="#D7D8E0"/>
+    <text x="394" y="274" font-size="14" font-weight="600" fill="#696B73">任务成功率</text>
+    <text x="394" y="316" font-size="32" font-weight="700" fill="#5E6AD2">99.3%</text>
+    <text x="508" y="316" font-size="14" fill="#16856B">目标 99.5%</text>
+    <rect x="660" y="244" width="270" height="102" rx="4" fill="#FFFFFF" stroke="#D7D8E0"/>
+    <text x="684" y="274" font-size="14" font-weight="600" fill="#696B73">P95 响应</text>
+    <text x="684" y="316" font-size="32" font-weight="700" fill="#5E6AD2">26s</text>
+    <text x="760" y="316" font-size="14" fill="#16856B">SLO &lt; 30s</text>
+    <rect x="950" y="244" width="270" height="102" rx="4" fill="#FFFFFF" stroke="#D7D8E0"/>
+    <text x="974" y="274" font-size="14" font-weight="600" fill="#696B73">缓存命中率</text>
+    <text x="974" y="316" font-size="32" font-weight="700" fill="#5E6AD2">71%</text>
+    <rect x="1240" y="244" width="270" height="102" rx="4" fill="#FFFFFF" stroke="#D7D8E0"/>
+    <text x="1264" y="274" font-size="14" font-weight="600" fill="#696B73">自动重试率</text>
+    <text x="1264" y="316" font-size="32" font-weight="700" fill="#5E6AD2">2.4%</text>
+    <rect x="1530" y="244" width="310" height="102" rx="4" fill="#FFFFFF" stroke="#D7D8E0"/>
+    <text x="1554" y="274" font-size="14" font-weight="600" fill="#696B73">错误预算消耗</text>
+    <text x="1554" y="316" font-size="32" font-weight="700" fill="#8A5A3B">43%</text>
+    <line x1="1640" y1="300" x2="1806" y2="300" stroke="#E5E6EB" stroke-width="12" stroke-linecap="round"/>
+    <line x1="1640" y1="300" x2="1711" y2="300" stroke="#8A5A3B" stroke-width="12" stroke-linecap="round"/>
+  </g>
+
+  <rect x="80" y="374" width="1280" height="372" rx="4" fill="#FFFFFF" stroke="#D7D8E0"/>
+  <text x="108" y="410" font-size="22" font-weight="600" fill="#202124">生产运行主链路</text>
+  <text x="108" y="437" font-size="15" fill="#696B73">每个阶段保持明确输入、责任、输出与观测点</text>
+
+  <g>
+    <rect x="108" y="474" width="175" height="166" rx="4" fill="#EFF0F7" stroke="#D7D8E0"/>
+    <rect x="124" y="490" width="38" height="26" rx="4" fill="#E8E9FF"/>
+    <text x="143" y="509" text-anchor="middle" font-size="13" font-weight="600" fill="#5E6AD2">01</text>
+    <text x="124" y="548" font-size="19" font-weight="600" fill="#202124">统一入口</text>
+    <text x="124" y="578" font-size="15" fill="#696B73">群聊 / 队列 / 文档</text>
+    <text x="124" y="604" font-size="15" fill="#696B73">身份与租户校验</text>
+
+    <line x1="283" y1="557" x2="312" y2="557" stroke="#5E6AD2" stroke-width="2"/>
+    <polygon points="312,551 322,557 312,563" fill="#5E6AD2"/>
+
+    <rect x="322" y="474" width="175" height="166" rx="4" fill="#FFFFFF" stroke="#5E6AD2" stroke-width="2"/>
+    <rect x="338" y="490" width="38" height="26" rx="4" fill="#E8E9FF"/>
+    <text x="357" y="509" text-anchor="middle" font-size="13" font-weight="600" fill="#5E6AD2">02</text>
+    <text x="338" y="548" font-size="19" font-weight="600" fill="#202124">路由编排</text>
+    <text x="338" y="578" font-size="15" fill="#696B73">意图识别 / Skill</text>
+    <text x="338" y="604" font-size="15" fill="#696B73">超时 / 重试 / 降级</text>
+
+    <line x1="497" y1="557" x2="526" y2="557" stroke="#5E6AD2" stroke-width="2"/>
+    <polygon points="526,551 536,557 526,563" fill="#5E6AD2"/>
+
+    <rect x="536" y="474" width="175" height="166" rx="4" fill="#FFFFFF" stroke="#D7D8E0"/>
+    <rect x="552" y="490" width="38" height="26" rx="4" fill="#E8E9FF"/>
+    <text x="571" y="509" text-anchor="middle" font-size="13" font-weight="600" fill="#5E6AD2">03</text>
+    <text x="552" y="548" font-size="19" font-weight="600" fill="#202124">数据查询</text>
+    <text x="552" y="578" font-size="15" fill="#696B73">14 数据源 / 缓存</text>
+    <text x="552" y="604" font-size="15" fill="#696B73">Schema / 并发 / 审计</text>
+
+    <line x1="711" y1="557" x2="740" y2="557" stroke="#5E6AD2" stroke-width="2"/>
+    <polygon points="740,551 750,557 740,563" fill="#5E6AD2"/>
+
+    <rect x="750" y="474" width="175" height="166" rx="4" fill="#FFFFFF" stroke="#D7D8E0"/>
+    <rect x="766" y="490" width="38" height="26" rx="4" fill="#E8E9FF"/>
+    <text x="785" y="509" text-anchor="middle" font-size="13" font-weight="600" fill="#5E6AD2">04</text>
+    <text x="766" y="548" font-size="19" font-weight="600" fill="#202124">智能分析</text>
+    <text x="766" y="578" font-size="15" fill="#696B73">异常 / 归因 / 趋势</text>
+    <text x="766" y="604" font-size="15" fill="#696B73">建议与证据链</text>
+
+    <line x1="925" y1="557" x2="954" y2="557" stroke="#5E6AD2" stroke-width="2"/>
+    <polygon points="954,551 964,557 954,563" fill="#5E6AD2"/>
+
+    <rect x="964" y="474" width="175" height="166" rx="4" fill="#FFFFFF" stroke="#D7D8E0"/>
+    <rect x="980" y="490" width="38" height="26" rx="4" fill="#E8E9FF"/>
+    <text x="999" y="509" text-anchor="middle" font-size="13" font-weight="600" fill="#5E6AD2">05</text>
+    <text x="980" y="548" font-size="19" font-weight="600" fill="#202124">知识增强</text>
+    <text x="980" y="578" font-size="15" fill="#696B73">Wiki / RAG / 案例</text>
+    <text x="980" y="604" font-size="15" fill="#696B73">口径与历史结论</text>
+
+    <line x1="1139" y1="557" x2="1168" y2="557" stroke="#5E6AD2" stroke-width="2"/>
+    <polygon points="1168,551 1178,557 1168,563" fill="#5E6AD2"/>
+
+    <rect x="1178" y="474" width="154" height="166" rx="4" fill="#EFF0F7" stroke="#D7D8E0"/>
+    <rect x="1194" y="490" width="38" height="26" rx="4" fill="#E8E9FF"/>
+    <text x="1213" y="509" text-anchor="middle" font-size="13" font-weight="600" fill="#5E6AD2">06-07</text>
+    <text x="1194" y="548" font-size="19" font-weight="600" fill="#202124">治理交付</text>
+    <text x="1194" y="578" font-size="15" fill="#696B73">Lint / 复核 / 脱敏</text>
+    <text x="1194" y="604" font-size="15" fill="#696B73">卡片 / 报告 / 日志</text>
+  </g>
+
+  <rect x="108" y="664" width="1224" height="56" rx="4" fill="#EFF0F7"/>
+  <text x="132" y="688" font-size="14" font-weight="600" fill="#5E6AD2">横向护栏</text>
+  <text x="132" y="709" font-size="15" fill="#202124">身份权限　·　数据契约　·　调用审计　·　链路追踪　·　错误预算　·　人工复核</text>
+
+  <rect x="1384" y="374" width="456" height="372" rx="4" fill="#FFFFFF" stroke="#D7D8E0"/>
+  <text x="1412" y="410" font-size="22" font-weight="600" fill="#202124">运行状态与关键风险</text>
+  <text x="1412" y="437" font-size="15" fill="#696B73">状态色只用于真实例外</text>
+  <text x="1412" y="477" font-size="15" font-weight="600" fill="#202124">成功率</text>
+  <line x1="1510" y1="471" x2="1788" y2="471" stroke="#E5E6EB" stroke-width="12" stroke-linecap="round"/>
+  <line x1="1510" y1="471" x2="1786" y2="471" stroke="#5E6AD2" stroke-width="12" stroke-linecap="round"/>
+  <text x="1800" y="478" font-size="14" fill="#696B73">99.3%</text>
+  <text x="1412" y="519" font-size="15" font-weight="600" fill="#202124">缓存命中</text>
+  <line x1="1510" y1="513" x2="1788" y2="513" stroke="#E5E6EB" stroke-width="12" stroke-linecap="round"/>
+  <line x1="1510" y1="513" x2="1707" y2="513" stroke="#5E6AD2" stroke-width="12" stroke-linecap="round"/>
+  <text x="1800" y="520" font-size="14" fill="#696B73">71%</text>
+  <text x="1412" y="561" font-size="15" font-weight="600" fill="#202124">错误预算</text>
+  <line x1="1510" y1="555" x2="1788" y2="555" stroke="#E5E6EB" stroke-width="12" stroke-linecap="round"/>
+  <line x1="1510" y1="555" x2="1630" y2="555" stroke="#8A5A3B" stroke-width="12" stroke-linecap="round"/>
+  <text x="1800" y="562" font-size="14" fill="#696B73">43%</text>
+
+  <rect x="1412" y="594" width="400" height="42" rx="4" fill="#FFF8F2" stroke="#E7D4C7"/>
+  <circle cx="1431" cy="615" r="5" fill="#8A5A3B"/>
+  <text x="1446" y="620" font-size="15" font-weight="600" fill="#202124">Schema 漂移：契约测试与未知字段阻断</text>
+  <rect x="1412" y="644" width="400" height="42" rx="4" fill="#FFF8F2" stroke="#E7D4C7"/>
+  <circle cx="1431" cy="665" r="5" fill="#8A5A3B"/>
+  <text x="1446" y="670" font-size="15" font-weight="600" fill="#202124">权限边界：跨租户持续回归</text>
+  <rect x="1412" y="694" width="400" height="32" rx="4" fill="#F5F6FA" stroke="#D7D8E0"/>
+  <circle cx="1431" cy="710" r="5" fill="#5E6AD2"/>
+  <text x="1446" y="715" font-size="14" fill="#202124">高峰队列：压测容量与自动降级</text>
+
+  <rect x="80" y="774" width="1120" height="226" rx="4" fill="#FFFFFF" stroke="#D7D8E0"/>
+  <text x="108" y="812" font-size="22" font-weight="600" fill="#202124">下一阶段工程建设</text>
+  <text x="108" y="839" font-size="15" fill="#696B73">四项行动分别落在数据、编排、SRE 与知识治理</text>
+  <g>
+    <rect x="108" y="870" width="246" height="96" rx="4" fill="#EFF0F7"/>
+    <text x="128" y="899" font-size="16" font-weight="600" fill="#202124">数据契约测试</text>
+    <text x="128" y="927" font-size="14" fill="#696B73">未知 Schema 自动阻断</text>
+    <text x="128" y="951" font-size="13" font-weight="600" fill="#5E6AD2">数据平台 · 两周内</text>
+    <rect x="372" y="870" width="246" height="96" rx="4" fill="#EFF0F7"/>
+    <text x="392" y="899" font-size="16" font-weight="600" fill="#202124">查询熔断与降级</text>
+    <text x="392" y="927" font-size="14" fill="#696B73">峰值保护与失败回退</text>
+    <text x="392" y="951" font-size="13" font-weight="600" fill="#5E6AD2">编排平台 · 本月</text>
+    <rect x="636" y="870" width="246" height="96" rx="4" fill="#EFF0F7"/>
+    <text x="656" y="899" font-size="16" font-weight="600" fill="#202124">端到端 SLO 看板</text>
+    <text x="656" y="927" font-size="14" fill="#696B73">错误预算与链路告警</text>
+    <text x="656" y="951" font-size="13" font-weight="600" fill="#5E6AD2">SRE · 本月</text>
+    <rect x="900" y="870" width="272" height="96" rx="4" fill="#EFF0F7"/>
+    <text x="920" y="899" font-size="16" font-weight="600" fill="#202124">知识质量评估</text>
+    <text x="920" y="927" font-size="14" fill="#696B73">来源、时效与质量评分</text>
+    <text x="920" y="951" font-size="13" font-weight="600" fill="#5E6AD2">知识治理 · 下一阶段</text>
+  </g>
+
+  <rect x="1228" y="774" width="612" height="226" rx="4" fill="#FFFFFF" stroke="#D7D8E0"/>
+  <text x="1256" y="812" font-size="22" font-weight="600" fill="#202124">接口与责任边界</text>
+  <text x="1256" y="848" font-size="15" font-weight="600" fill="#5E6AD2">输入契约</text>
+  <text x="1370" y="848" font-size="15" fill="#202124">身份、租户、任务意图、数据口径</text>
+  <line x1="1256" y1="866" x2="1812" y2="866" stroke="#E5E6EB"/>
+  <text x="1256" y="896" font-size="15" font-weight="600" fill="#5E6AD2">输出契约</text>
+  <text x="1370" y="896" font-size="15" fill="#202124">结论、证据、风险、建议、追踪 ID</text>
+  <line x1="1256" y1="914" x2="1812" y2="914" stroke="#E5E6EB"/>
+  <text x="1256" y="944" font-size="15" font-weight="600" fill="#5E6AD2">人工边界</text>
+  <text x="1370" y="944" font-size="15" fill="#202124">高风险动作审批，异常结论复核</text>
+  <line x1="1256" y1="962" x2="1812" y2="962" stroke="#E5E6EB"/>
+  <text x="1256" y="989" font-size="13" fill="#696B73">观察重点：把稳定性问题定位到具体阶段，而不是把失败统一归因于模型。</text>
+</svg>

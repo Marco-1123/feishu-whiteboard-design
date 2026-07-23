@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#F5F7FA"/>
+  <text x="80" y="70" font-size="38" font-weight="700" fill="#1F2329">审核智能助手 2026 H1 阶段复盘与 H2 规划</text>
+  <text x="80" y="106" font-size="18" fill="#646A73">从阶段成果、增长趋势、能力驱动到三阶段规模化路线</text>
+
+  <rect x="80" y="132" width="1760" height="90" rx="6" fill="#FFFFFF" stroke="#D9E1F2"/>
+  <rect x="80" y="132" width="8" height="90" rx="4" fill="#3370FF"/>
+  <text x="112" y="165" font-size="15" font-weight="600" fill="#3370FF">核心判断</text>
+  <text x="112" y="198" font-size="23" font-weight="600" fill="#1F2329">H1 已形成五层稳定能力闭环；H2 重点从单点效率转向规模化复用、统一口径与质量治理。</text>
+
+  <g>
+    <rect x="80" y="246" width="330" height="126" rx="6" fill="#FFFFFF" stroke="#D9E1F2"/>
+    <text x="106" y="278" font-size="14" font-weight="600" fill="#646A73">生产 Skill</text>
+    <text x="106" y="326" font-size="36" font-weight="700" fill="#3370FF">5 + 1</text>
+    <text x="106" y="353" font-size="14" fill="#646A73">5 个上线 · 1 个扩展场景</text>
+    <rect x="430" y="246" width="330" height="126" rx="6" fill="#FFFFFF" stroke="#D9E1F2"/>
+    <text x="456" y="278" font-size="14" font-weight="600" fill="#646A73">周活跃任务</text>
+    <text x="456" y="326" font-size="36" font-weight="700" fill="#3370FF">487</text>
+    <text x="542" y="326" font-size="16" fill="#646A73">目标 650</text>
+    <text x="456" y="353" font-size="14" fill="#0F8F6F">由 120 连续增长</text>
+    <rect x="780" y="246" width="330" height="126" rx="6" fill="#FFFFFF" stroke="#D9E1F2"/>
+    <text x="806" y="278" font-size="14" font-weight="600" fill="#646A73">每周节省人工时间</text>
+    <text x="806" y="326" font-size="36" font-weight="700" fill="#3370FF">33h</text>
+    <text x="900" y="326" font-size="16" fill="#646A73">目标 45h</text>
+    <text x="806" y="353" font-size="14" fill="#0F8F6F">由 12 小时提升</text>
+    <rect x="1130" y="246" width="330" height="126" rx="6" fill="#FFFFFF" stroke="#D9E1F2"/>
+    <text x="1156" y="278" font-size="14" font-weight="600" fill="#646A73">回答准确率</text>
+    <text x="1156" y="326" font-size="36" font-weight="700" fill="#3370FF">92.4%</text>
+    <text x="1280" y="326" font-size="16" fill="#646A73">目标 95%</text>
+    <rect x="1480" y="246" width="360" height="126" rx="6" fill="#FFFFFF" stroke="#D9E1F2"/>
+    <text x="1506" y="278" font-size="14" font-weight="600" fill="#646A73">质量与响应</text>
+    <text x="1506" y="319" font-size="26" font-weight="700" fill="#3370FF">26s</text>
+    <text x="1582" y="319" font-size="14" fill="#646A73">P95 · 目标 &lt;25s</text>
+    <text x="1506" y="350" font-size="15" fill="#0F8F6F">0 错误外发　·　4 个 P0 修复</text>
+  </g>
+
+  <rect x="80" y="400" width="1080" height="386" rx="6" fill="#FFFFFF" stroke="#D9E1F2"/>
+  <text x="108" y="438" font-size="22" font-weight="600" fill="#1F2329">六周增长趋势</text>
+  <text x="108" y="465" font-size="15" fill="#646A73">使用规模与节省时间同步提升，增长不是单次波动</text>
+
+  <line x1="140" y1="690" x2="720" y2="690" stroke="#D9E1F2"/>
+  <line x1="140" y1="510" x2="140" y2="690" stroke="#D9E1F2"/>
+  <polyline points="160,650 264,622 368,590 472,548 576,506 680,470" fill="none" stroke="#3370FF" stroke-width="4"/>
+  <circle cx="160" cy="650" r="6" fill="#FFFFFF" stroke="#3370FF" stroke-width="3"/>
+  <circle cx="264" cy="622" r="6" fill="#FFFFFF" stroke="#3370FF" stroke-width="3"/>
+  <circle cx="368" cy="590" r="6" fill="#FFFFFF" stroke="#3370FF" stroke-width="3"/>
+  <circle cx="472" cy="548" r="6" fill="#FFFFFF" stroke="#3370FF" stroke-width="3"/>
+  <circle cx="576" cy="506" r="6" fill="#FFFFFF" stroke="#3370FF" stroke-width="3"/>
+  <circle cx="680" cy="470" r="7" fill="#3370FF"/>
+  <text x="160" y="674" text-anchor="middle" font-size="13" fill="#646A73">120</text>
+  <text x="264" y="646" text-anchor="middle" font-size="13" fill="#646A73">186</text>
+  <text x="368" y="614" text-anchor="middle" font-size="13" fill="#646A73">244</text>
+  <text x="472" y="572" text-anchor="middle" font-size="13" fill="#646A73">318</text>
+  <text x="576" y="530" text-anchor="middle" font-size="13" fill="#646A73">402</text>
+  <text x="680" y="452" text-anchor="middle" font-size="14" font-weight="600" fill="#3370FF">487</text>
+  <text x="430" y="728" text-anchor="middle" font-size="14" fill="#646A73">周活跃任务</text>
+
+  <line x1="770" y1="690" x2="1090" y2="690" stroke="#D9E1F2"/>
+  <rect x="792" y="642" width="28" height="48" rx="3" fill="#DCE7FF"/>
+  <rect x="838" y="626" width="28" height="64" rx="3" fill="#C9DAFF"/>
+  <rect x="884" y="610" width="28" height="80" rx="3" fill="#91B4FF"/>
+  <rect x="930" y="590" width="28" height="100" rx="3" fill="#5B8CFF"/>
+  <rect x="976" y="566" width="28" height="124" rx="3" fill="#3370FF"/>
+  <rect x="1022" y="550" width="28" height="140" rx="3" fill="#1456D9"/>
+  <text x="806" y="632" text-anchor="middle" font-size="12" fill="#646A73">12</text>
+  <text x="852" y="616" text-anchor="middle" font-size="12" fill="#646A73">16</text>
+  <text x="898" y="600" text-anchor="middle" font-size="12" fill="#646A73">19</text>
+  <text x="944" y="580" text-anchor="middle" font-size="12" fill="#646A73">24</text>
+  <text x="990" y="556" text-anchor="middle" font-size="12" fill="#646A73">29</text>
+  <text x="1036" y="540" text-anchor="middle" font-size="13" font-weight="600" fill="#3370FF">33h</text>
+  <text x="920" y="728" text-anchor="middle" font-size="14" fill="#646A73">每周节省人工时间</text>
+
+  <rect x="1188" y="400" width="652" height="386" rx="6" fill="#FFFFFF" stroke="#D9E1F2"/>
+  <text x="1216" y="438" font-size="22" font-weight="600" fill="#1F2329">三项增长驱动与五层能力</text>
+  <text x="1216" y="465" font-size="15" fill="#646A73">把增长机制与能力底座放在同一解释框架中</text>
+  <g>
+    <rect x="1216" y="494" width="188" height="94" rx="6" fill="#EEF3FF"/>
+    <text x="1236" y="524" font-size="16" font-weight="600" fill="#1F2329">统一入口</text>
+    <text x="1236" y="552" font-size="14" fill="#646A73">飞书群内直接发起</text>
+    <text x="1236" y="575" font-size="13" fill="#3370FF">降低使用门槛</text>
+    <rect x="1420" y="494" width="188" height="94" rx="6" fill="#EEF3FF"/>
+    <text x="1440" y="524" font-size="16" font-weight="600" fill="#1F2329">自动诊断</text>
+    <text x="1440" y="552" font-size="14" fill="#646A73">30 min → 2 min</text>
+    <text x="1440" y="575" font-size="13" fill="#3370FF">效率直接提升</text>
+    <rect x="1624" y="494" width="188" height="94" rx="6" fill="#EEF3FF"/>
+    <text x="1644" y="524" font-size="16" font-weight="600" fill="#1F2329">分层复用</text>
+    <text x="1644" y="552" font-size="14" fill="#646A73">Skill / Wiki / Agent</text>
+    <text x="1644" y="575" font-size="13" fill="#3370FF">规则知识独立维护</text>
+  </g>
+
+  <text x="1216" y="632" font-size="15" font-weight="600" fill="#1F2329">五层能力闭环</text>
+  <g>
+    <rect x="1216" y="654" width="108" height="68" rx="4" fill="#FFFFFF" stroke="#D9E1F2"/>
+    <text x="1270" y="681" text-anchor="middle" font-size="14" font-weight="600" fill="#3370FF">查询</text>
+    <text x="1270" y="704" text-anchor="middle" font-size="12" fill="#646A73">多源数据</text>
+    <line x1="1324" y1="688" x2="1346" y2="688" stroke="#3370FF" stroke-width="2"/>
+    <polygon points="1346,683 1355,688 1346,693" fill="#3370FF"/>
+    <rect x="1355" y="654" width="108" height="68" rx="4" fill="#FFFFFF" stroke="#D9E1F2"/>
+    <text x="1409" y="681" text-anchor="middle" font-size="14" font-weight="600" fill="#3370FF">分析</text>
+    <text x="1409" y="704" text-anchor="middle" font-size="12" fill="#646A73">诊断归因</text>
+    <line x1="1463" y1="688" x2="1485" y2="688" stroke="#3370FF" stroke-width="2"/>
+    <polygon points="1485,683 1494,688 1485,693" fill="#3370FF"/>
+    <rect x="1494" y="654" width="108" height="68" rx="4" fill="#FFFFFF" stroke="#D9E1F2"/>
+    <text x="1548" y="681" text-anchor="middle" font-size="14" font-weight="600" fill="#3370FF">知识</text>
+    <text x="1548" y="704" text-anchor="middle" font-size="12" fill="#646A73">口径案例</text>
+    <line x1="1602" y1="688" x2="1624" y2="688" stroke="#3370FF" stroke-width="2"/>
+    <polygon points="1624,683 1633,688 1624,693" fill="#3370FF"/>
+    <rect x="1633" y="654" width="80" height="68" rx="4" fill="#FFFFFF" stroke="#D9E1F2"/>
+    <text x="1673" y="681" text-anchor="middle" font-size="14" font-weight="600" fill="#3370FF">治理</text>
+    <text x="1673" y="704" text-anchor="middle" font-size="12" fill="#646A73">质量权限</text>
+    <line x1="1713" y1="688" x2="1735" y2="688" stroke="#3370FF" stroke-width="2"/>
+    <polygon points="1735,683 1744,688 1735,693" fill="#3370FF"/>
+    <rect x="1744" y="654" width="68" height="68" rx="4" fill="#FFFFFF" stroke="#D9E1F2"/>
+    <text x="1778" y="681" text-anchor="middle" font-size="14" font-weight="600" fill="#3370FF">交付</text>
+    <text x="1778" y="704" text-anchor="middle" font-size="12" fill="#646A73">卡片报告</text>
+  </g>
+  <text x="1216" y="754" font-size="13" fill="#646A73">证据：五类能力已在真实任务中连续运行，错误结论外发保持为 0。</text>
+
+  <rect x="80" y="814" width="1120" height="190" rx="6" fill="#FFFFFF" stroke="#D9E1F2"/>
+  <text x="108" y="852" font-size="22" font-weight="600" fill="#1F2329">H2 三阶段路线</text>
+  <g>
+    <rect x="108" y="880" width="320" height="94" rx="6" fill="#EEF3FF"/>
+    <text x="130" y="909" font-size="15" font-weight="600" fill="#3370FF">7 月 · 治理夯实</text>
+    <text x="130" y="938" font-size="15" fill="#1F2329">指标字典、知识有效期、SLO 看板</text>
+    <text x="130" y="961" font-size="13" fill="#646A73">数据 · 知识 · SRE</text>
+    <line x1="428" y1="927" x2="462" y2="927" stroke="#3370FF" stroke-width="2"/>
+    <polygon points="462,921 472,927 462,933" fill="#3370FF"/>
+    <rect x="472" y="880" width="320" height="94" rx="6" fill="#EEF3FF"/>
+    <text x="494" y="909" font-size="15" font-weight="600" fill="#3370FF">8 月 · 场景扩展</text>
+    <text x="494" y="938" font-size="15" fill="#1F2329">3 个高价值团队，权限与峰值压测</text>
+    <text x="494" y="961" font-size="13" fill="#646A73">产品 · 平台</text>
+    <line x1="792" y1="927" x2="826" y2="927" stroke="#3370FF" stroke-width="2"/>
+    <polygon points="826,921 836,927 826,933" fill="#3370FF"/>
+    <rect x="836" y="880" width="336" height="94" rx="6" fill="#DCE7FF" stroke="#3370FF"/>
+    <text x="858" y="909" font-size="15" font-weight="600" fill="#1456D9">9 月 · 复盘固化</text>
+    <text x="858" y="938" font-size="15" fill="#1F2329">650 周活 · 95% 准确 · P95 &lt;25s</text>
+    <text x="858" y="961" font-size="13" fill="#646A73">每周节省人工时间 ≥45h</text>
+  </g>
+
+  <rect x="1228" y="814" width="612" height="190" rx="6" fill="#FFFFFF" stroke="#D9E1F2"/>
+  <text x="1256" y="852" font-size="22" font-weight="600" fill="#1F2329">当前问题与闭环安排</text>
+  <rect x="1256" y="878" width="556" height="34" rx="4" fill="#FFF7EE" stroke="#E8D6BF"/>
+  <circle cx="1274" cy="895" r="5" fill="#9A5B13"/>
+  <text x="1290" y="901" font-size="14" font-weight="600" fill="#1F2329">指标口径不统一</text>
+  <text x="1540" y="901" font-size="13" fill="#9A5B13">7 月闭环</text>
+  <rect x="1256" y="920" width="556" height="34" rx="4" fill="#FFF7EE" stroke="#E8D6BF"/>
+  <circle cx="1274" cy="937" r="5" fill="#9A5B13"/>
+  <text x="1290" y="943" font-size="14" font-weight="600" fill="#1F2329">知识内容时效差异</text>
+  <text x="1540" y="943" font-size="13" fill="#9A5B13">7 月闭环</text>
+  <rect x="1256" y="962" width="556" height="34" rx="4" fill="#F5F7FA" stroke="#D9E1F2"/>
+  <circle cx="1274" cy="979" r="5" fill="#3370FF"/>
+  <text x="1290" y="985" font-size="14" font-weight="600" fill="#1F2329">峰值任务 P95 波动</text>
+  <text x="1540" y="985" font-size="13" fill="#3370FF">8 月压测</text>
+</svg>

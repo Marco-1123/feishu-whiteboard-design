@@ -4,11 +4,25 @@
   "type": "object",
   "additionalProperties": false,
   "required": [
-    "version", "style", "page", "hierarchy", "regions",
+    "version", "foundation", "style", "page", "hierarchy", "regions",
     "componentRules", "integrity", "qualityGates", "connectionPolicy"
   ],
   "properties": {
     "version": { "const": "1.0" },
+    "foundation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "source", "spacingScale", "typeScale", "radiusScale", "dataPalette", "rules"],
+      "properties": {
+        "id": { "const": "semi-design-whiteboard-adaptation" },
+        "source": { "type": "string" },
+        "spacingScale": { "type": "array", "minItems": 8, "items": { "type": "number" } },
+        "typeScale": { "type": "array", "minItems": 6, "items": { "type": "number" } },
+        "radiusScale": { "type": "array", "minItems": 3, "items": { "type": "number" } },
+        "dataPalette": { "type": "array", "minItems": 6, "items": { "type": "string" } },
+        "rules": { "type": "array", "minItems": 8, "items": { "type": "string" } }
+      }
+    },
     "style": {
       "type": "object",
       "additionalProperties": false,

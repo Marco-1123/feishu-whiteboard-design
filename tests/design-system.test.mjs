@@ -15,6 +15,7 @@ const skill = path.join(root, 'skills', 'feishu-whiteboard-design');
 const catalog = JSON.parse(fs.readFileSync(path.join(skill, 'assets', 'styles.json'), 'utf8'));
 const components = JSON.parse(fs.readFileSync(path.join(skill, 'assets', 'components.json'), 'utf8'));
 const foundations = JSON.parse(fs.readFileSync(path.join(skill, 'assets', 'foundations.json'), 'utf8'));
+const semiFoundation = JSON.parse(fs.readFileSync(path.join(skill, 'assets', 'semi-foundation.json'), 'utf8'));
 const system = readDesignSystem();
 const complexBrief = JSON.parse(fs.readFileSync(path.join(root, 'examples', 'contracts', 'complex-stage-review.json'), 'utf8'));
 
@@ -36,6 +37,14 @@ test('catalog contains eight complete design systems', () => {
     assert.ok(style.dataViz.sequential.length >= 5);
     assert.ok(style.composition.preferredArchetypes.length >= 4);
   }
+});
+
+test('Semi Design foundation provides stable whiteboard and data tokens', () => {
+  assert.equal(semiFoundation.id, 'semi-design-whiteboard-adaptation');
+  assert.equal(semiFoundation.source.system, 'Semi Design');
+  assert.ok(semiFoundation.spacing.whiteboardScale.length >= 8);
+  assert.ok(semiFoundation.typography.whiteboardMinimumBody >= 16);
+  assert.ok(semiFoundation.dataPalette.categorical.length >= 8);
 });
 
 test('component grammar covers data, topology, evidence and action', () => {
@@ -73,6 +82,7 @@ test('every system compiles through the single authoritative production path', (
     const contract = compileDesignContract(brief, system);
     validateDesignContract(contract, brief, system);
     assert.equal(contract.style.id, style);
+    assert.equal(contract.foundation.id, 'semi-design-whiteboard-adaptation');
     assert.equal(contract.style.confidence, 'explicit');
     assert.equal(contract.integrity.uncoveredRefs.length, 0);
     assert.ok(contract.qualityGates.some((gate) => /Live Feishu image/.test(gate)));

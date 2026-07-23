@@ -1,0 +1,22 @@
+<title>复杂信息画板压力测试：工程链路与阶段汇报</title>
+
+<callout emoji="🧪" background-color="light-blue" border-color="blue">
+  <p><b>验证目标：</b>检查设计 Skill 与飞书原生画板联动后，面对复杂工程拓扑和高数据量阶段汇报时，能否同时保持信息完整、排版稳定与视觉可读。</p>
+</callout>
+
+<h1>样例一：审核智能助手端到端工程链路</h1>
+<p>输入包含七段运行链路、六项生产指标、横向工程护栏、三类风险和四项建设行动。设计合同识别为 <code>system-map</code>，采用 Linear Command 技术系统风格。</p>
+<whiteboard type="svg" path="@examples/stress/engineering-chain/diagram.svg"></whiteboard>
+
+<h1>样例二：2026 H1 阶段复盘与 H2 规划</h1>
+<p>输入包含六周增长序列、阶段成果、能力驱动、五层能力、三类问题和三阶段规划。设计合同识别为 <code>stage-review</code>，采用 Feishu Blue 工作汇报风格。</p>
+<whiteboard type="svg" path="@examples/stress/stage-report/diagram.svg"></whiteboard>
+
+<h1>检查口径</h1>
+<ul>
+  <li>关键结论、指标、证据、风险与行动是否完整保留。</li>
+  <li>画板是否保持一页式横向构图，而不是随内容无限向下增长。</li>
+  <li>文字是否出框、贴边、压线、遮挡或与同级元素失去基线。</li>
+  <li>颜色是否承担明确的品牌、数据或风险语义。</li>
+  <li>不同材料是否生成明显不同的空间结构，而不是复用同一组卡片。</li>
+</ul>

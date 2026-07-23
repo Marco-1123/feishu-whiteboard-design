@@ -9,6 +9,7 @@ export function readDesignSystem() {
   const read = (file) => JSON.parse(fs.readFileSync(path.join(skillDir, 'assets', file), 'utf8'));
   return {
     foundations: read('foundations.json'),
+    semiFoundation: read('semi-foundation.json'),
     components: read('components.json'),
     catalog: read('styles.json'),
     archetypes: read('composition-archetypes.json'),
@@ -160,7 +161,7 @@ function region(id, role, component, refs, span, emphasis, readingOrder, content
 }
 
 export function compileDesignContract(brief, system) {
-  const { foundations, components, catalog, archetypes } = system;
+  const { foundations, semiFoundation, components, catalog, archetypes } = system;
   validateSemanticBrief(brief);
 
   const intent = {
@@ -291,6 +292,18 @@ export function compileDesignContract(brief, system) {
   const targetRatio = intent.density === 'compact' ? 1.6 : 1.78;
   const contract = {
     version: '1.0',
+    foundation: {
+      id: semiFoundation.id,
+      source: `${semiFoundation.source.system} ${semiFoundation.source.packageVersion}`,
+      spacingScale: semiFoundation.spacing.whiteboardScale,
+      typeScale: semiFoundation.typography.sourceScale,
+      radiusScale: semiFoundation.radius.sourceScale,
+      dataPalette: semiFoundation.dataPalette.categorical,
+      rules: [
+        ...semiFoundation.principles,
+        ...semiFoundation.dataPalette.rules
+      ]
+    },
     style: {
       id: styleSelection.id,
       name: styleSelection.style.name,
@@ -348,6 +361,7 @@ export function compileDesignContract(brief, system) {
 export function validateDesignContract(contract, brief, system) {
   if (!contract || contract.version !== '1.0') throw new Error('Design contract version must be 1.0');
   if (!system.catalog.styles[contract.style?.id]) throw new Error(`Unknown contract style: ${contract.style?.id}`);
+  if (contract.foundation?.id !== system.semiFoundation.id) throw new Error('Design contract is missing the Semi foundation');
   if (!system.archetypes.archetypes[contract.page?.archetype]) throw new Error(`Unknown page archetype: ${contract.page?.archetype}`);
   if (!Array.isArray(contract.regions) || contract.regions.length < 2 || contract.regions.length > 8) {
     throw new Error('Design contract must contain 2-8 major regions');

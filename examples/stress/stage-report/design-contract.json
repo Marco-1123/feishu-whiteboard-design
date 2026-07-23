@@ -1,0 +1,343 @@
+{
+  "version": "1.0",
+  "foundation": {
+    "id": "semi-design-whiteboard-adaptation",
+    "source": "Semi Design 2.101.1",
+    "spacingScale": [
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      32,
+      40,
+      48,
+      64,
+      80
+    ],
+    "typeScale": [
+      12,
+      14,
+      16,
+      18,
+      20,
+      24,
+      28,
+      32
+    ],
+    "radiusScale": [
+      3,
+      6,
+      12
+    ],
+    "dataPalette": [
+      "#5769FF",
+      "#8ED4E7",
+      "#F58700",
+      "#DCB7FC",
+      "#4A9CF7",
+      "#F3CC35",
+      "#FE8090",
+      "#8BD7D2"
+    ],
+    "rules": [
+      "Use a stable, high-quality default foundation before adding stylistic variation.",
+      "Treat color as semantic state or data encoding, never as decoration.",
+      "Use spacing, type hierarchy and alignment before color to create emphasis.",
+      "Allow composition to vary while tokens and component behavior remain coherent.",
+      "Keep data labels direct and preserve exact values, units, targets and uncertainty.",
+      "Use one hue family for peer progress measures.",
+      "Use categorical colors only when categories are genuinely different.",
+      "Use warning and danger only for sourced exceptions and pair them with text labels.",
+      "Do not alternate colors to make repeated cards look less repetitive."
+    ]
+  },
+  "style": {
+    "id": "feishu-blue",
+    "name": "Feishu Blue",
+    "confidence": "explicit",
+    "reasons": [
+      "explicit user or agent choice"
+    ],
+    "semanticColors": {
+      "canvas": "#F5F7FA",
+      "surface": "#FFFFFF",
+      "surfaceRaised": "#FFFFFF",
+      "surfaceSubtle": "#EEF3FF",
+      "ink": "#1F2329",
+      "inkSecondary": "#646A73",
+      "border": "#D9E1F2",
+      "divider": "#E5EAF2",
+      "brand": "#3370FF",
+      "brandStrong": "#1456D9",
+      "brandSoft": "#DCE7FF",
+      "info": "#2B6DEB",
+      "success": "#0F8F6F",
+      "warning": "#9A5B13",
+      "danger": "#C43A31",
+      "highlight": "#7356BF"
+    }
+  },
+  "page": {
+    "archetype": "stage-review",
+    "aspectRatio": {
+      "target": 1.6,
+      "minimum": 1.35,
+      "maximum": 2.1
+    },
+    "density": "compact",
+    "grid": "12-column regular grid",
+    "balance": "Keep results and metrics above the fold; place drivers beside risks or actions. Avoid repeating the same fact in a metric, evidence row and action row.",
+    "majorRegionCount": 6
+  },
+  "hierarchy": {
+    "anchorRef": "claim_result",
+    "primaryRefs": [
+      "claim_result",
+      "group_h2",
+      "claim_driver",
+      "claim_h2",
+      "metric_skills",
+      "metric_weekly_active",
+      "metric_hours",
+      "metric_accuracy",
+      "metric_errors",
+      "evidence_entry",
+      "evidence_automation",
+      "evidence_layers",
+      "evidence_capability",
+      "risk_metric",
+      "risk_freshness",
+      "action_july",
+      "action_august",
+      "action_september",
+      "group_drivers",
+      "group_capability"
+    ],
+    "secondaryRefs": [
+      "metric_latency",
+      "metric_p0",
+      "risk_peak"
+    ],
+    "supportingRefs": []
+  },
+  "regions": [
+    {
+      "id": "anchor",
+      "role": "communication anchor",
+      "component": "statement-block",
+      "sourceRefs": [
+        "claim_result"
+      ],
+      "span": "full",
+      "emphasis": "anchor",
+      "readingOrder": 1,
+      "contentPolicy": "verbatim",
+      "minHeight": 112,
+      "maxLines": 4,
+      "adjacentTo": []
+    },
+    {
+      "id": "metrics",
+      "role": "measured change",
+      "component": "trend-chart",
+      "sourceRefs": [
+        "metric_skills",
+        "metric_weekly_active",
+        "metric_hours",
+        "metric_accuracy",
+        "metric_errors",
+        "metric_latency",
+        "metric_p0"
+      ],
+      "span": "full",
+      "emphasis": "primary",
+      "readingOrder": 2,
+      "contentPolicy": "numeric",
+      "minHeight": 132,
+      "maxLines": 3,
+      "adjacentTo": [
+        "anchor"
+      ]
+    },
+    {
+      "id": "structure",
+      "role": "main argument structure",
+      "component": "roadmap",
+      "sourceRefs": [
+        "claim_driver",
+        "claim_h2",
+        "group_h2",
+        "group_drivers",
+        "group_capability"
+      ],
+      "span": "wide",
+      "emphasis": "primary",
+      "readingOrder": 3,
+      "contentPolicy": "relational",
+      "minHeight": 176,
+      "maxLines": 5,
+      "adjacentTo": [
+        "metrics"
+      ]
+    },
+    {
+      "id": "evidence",
+      "role": "supporting evidence",
+      "component": "evidence-table",
+      "sourceRefs": [
+        "evidence_entry",
+        "evidence_automation",
+        "evidence_layers",
+        "evidence_capability"
+      ],
+      "span": "wide",
+      "emphasis": "secondary",
+      "readingOrder": 4,
+      "contentPolicy": "structured",
+      "minHeight": 128,
+      "maxLines": 5,
+      "adjacentTo": [
+        "structure"
+      ]
+    },
+    {
+      "id": "risks",
+      "role": "risks and constraints",
+      "component": "risk-register",
+      "sourceRefs": [
+        "risk_metric",
+        "risk_freshness",
+        "risk_peak"
+      ],
+      "span": "half",
+      "emphasis": "secondary",
+      "readingOrder": 5,
+      "contentPolicy": "structured",
+      "minHeight": 128,
+      "maxLines": 5,
+      "adjacentTo": [
+        "evidence"
+      ]
+    },
+    {
+      "id": "actions",
+      "role": "commitments and next moves",
+      "component": "action-plan",
+      "sourceRefs": [
+        "action_july",
+        "action_august",
+        "action_september"
+      ],
+      "span": "wide",
+      "emphasis": "secondary",
+      "readingOrder": 6,
+      "contentPolicy": "structured",
+      "minHeight": 120,
+      "maxLines": 4,
+      "adjacentTo": [
+        "risks",
+        "structure"
+      ]
+    }
+  ],
+  "componentRules": {
+    "allowed": [
+      "statement-block",
+      "trend-chart",
+      "roadmap",
+      "evidence-table",
+      "risk-register",
+      "action-plan"
+    ],
+    "forbidden": [
+      "title-block",
+      "metric-card",
+      "progress-group",
+      "status-board",
+      "comparison-matrix",
+      "process-chain",
+      "swimlane",
+      "capability-map",
+      "variance-bridge"
+    ],
+    "dataEncodings": [
+      "direct numeric labels with units and context",
+      "position and line for ordered observations",
+      "length for progress against a real denominator",
+      "semantic risk color paired with explicit status text"
+    ]
+  },
+  "integrity": {
+    "requiredRefs": [
+      "claim_result",
+      "claim_driver",
+      "claim_h2",
+      "metric_skills",
+      "metric_weekly_active",
+      "metric_hours",
+      "metric_accuracy",
+      "metric_latency",
+      "metric_errors",
+      "metric_p0",
+      "evidence_entry",
+      "evidence_automation",
+      "evidence_layers",
+      "evidence_capability",
+      "risk_metric",
+      "risk_freshness",
+      "risk_peak",
+      "action_july",
+      "action_august",
+      "action_september",
+      "group_drivers",
+      "group_capability",
+      "group_h2"
+    ],
+    "coveredRefs": [
+      "claim_result",
+      "metric_skills",
+      "metric_weekly_active",
+      "metric_hours",
+      "metric_accuracy",
+      "metric_errors",
+      "metric_latency",
+      "metric_p0",
+      "claim_driver",
+      "claim_h2",
+      "group_h2",
+      "group_drivers",
+      "group_capability",
+      "evidence_entry",
+      "evidence_automation",
+      "evidence_layers",
+      "evidence_capability",
+      "risk_metric",
+      "risk_freshness",
+      "risk_peak",
+      "action_july",
+      "action_august",
+      "action_september"
+    ],
+    "uncoveredRefs": [],
+    "policy": "Preserve every required reference. Recompose, nest or widen before omitting information. Supporting references may be compacted but never fabricated."
+  },
+  "qualityGates": [
+    "All critical, high and medium source references are covered",
+    "Canvas aspect ratio stays between 1.35 and 2.10",
+    "No text overflow, clipping, rule collision or unintended overlap",
+    "No accidental empty structural hole or narrow closing strip",
+    "Peer elements share baselines, spacing and color semantics",
+    "Metrics retain label, value, unit and context",
+    "Visual grammar matches the declared semantic relationship",
+    "Body text remains at least 16px",
+    "Live Feishu image is queried and visually inspected after writing"
+  ],
+  "connectionPolicy": {
+    "statusChecksPerTask": 1,
+    "automaticLoginRetries": 0,
+    "writeRetries": 1,
+    "reuseIdempotencyToken": true
+  }
+}

@@ -17,7 +17,7 @@ function contrast(a, b) {
   return (high + 0.05) / (low + 0.05);
 }
 
-const { foundations, components, catalog, archetypes, rubric } = readDesignSystem();
+const { foundations, semiFoundation, components, catalog, archetypes, rubric } = readDesignSystem();
 const styleEntries = Object.entries(catalog.styles);
 if (styleEntries.length !== 8) throw new Error(`Expected 8 design systems, found ${styleEntries.length}`);
 if (Object.keys(components.components).length < 14) throw new Error('Component grammar is incomplete');
@@ -25,6 +25,10 @@ if (foundations.typography.roles.body.size < foundations.medium.minimumReadableB
 if (Object.keys(archetypes.archetypes).length !== 6) throw new Error('Composition archetype system is incomplete');
 if (rubric.dimensions.reduce((sum, item) => sum + item.weight, 0) !== 100) throw new Error('Evaluation rubric weights must total 100');
 if (rubric.passingScore < 80) throw new Error('Evaluation threshold is too weak');
+if (semiFoundation.typography.whiteboardMinimumBody < foundations.medium.minimumReadableBodyPx) {
+  throw new Error('Semi whiteboard adaptation weakens the medium readability floor');
+}
+if (semiFoundation.dataPalette.categorical.length < 8) throw new Error('Semi data palette is incomplete');
 
 for (const [id, style] of styleEntries) {
   for (const role of foundations.semanticColorRoles) {

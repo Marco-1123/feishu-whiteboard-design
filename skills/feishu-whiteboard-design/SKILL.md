@@ -55,6 +55,11 @@ The compiler automatically selects:
 - allowed component grammar and data encodings;
 - content-integrity coverage and quality gates.
 
+Every style runs on a shared enterprise foundation adapted from Semi Design. For complex systems,
+data-heavy reports or dense operational material, read
+[semi-design-adaptation.md](references/semi-design-adaptation.md). Reuse the foundation's spacing,
+type, semantic color and data encoding rules; do not copy web UI chrome.
+
 Read [design-contract.md](references/design-contract.md) only when the contract needs interpretation.
 The JSON contract is authoritative.
 
@@ -109,6 +114,7 @@ The passing score is 82, and every gated dimension must pass.
 - Complex composition: [composition-system.md](references/composition-system.md).
 - Component choice: [component-language.md](references/component-language.md).
 - Style details: [style-profiles.md](references/style-profiles.md).
+- Semi enterprise foundation: [semi-design-adaptation.md](references/semi-design-adaptation.md).
 - Quality review: [evaluation-governance.md](references/evaluation-governance.md).
 
 ## System assets
@@ -117,6 +123,7 @@ The passing score is 82, and every gated dimension must pass.
 - `assets/design-contract.schema.json`: machine-readable production contract.
 - `assets/composition-archetypes.json`: semantic composition strategies.
 - `assets/foundations.json`: medium, type, grid, spacing and accessibility primitives.
+- `assets/semi-foundation.json`: ByteDance Semi Design tokens adapted for whiteboard use.
 - `assets/styles.json`: eight automatic visual systems.
 - `assets/components.json`: semantic component grammar.
 - `assets/evaluation-rubric.json`: weighted review and fatal failures.
