@@ -1,103 +1,122 @@
 ---
 name: feishu-whiteboard-design
+metadata:
+  version: "3.0.0"
 description: >
-  Create a complete visual design direction for editable Feishu/Lark whiteboards: automatically
-  select a design system, then define semantic color, typography, spacing, grid, geometry,
-  component language, data visualization, composition rhythm and visual quality gates. Use with the
-  native lark-whiteboard Skill for polished OnePages, reports, dashboards, processes, roadmaps,
-  comparisons, architecture maps and visual summaries. This Skill is the design director only; it
-  does not summarize source material, choose the factual narrative, draw SVG or write the board.
+  Direct the visual design of editable Feishu/Lark whiteboards. Analyze source semantics without
+  dropping information, automatically select a coherent design system and composition archetype,
+  compile a machine-readable design contract, then hand production to native lark-whiteboard.
+  Use for OnePages, reports, reviews, dashboards, decisions, processes, system maps, research and
+  complex visual summaries. This Skill controls design and quality; native lark-whiteboard controls
+  rendering and Feishu writing.
 ---
 
 # Feishu Whiteboard Design Director
 
-Produce a visual design contract, then hand the complete source and that contract to native
-`lark-whiteboard`. Style governs expression; source semantics govern structure.
+Turn complete source material into an auditable visual contract. Do not ask the user to choose a
+template, palette or engine by default.
 
-## Workflow
+## Required workflow
 
-### 1. Diagnose the communication job
+### 1. Inventory source meaning
 
-Read the complete source. Infer:
+Read [design-constitution.md](references/design-constitution.md) and
+[semantic-model.md](references/semantic-model.md).
 
-- dominant job: report/review, decision, technical system, research, operations, vision or story;
-- audience and formality;
-- evidence density and data types;
-- dominant relationships: comparison, time, flow, hierarchy, causality, status or spatial grouping.
+Create `semantic-brief.json` from the complete source:
 
-Do not summarize or reorganize the source in this Skill.
+- communication job, audience and purpose;
+- claims, metrics, evidence, risks, actions and semantic groups;
+- explicit relationships between those items;
+- stable IDs, importance and source references.
 
-### 2. Create a design intent
+This is not a prose summary. Preserve exact values, units, uncertainty, responsibility and timing.
+Critical, high and medium items are required coverage.
 
-Read [style-profiles.md](references/style-profiles.md). Choose automatically unless the user names a
-style. Use `auto` when confidence is uncertain; the selector has a safe work-report fallback.
+Validate conceptually against `assets/semantic-brief.schema.json`.
 
-```json
-{
-  "style": "auto",
-  "job": "stage-review",
-  "audience": "management",
-  "tone": "formal",
-  "density": "balanced",
-  "composition": "auto",
-  "signals": ["阶段复盘", "指标", "下一阶段规划"]
-}
-```
+### 2. Compile the design contract
 
-Validate the shape against `assets/design-intent.schema.json` conceptually, then run:
+Run:
 
 ```bash
-node "$SKILL_DIR/scripts/build-design-directive.mjs" \
-  --input design-intent.json \
-  --output design-directive.md
+node "$SKILL_DIR/scripts/compile-design-contract.mjs" \
+  --input semantic-brief.json \
+  --output design-contract.json \
+  --markdown design-contract.md
 ```
 
-The output is a complete contract covering design DNA, semantic colors, typography, spacing, grid,
-geometry, candidate components, data visualization, composition and quality gates.
+The compiler automatically selects:
 
-### 3. Apply the system, not a template
+- one of eight complete visual systems;
+- a semantic composition archetype;
+- page aspect-ratio bounds and spatial balance;
+- visual hierarchy and two to eight content-shaped regions;
+- allowed component grammar and data encodings;
+- content-integrity coverage and quality gates.
 
-Read only the references relevant to the task:
+Read [design-contract.md](references/design-contract.md) only when the contract needs interpretation.
+The JSON contract is authoritative.
 
-- Always: [foundations.md](references/foundations.md) and [quality-standard.md](references/quality-standard.md).
-- Data or metrics: [data-visualization.md](references/data-visualization.md).
-- Complex mixed content: [composition-system.md](references/composition-system.md).
-- Diagram/component choice: [component-language.md](references/component-language.md).
-
-Candidate components in the directive are conditional. Use a metric only for a measured value, a
-trend only for ordered observations, a progress bar only with a denominator, and a variance bridge
-only with start, signed contributors and end. Never invent data to satisfy a visual idea.
-
-### 4. Hand production to native whiteboard
+### 3. Produce with native whiteboard
 
 Read [native-whiteboard-handoff.md](references/native-whiteboard-handoff.md). Pass exactly:
 
-1. the complete source material, unchanged and unabridged;
-2. `design-directive.md`.
+1. the complete source material;
+2. `semantic-brief.json`;
+3. `design-contract.json`.
 
-Native `lark-whiteboard` owns information architecture, topology, coordinates, rendering route,
-editable node generation, Feishu writing and live-board inspection.
+Native `lark-whiteboard` owns topology, coordinates, SVG/DSL/Mermaid route selection, editable node
+generation, Feishu writing and live-board query.
 
-### 5. Art-direct the result
+Before any Feishu operation, run `scripts/check-lark-session.mjs` once. Never loop over login. One
+logical write gets one idempotency token; a single transient retry must reuse it.
 
-Inspect the queried Feishu image against the directive and [quality-standard.md](references/quality-standard.md).
-Reject factual loss, text overflow, weak hierarchy, accidental holes, long vertical stacking,
-meaningless color variation, repeated card grids or a closing region with insufficient visual mass.
-Correct through the native whiteboard workflow without rewriting source truth.
+### 4. Evaluate the live board
 
-## Non-negotiable boundaries
+Query the board image from Feishu, then use
+[evaluation-governance.md](references/evaluation-governance.md) and
+`assets/evaluation-rubric.json`.
 
-- Never summarize, drop, merge, rank or rewrite evidence to fit a design.
-- Never generate SVG, DSL, Mermaid, OpenAPI nodes or coordinates in this Skill.
-- Never force generic evidence/risk/action modules when the source does not require them.
-- Never ask users to select engines, templates or palettes by default.
-- Never treat a style as a fixed layout. A design system is a coherent set of choices, not a page mold.
-- Never call the legacy structured whiteboard renderer. Use native `lark-whiteboard` for production.
-- Preserve editable native shapes and obey every medium constraint from `lark-whiteboard`.
+Reject the board when:
+
+- required source references are missing;
+- text overflows, clips, collides or overlaps;
+- the canvas drifts outside the contract aspect ratio;
+- mechanical stacking, accidental holes or a weak closing strip damages composition;
+- color changes without semantic meaning;
+- the live board was not visually inspected.
+
+The passing score is 82, and every gated dimension must pass.
+
+## Design boundaries
+
+- Design may reorganize visual form, never source truth.
+- Do not invent metrics, trends, denominators, status or relationships.
+- Do not convert unequal information into equal cards.
+- Do not force generic evidence, risk or action modules.
+- Do not solve density by shrinking body text below the medium minimum.
+- Do not generate SVG, DSL, Mermaid, OpenAPI nodes or coordinates in this Skill.
+- Do not call the legacy structured whiteboard renderer.
+- Do not deliver from local render alone; the live Feishu board is the product.
+
+## Progressive references
+
+- Always: [design-constitution.md](references/design-constitution.md),
+  [semantic-model.md](references/semantic-model.md),
+  [native-whiteboard-handoff.md](references/native-whiteboard-handoff.md).
+- Data-heavy source: [data-visualization.md](references/data-visualization.md).
+- Complex composition: [composition-system.md](references/composition-system.md).
+- Component choice: [component-language.md](references/component-language.md).
+- Style details: [style-profiles.md](references/style-profiles.md).
+- Quality review: [evaluation-governance.md](references/evaluation-governance.md).
 
 ## System assets
 
-- `assets/foundations.json`: medium, grid, spacing, type, density and accessibility primitives.
-- `assets/styles.json`: eight complete visual systems and automatic-selection signals.
-- `assets/components.json`: semantic component grammar and misuse constraints.
-- `assets/design-intent.schema.json`: design-intent contract.
+- `assets/semantic-brief.schema.json`: loss-prevention semantic inventory.
+- `assets/design-contract.schema.json`: machine-readable production contract.
+- `assets/composition-archetypes.json`: semantic composition strategies.
+- `assets/foundations.json`: medium, type, grid, spacing and accessibility primitives.
+- `assets/styles.json`: eight automatic visual systems.
+- `assets/components.json`: semantic component grammar.
+- `assets/evaluation-rubric.json`: weighted review and fatal failures.

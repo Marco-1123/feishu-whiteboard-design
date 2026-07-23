@@ -25,25 +25,37 @@ other's responsibilities.
 
 ## Handoff payload
 
-Pass exactly two inputs:
+Pass exactly three inputs:
 
 1. The complete source material, unchanged and unabridged.
-2. The generated `design-directive.md`.
+2. `semantic-brief.json`.
+3. `design-contract.json`.
+
+The JSON design contract is authoritative. Do not replace it with an informal prompt or a list of
+style adjectives.
 
 Use this instruction:
 
 > Create the complete editable Feishu whiteboard from the source material using the native
-> lark-whiteboard workflow. Treat the attached design directive as visual guidance only. Preserve
-> the source's important information and choose the most meaningful diagram topology. Do not force
-> generic evidence/risk/action sections, do not reduce everything to equal cards, and do not ask the
-> user to select a renderer or template. Render, inspect, correct, write to Feishu, query it back and
-> inspect the live result. Candidate components in the directive are allowed only when their semantic
-> prerequisites exist in the source.
+> lark-whiteboard workflow. Treat design-contract.json as the authoritative visual and composition
+> contract. Preserve every required semantic reference. Choose coordinates and the native rendering
+> route, but remain inside the declared aspect ratio, hierarchy, region plan and component grammar.
+> Render, inspect, correct, write to Feishu, query it back and evaluate the live result.
+
+## Connection and write policy
+
+1. Run `scripts/check-lark-session.mjs` once per task.
+2. Treat `verified: true` as authenticated. Do not start another login because a token is refreshing.
+3. Never loop over `auth login`.
+4. On authorization failure, stop after the single check and report it.
+5. Generate one idempotency token for one logical write. A transient write may retry once using the
+   same token.
 
 ## Conflict rule
 
-Content truth and native medium constraints outrank aesthetics. The directive may change visual form,
-never source meaning. If a visual rule would require information loss, expand or recompose the board.
+Content truth and native medium constraints outrank aesthetics. The contract may change visual form,
+never source meaning. If a visual rule would require information loss, recompose or widen the board
+inside the allowed aspect-ratio range.
 
-If the directive and native route disagree on implementation, preserve the directive's semantic roles
+If the contract and native route disagree on implementation, preserve the contract's semantic roles
 and visual character while following the native route's technical constraints.

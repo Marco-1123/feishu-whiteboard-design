@@ -1,9 +1,0 @@
-{
-  "style": "auto",
-  "job": "technical-system",
-  "audience": "technical leadership",
-  "tone": "technical",
-  "density": "compact",
-  "composition": "system-map",
-  "signals": ["architecture", "dependencies", "states", "handoffs"]
-}

@@ -1,4 +1,4 @@
 interface:
   display_name: "飞书画板设计导演"
-  short_description: "从八套完整设计系统中自动选择视觉语言，并指导飞书原生画板完成创作"
-  default_prompt: "先使用飞书画板设计导演识别任务、受众与语气，生成包含设计基准、语义配色、组件语言、构图和质检规则的完整设计契约；再调用原生 lark-whiteboard 保留内容并完成画板生成、写入和回查。"
+  short_description: "自动识别信息语义，编译可校验的设计契约，并指导飞书原生画板完成创作"
+  default_prompt: "先建立不丢信息的 semantic-brief.json，再自动编译 design-contract.json；随后调用原生 lark-whiteboard 按契约完成可编辑画板，并对飞书侧最终图片做完整性、排版和设计质量验收。不要让用户选择模板或渲染器。"

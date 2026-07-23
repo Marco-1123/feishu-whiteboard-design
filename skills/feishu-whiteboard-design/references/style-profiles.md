@@ -23,8 +23,10 @@ components and chart behavior. It never dictates the factual sections.
 5. Default to `feishu-blue` at low confidence.
 6. Do not ask the user to choose unless comparison itself is requested.
 
-Run `scripts/select-style.mjs --input design-intent.json` to inspect deterministic selection and its
-evidence. Full tokens and component variants live in `assets/styles.json`.
+Style selection is compiled inside the authoritative design contract. Run
+`scripts/compile-design-contract.mjs` with a validated semantic brief, then inspect `style.id`,
+`style.confidence` and `style.reasons`. There is no separate production entry point for style
+selection. Full tokens and component variants live in `assets/styles.json`.
 
 ## Expression balance
 

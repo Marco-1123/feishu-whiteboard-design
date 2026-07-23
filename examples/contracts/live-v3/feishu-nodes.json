@@ -1,0 +1,2646 @@
+{
+  "nodes": [
+    {
+      "angle": 0,
+      "connector": {
+        "caption_auto_direction": false,
+        "end": {
+          "arrow_style": "none",
+          "position": {
+            "x": 136,
+            "y": 930
+          }
+        },
+        "shape": "straight",
+        "specified_coordinate": true,
+        "start": {
+          "arrow_style": "none",
+          "position": {
+            "x": 136,
+            "y": 806
+          }
+        },
+        "turning_points": []
+      },
+      "height": 124,
+      "id": "c1:5",
+      "style": {
+        "border_color": "#3370ff",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_style": "solid",
+        "border_width": "medium"
+      },
+      "type": "connector",
+      "width": 0,
+      "x": 136,
+      "y": 806,
+      "z_index": 59
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect2"
+      },
+      "height": 54,
+      "id": "o1:4",
+      "style": {
+        "border_style": "none",
+        "fill_color": "#dce7ff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 230,
+      "x": 1560,
+      "y": 178,
+      "z_index": 7
+    },
+    {
+      "angle": 0,
+      "height": 28.959999084472656,
+      "id": "a1:13",
+      "text": {
+        "angle": 0,
+        "font_size": 20,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "分钟",
+        "text_background_color_type": 0,
+        "text_color": "#0f8f6f",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 53,
+      "x": 660,
+      "y": 467.4700012207031,
+      "z_index": 19
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect2"
+      },
+      "height": 36,
+      "id": "o1:20",
+      "style": {
+        "border_style": "none",
+        "fill_color": "#dce7ff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 932,
+      "x": 874,
+      "y": 620,
+      "z_index": 55
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "ellipse"
+      },
+      "height": 16,
+      "id": "o1:28",
+      "style": {
+        "border_style": "none",
+        "fill_color": "#3370ff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 16,
+      "x": 782,
+      "y": 908,
+      "z_index": 73
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect"
+      },
+      "height": 78,
+      "id": "o1:31",
+      "style": {
+        "border_color": "#d9e1f2",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_radius": {
+          "bottom_left": 8,
+          "bottom_right": 8,
+          "top_left": 8,
+          "top_right": 8
+        },
+        "border_style": "solid",
+        "border_width": "narrow",
+        "fill_color": "#f7f8fa",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 576,
+      "x": 1232,
+      "y": 886,
+      "z_index": 81
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "rect"
+      },
+      "height": 1080,
+      "id": "o1:1",
+      "style": {
+        "border_style": "none",
+        "fill_color": "#f5f7fa",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 1920,
+      "x": 0,
+      "y": 0,
+      "z_index": 0
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect2"
+      },
+      "height": 132,
+      "id": "o1:3",
+      "style": {
+        "border_style": "none",
+        "fill_color": "#3370ff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 10,
+      "x": 80,
+      "y": 140,
+      "z_index": 4
+    },
+    {
+      "angle": 0,
+      "height": 33.30400085449219,
+      "id": "a1:20",
+      "text": {
+        "angle": 0,
+        "font_size": 23,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "入口统一",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 117,
+      "x": 954,
+      "y": 442.94049072265625,
+      "z_index": 36
+    },
+    {
+      "angle": 0,
+      "height": 24.615999221801758,
+      "id": "a1:40",
+      "text": {
+        "angle": 0,
+        "font_size": 17,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "权限边界持续验证",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 170,
+      "x": 814,
+      "y": 887.99951171875,
+      "z_index": 74
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect"
+      },
+      "height": 78,
+      "id": "o1:30",
+      "style": {
+        "border_radius": {
+          "bottom_left": 8,
+          "bottom_right": 8,
+          "top_left": 8,
+          "top_right": 8
+        },
+        "border_style": "none",
+        "fill_color": "#eef3ff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 576,
+      "x": 1232,
+      "y": 790,
+      "z_index": 78
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect"
+      },
+      "height": 376,
+      "id": "o1:5",
+      "style": {
+        "border_color": "#d9e1f2",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_radius": {
+          "bottom_left": 8,
+          "bottom_right": 8,
+          "top_left": 8,
+          "top_right": 8
+        },
+        "border_style": "solid",
+        "border_width": "narrow",
+        "fill_color": "#ffffff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 730,
+      "x": 80,
+      "y": 304,
+      "z_index": 9
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect2"
+      },
+      "height": 14,
+      "id": "o1:7",
+      "style": {
+        "border_style": "none",
+        "fill_color": "#3370ff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 204,
+      "x": 112,
+      "y": 514,
+      "z_index": 15
+    },
+    {
+      "angle": 0,
+      "height": 24.615999221801758,
+      "id": "a1:30",
+      "text": {
+        "angle": 0,
+        "font_size": 17,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "经验沉淀为可复用规则",
+        "text_background_color_type": 0,
+        "text_color": "#646a73",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 179,
+      "x": 1598,
+      "y": 530.99951171875,
+      "z_index": 54
+    },
+    {
+      "angle": 0,
+      "height": 24.615999221801758,
+      "id": "a1:38",
+      "text": {
+        "angle": 0,
+        "font_size": 17,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "指标口径待统一",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 150,
+      "x": 814,
+      "y": 797.99951171875,
+      "z_index": 70
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect"
+      },
+      "height": 276,
+      "id": "o1:29",
+      "style": {
+        "border_color": "#d9e1f2",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_radius": {
+          "bottom_left": 8,
+          "bottom_right": 8,
+          "top_left": 8,
+          "top_right": 8
+        },
+        "border_style": "solid",
+        "border_width": "narrow",
+        "fill_color": "#ffffff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 640,
+      "x": 1200,
+      "y": 712,
+      "z_index": 76
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "ellipse"
+      },
+      "height": 14,
+      "id": "o1:9",
+      "style": {
+        "border_color": "#3370ff",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_style": "solid",
+        "border_width": "medium",
+        "fill_color": "#ffffff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 14,
+      "x": 353,
+      "y": 615,
+      "z_index": 25
+    },
+    {
+      "angle": 0,
+      "connector": {
+        "caption_auto_direction": false,
+        "end": {
+          "arrow_style": "none",
+          "position": {
+            "x": 1552,
+            "y": 508
+          }
+        },
+        "shape": "right_angled_polyline",
+        "specified_coordinate": true,
+        "start": {
+          "arrow_style": "none",
+          "position": {
+            "x": 1492,
+            "y": 508
+          }
+        },
+        "turning_points": [
+          {
+            "x": 44,
+            "y": 0
+          }
+        ]
+      },
+      "height": 0,
+      "id": "c1:4",
+      "style": {
+        "border_color": "#3370ff",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_style": "solid",
+        "border_width": "medium"
+      },
+      "type": "connector",
+      "width": 60,
+      "x": 1492,
+      "y": 508,
+      "z_index": 47
+    },
+    {
+      "angle": 0,
+      "height": 24.615999221801758,
+      "id": "a1:21",
+      "text": {
+        "angle": 0,
+        "font_size": 17,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "统一数据入口和任务触发方式",
+        "text_background_color_type": 0,
+        "text_color": "#646a73",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 232,
+      "x": 906,
+      "y": 499.99951171875,
+      "z_index": 37
+    },
+    {
+      "angle": 0,
+      "connector": {
+        "caption_auto_direction": false,
+        "end": {
+          "arrow_style": "none",
+          "position": {
+            "x": 1206,
+            "y": 508
+          }
+        },
+        "shape": "right_angled_polyline",
+        "specified_coordinate": true,
+        "start": {
+          "arrow_style": "none",
+          "position": {
+            "x": 1146,
+            "y": 508
+          }
+        },
+        "turning_points": [
+          {
+            "x": 44,
+            "y": 0
+          }
+        ]
+      },
+      "height": 0,
+      "id": "c1:3",
+      "style": {
+        "border_color": "#3370ff",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_style": "solid",
+        "border_width": "medium"
+      },
+      "type": "connector",
+      "width": 60,
+      "x": 1146,
+      "y": 508,
+      "z_index": 39
+    },
+    {
+      "angle": 0,
+      "height": 23.167999267578125,
+      "id": "a1:25",
+      "text": {
+        "angle": 0,
+        "font_size": 16,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "稳定完成查询、判断与证据回溯",
+        "text_background_color_type": 0,
+        "text_color": "#646a73",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 235,
+      "x": 1252,
+      "y": 501.1759948730469,
+      "z_index": 45
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "ellipse"
+      },
+      "height": 44,
+      "id": "o1:19",
+      "style": {
+        "border_style": "none",
+        "fill_color": "#3370ff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 44,
+      "x": 1588,
+      "y": 442,
+      "z_index": 50
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect"
+      },
+      "height": 276,
+      "id": "o1:21",
+      "style": {
+        "border_color": "#d9e1f2",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_radius": {
+          "bottom_left": 8,
+          "bottom_right": 8,
+          "top_left": 8,
+          "top_right": 8
+        },
+        "border_style": "solid",
+        "border_width": "narrow",
+        "fill_color": "#ffffff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 620,
+      "x": 80,
+      "y": 712,
+      "z_index": 57
+    },
+    {
+      "angle": 0,
+      "height": 26.06399917602539,
+      "id": "a1:5",
+      "text": {
+        "angle": 0,
+        "font_size": 18,
+        "font_weight": "bold",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "阶段目标：85%",
+        "text_background_color_type": 0,
+        "text_color": "#1456d9",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 127,
+      "x": 1611.5,
+      "y": 190.822998046875,
+      "z_index": 8
+    },
+    {
+      "angle": 0,
+      "connector": {
+        "caption_auto_direction": false,
+        "end": {
+          "arrow_style": "none",
+          "position": {
+            "x": 645,
+            "y": 590
+          }
+        },
+        "shape": "right_angled_polyline",
+        "specified_coordinate": true,
+        "start": {
+          "arrow_style": "none",
+          "position": {
+            "x": 265,
+            "y": 634
+          }
+        },
+        "turning_points": [
+          {
+            "x": 95,
+            "y": 32
+          },
+          {
+            "x": 190,
+            "y": 35
+          },
+          {
+            "x": 285,
+            "y": 14
+          }
+        ]
+      },
+      "height": 44,
+      "id": "c1:2",
+      "style": {
+        "border_color": "#3370ff",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_style": "solid",
+        "border_width": "narrow"
+      },
+      "type": "connector",
+      "width": 380,
+      "x": 265,
+      "y": 590,
+      "z_index": 23
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect"
+      },
+      "height": 176,
+      "id": "o1:18",
+      "style": {
+        "border_color": "#d9e1f2",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_radius": {
+          "bottom_left": 8,
+          "bottom_right": 8,
+          "top_left": 8,
+          "top_right": 8
+        },
+        "border_style": "solid",
+        "border_width": "narrow",
+        "fill_color": "#eef3ff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 240,
+      "x": 1566,
+      "y": 420,
+      "z_index": 49
+    },
+    {
+      "angle": 0,
+      "height": 23.167999267578125,
+      "id": "a1:36",
+      "text": {
+        "angle": 0,
+        "font_size": 16,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "错误结论外发率保持为零",
+        "text_background_color_type": 0,
+        "text_color": "#646a73",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 186,
+      "x": 168,
+      "y": 913.176025390625,
+      "z_index": 65
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect"
+      },
+      "height": 276,
+      "id": "o1:24",
+      "style": {
+        "border_color": "#d9e1f2",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_radius": {
+          "bottom_left": 8,
+          "bottom_right": 8,
+          "top_left": 8,
+          "top_right": 8
+        },
+        "border_style": "solid",
+        "border_width": "narrow",
+        "fill_color": "#ffffff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 440,
+      "x": 730,
+      "y": 712,
+      "z_index": 66
+    },
+    {
+      "angle": 0,
+      "height": 21.719999313354492,
+      "id": "a1:39",
+      "text": {
+        "angle": 0,
+        "font_size": 15,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "影响横向比较与复盘可信度",
+        "text_background_color_type": 0,
+        "text_color": "#646a73",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 190,
+      "x": 814,
+      "y": 827.3524780273438,
+      "z_index": 71
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect"
+      },
+      "height": 176,
+      "id": "o1:16",
+      "style": {
+        "border_color": "#d9e1f2",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_radius": {
+          "bottom_left": 8,
+          "bottom_right": 8,
+          "top_left": 8,
+          "top_right": 8
+        },
+        "border_style": "solid",
+        "border_width": "narrow",
+        "fill_color": "#eef3ff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 270,
+      "x": 1220,
+      "y": 420,
+      "z_index": 41
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "ellipse"
+      },
+      "height": 44,
+      "id": "o1:17",
+      "style": {
+        "border_style": "none",
+        "fill_color": "#3370ff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 44,
+      "x": 1242,
+      "y": 442,
+      "z_index": 42
+    },
+    {
+      "angle": 0,
+      "height": 26.06399917602539,
+      "id": "a1:19",
+      "text": {
+        "angle": 0,
+        "font_size": 18,
+        "font_weight": "bold",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "01",
+        "text_background_color_type": 0,
+        "text_color": "#ffffff",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 21,
+      "x": 907.5,
+      "y": 450.822998046875,
+      "z_index": 35
+    },
+    {
+      "angle": 0,
+      "height": 33.30400085449219,
+      "id": "a1:24",
+      "text": {
+        "angle": 0,
+        "font_size": 23,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "自动分析",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 117,
+      "x": 1300,
+      "y": 442.94049072265625,
+      "z_index": 44
+    },
+    {
+      "angle": 0,
+      "height": 24.615999221801758,
+      "id": "a1:31",
+      "text": {
+        "angle": 0,
+        "font_size": 17,
+        "font_weight": "bold",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "效率提升不是单点工具收益，而是流程与知识共同形成的系统收益",
+        "text_background_color_type": 0,
+        "text_color": "#1456d9",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 493,
+      "x": 1093.5,
+      "y": 623.99951171875,
+      "z_index": 56
+    },
+    {
+      "angle": 0,
+      "height": 23.167999267578125,
+      "id": "a1:34",
+      "text": {
+        "angle": 0,
+        "font_size": 16,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "量级、延时、配置、任务与知识问答",
+        "text_background_color_type": 0,
+        "text_color": "#646a73",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 269,
+      "x": 168,
+      "y": 823.176025390625,
+      "z_index": 62
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect"
+      },
+      "height": 72,
+      "id": "o1:27",
+      "style": {
+        "border_color": "#d9e1f2",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_radius": {
+          "bottom_left": 8,
+          "bottom_right": 8,
+          "top_left": 8,
+          "top_right": 8
+        },
+        "border_style": "solid",
+        "border_width": "narrow",
+        "fill_color": "#f7f8fa",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 376,
+      "x": 762,
+      "y": 880,
+      "z_index": 72
+    },
+    {
+      "angle": 0,
+      "height": 23.167999267578125,
+      "id": "a1:47",
+      "text": {
+        "angle": 0,
+        "font_size": 16,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "设计契约：Feishu Blue · Stage Review · 1920×1080 · 所有关键与中等信息已覆盖",
+        "text_background_color_type": 0,
+        "text_color": "#646a73",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 612,
+      "x": 80,
+      "y": 1017.176025390625,
+      "z_index": 84
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect"
+      },
+      "height": 132,
+      "id": "o1:2",
+      "style": {
+        "border_color": "#d9e1f2",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_radius": {
+          "bottom_left": 8,
+          "bottom_right": 8,
+          "top_left": 8,
+          "top_right": 8
+        },
+        "border_style": "solid",
+        "border_width": "narrow",
+        "fill_color": "#ffffff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 1760,
+      "x": 80,
+      "y": 140,
+      "z_index": 3
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect2"
+      },
+      "height": 14,
+      "id": "o1:6",
+      "style": {
+        "border_style": "none",
+        "fill_color": "#e5eaf2",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 262,
+      "x": 112,
+      "y": 514,
+      "z_index": 14
+    },
+    {
+      "angle": 0,
+      "height": 23.167999267578125,
+      "id": "a1:15",
+      "text": {
+        "angle": 0,
+        "font_size": 16,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "周度闭环率",
+        "text_background_color_type": 0,
+        "text_color": "#646a73",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 102,
+      "x": 112,
+      "y": 601.176025390625,
+      "z_index": 22
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "ellipse"
+      },
+      "height": 14,
+      "id": "o1:11",
+      "style": {
+        "border_color": "#3370ff",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_style": "solid",
+        "border_width": "medium",
+        "fill_color": "#ffffff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 14,
+      "x": 543,
+      "y": 597,
+      "z_index": 27
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect"
+      },
+      "height": 176,
+      "id": "o1:14",
+      "style": {
+        "border_color": "#d9e1f2",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_radius": {
+          "bottom_left": 8,
+          "bottom_right": 8,
+          "top_left": 8,
+          "top_right": 8
+        },
+        "border_style": "solid",
+        "border_width": "narrow",
+        "fill_color": "#eef3ff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 270,
+      "x": 874,
+      "y": 420,
+      "z_index": 33
+    },
+    {
+      "angle": 0,
+      "height": 24.615999221801758,
+      "id": "a1:29",
+      "text": {
+        "angle": 0,
+        "font_size": 17,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "五类能力连续运行四周",
+        "text_background_color_type": 0,
+        "text_color": "#646a73",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 179,
+      "x": 1598,
+      "y": 499.99951171875,
+      "z_index": 53
+    },
+    {
+      "angle": 0,
+      "height": 26.06399917602539,
+      "id": "a1:33",
+      "text": {
+        "angle": 0,
+        "font_size": 18,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "五类核心能力已上线",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 202,
+      "x": 168,
+      "y": 790.822998046875,
+      "z_index": 61
+    },
+    {
+      "angle": 0,
+      "height": 34.75199890136719,
+      "id": "a1:6",
+      "text": {
+        "angle": 0,
+        "font_size": 24,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "关键结果与趋势",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 209,
+      "x": 112,
+      "y": 319.7640075683594,
+      "z_index": 10
+    },
+    {
+      "angle": 0,
+      "height": 75.2959976196289,
+      "id": "a1:9",
+      "text": {
+        "angle": 0,
+        "font_size": 52,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "78%",
+        "text_background_color_type": 0,
+        "text_color": "#3370ff",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 131,
+      "x": 112,
+      "y": 429.8219909667969,
+      "z_index": 13
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect"
+      },
+      "height": 72,
+      "id": "o1:25",
+      "style": {
+        "border_color": "#e7c49a",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_radius": {
+          "bottom_left": 8,
+          "bottom_right": 8,
+          "top_left": 8,
+          "top_right": 8
+        },
+        "border_style": "solid",
+        "border_width": "narrow",
+        "fill_color": "#fff4e8",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 376,
+      "x": 762,
+      "y": 790,
+      "z_index": 68
+    },
+    {
+      "angle": 0,
+      "height": 26.06399917602539,
+      "id": "a1:46",
+      "text": {
+        "angle": 0,
+        "font_size": 18,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "选择三个高价值场景完成规模化验证",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 356,
+      "x": 1260,
+      "y": 923.822998046875,
+      "z_index": 83
+    },
+    {
+      "angle": 0,
+      "height": 34.75199890136719,
+      "id": "a1:17",
+      "text": {
+        "angle": 0,
+        "font_size": 24,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "效率改善的三项驱动",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 268,
+      "x": 874,
+      "y": 319.7640075683594,
+      "z_index": 31
+    },
+    {
+      "angle": 0,
+      "height": 21.719999313354492,
+      "id": "a1:41",
+      "text": {
+        "angle": 0,
+        "font_size": 15,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "不确定项保持显式标记",
+        "text_background_color_type": 0,
+        "text_color": "#646a73",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 158,
+      "x": 814,
+      "y": 917.3524780273438,
+      "z_index": 75
+    },
+    {
+      "angle": 0,
+      "height": 23.167999267578125,
+      "id": "a1:14",
+      "text": {
+        "angle": 0,
+        "font_size": 16,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "入口统一与自动化分析带来主要改善",
+        "text_background_color_type": 0,
+        "text_color": "#646a73",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 269,
+      "x": 470,
+      "y": 507.1759948730469,
+      "z_index": 20
+    },
+    {
+      "angle": 0,
+      "connector": {
+        "caption_auto_direction": false,
+        "end": {
+          "arrow_style": "none",
+          "position": {
+            "x": 748,
+            "y": 585
+          }
+        },
+        "shape": "straight",
+        "specified_coordinate": true,
+        "start": {
+          "arrow_style": "none",
+          "position": {
+            "x": 112,
+            "y": 585
+          }
+        },
+        "turning_points": []
+      },
+      "height": 0,
+      "id": "c1:1",
+      "style": {
+        "border_color": "#e5eaf2",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_style": "solid",
+        "border_width": "narrow"
+      },
+      "type": "connector",
+      "width": 636,
+      "x": 112,
+      "y": 585,
+      "z_index": 21
+    },
+    {
+      "angle": 0,
+      "height": 33.30400085449219,
+      "id": "a1:42",
+      "text": {
+        "angle": 0,
+        "font_size": 23,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "下一阶段承诺",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 173,
+      "x": 1232,
+      "y": 728.9404907226562,
+      "z_index": 77
+    },
+    {
+      "angle": 0,
+      "height": 23.167999267578125,
+      "id": "a1:45",
+      "text": {
+        "angle": 0,
+        "font_size": 16,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "下一阶段 · 业务负责人",
+        "text_background_color_type": 0,
+        "text_color": "#3370ff",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 200,
+      "x": 1260,
+      "y": 896.176025390625,
+      "z_index": 82
+    },
+    {
+      "angle": 0,
+      "height": 41.992000579833984,
+      "id": "a1:4",
+      "text": {
+        "angle": 0,
+        "font_size": 29,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "阶段主线整体达成，但规模化前必须统一指标口径与复盘机制。",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 995,
+      "x": 120,
+      "y": 191.88150024414062,
+      "z_index": 6
+    },
+    {
+      "angle": 0,
+      "height": 26.06399917602539,
+      "id": "a1:35",
+      "text": {
+        "angle": 0,
+        "font_size": 18,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "真实任务连续运行四周",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 224,
+      "x": 168,
+      "y": 880.822998046875,
+      "z_index": 64
+    },
+    {
+      "angle": 0,
+      "height": 24.615999221801758,
+      "id": "a1:18",
+      "text": {
+        "angle": 0,
+        "font_size": 17,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "入口统一、自动分析与知识复用共同形成稳定闭环",
+        "text_background_color_type": 0,
+        "text_color": "#646a73",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 391,
+      "x": 874,
+      "y": 357.99951171875,
+      "z_index": 32
+    },
+    {
+      "angle": 0,
+      "height": 33.30400085449219,
+      "id": "a1:32",
+      "text": {
+        "angle": 0,
+        "font_size": 23,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "关键证据",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 117,
+      "x": 112,
+      "y": 728.9404907226562,
+      "z_index": 58
+    },
+    {
+      "angle": 0,
+      "height": 33.30400085449219,
+      "id": "a1:37",
+      "text": {
+        "angle": 0,
+        "font_size": 23,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "风险与约束",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 145,
+      "x": 762,
+      "y": 728.9404907226562,
+      "z_index": 67
+    },
+    {
+      "angle": 0,
+      "height": 24.615999221801758,
+      "id": "a1:3",
+      "text": {
+        "angle": 0,
+        "font_size": 17,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "核心判断",
+        "text_background_color_type": 0,
+        "text_color": "#3370ff",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 87,
+      "x": 120,
+      "y": 159.99949645996094,
+      "z_index": 5
+    },
+    {
+      "angle": 0,
+      "height": 23.167999267578125,
+      "id": "a1:11",
+      "text": {
+        "angle": 0,
+        "font_size": 16,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "单次分析耗时",
+        "text_background_color_type": 0,
+        "text_color": "#646a73",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 122,
+      "x": 470,
+      "y": 414.1759948730469,
+      "z_index": 17
+    },
+    {
+      "angle": 0,
+      "height": 23.167999267578125,
+      "id": "a1:10",
+      "text": {
+        "angle": 0,
+        "font_size": 16,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "目标 85%",
+        "text_background_color_type": 0,
+        "text_color": "#646a73",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 75,
+      "x": 389,
+      "y": 509.1759948730469,
+      "z_index": 16
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "ellipse"
+      },
+      "height": 20,
+      "id": "o1:23",
+      "style": {
+        "border_style": "none",
+        "fill_color": "#3370ff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 20,
+      "x": 126,
+      "y": 896,
+      "z_index": 63
+    },
+    {
+      "angle": 0,
+      "height": 26.06399917602539,
+      "id": "a1:44",
+      "text": {
+        "angle": 0,
+        "font_size": 18,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "补齐统一指标字典并固定双周复盘",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 334,
+      "x": 1260,
+      "y": 827.822998046875,
+      "z_index": 80
+    },
+    {
+      "angle": 0,
+      "height": 27.511999130249023,
+      "id": "a1:2",
+      "text": {
+        "angle": 0,
+        "font_size": 19,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "阶段成果、变化驱动、关键风险与下一阶段重点的一页式汇报",
+        "text_background_color_type": 0,
+        "text_color": "#646a73",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 536,
+      "x": 80,
+      "y": 85.64649963378906,
+      "z_index": 2
+    },
+    {
+      "angle": 0,
+      "height": 23.167999267578125,
+      "id": "a1:8",
+      "text": {
+        "angle": 0,
+        "font_size": 16,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "目标完成率",
+        "text_background_color_type": 0,
+        "text_color": "#646a73",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 102,
+      "x": 112,
+      "y": 414.1759948730469,
+      "z_index": 12
+    },
+    {
+      "angle": 0,
+      "height": 24.615999221801758,
+      "id": "a1:26",
+      "text": {
+        "angle": 0,
+        "font_size": 17,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "错误结论外发率保持为零",
+        "text_background_color_type": 0,
+        "text_color": "#646a73",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 197,
+      "x": 1252,
+      "y": 530.99951171875,
+      "z_index": 46
+    },
+    {
+      "angle": 0,
+      "height": 23.167999267578125,
+      "id": "a1:43",
+      "text": {
+        "angle": 0,
+        "font_size": 16,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "两周内 · 运营与数据团队",
+        "text_background_color_type": 0,
+        "text_color": "#3370ff",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 220,
+      "x": 1260,
+      "y": 800.176025390625,
+      "z_index": 79
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "ellipse"
+      },
+      "height": 14,
+      "id": "o1:8",
+      "style": {
+        "border_color": "#3370ff",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_style": "solid",
+        "border_width": "medium",
+        "fill_color": "#ffffff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 14,
+      "x": 258,
+      "y": 627,
+      "z_index": 24
+    },
+    {
+      "angle": 0,
+      "height": 23,
+      "id": "d1:1",
+      "image": {
+        "token": "\u003csvg viewBox=\"1199.5 496.5 21 23\" width=\"21\" height=\"23\" xmlns=\"http://www.w3.org/2000/svg\"\u003e\u003cpolygon points=\"1218,508 1202,499 1202,517\" fill=\"#3370FF\" /\u003e\u003c/svg\u003e"
+      },
+      "style": {
+        "border_style": "none"
+      },
+      "type": "image",
+      "width": 21,
+      "x": 1199.5,
+      "y": 496.5,
+      "z_index": 40
+    },
+    {
+      "angle": 0,
+      "height": 23,
+      "id": "d1:2",
+      "image": {
+        "token": "\u003csvg viewBox=\"1545.5 496.5 21 23\" width=\"21\" height=\"23\" xmlns=\"http://www.w3.org/2000/svg\"\u003e\u003cpolygon points=\"1564,508 1548,499 1548,517\" fill=\"#3370FF\" /\u003e\u003c/svg\u003e"
+      },
+      "style": {
+        "border_style": "none"
+      },
+      "type": "image",
+      "width": 21,
+      "x": 1545.5,
+      "y": 496.5,
+      "z_index": 48
+    },
+    {
+      "angle": 0,
+      "height": 33.30400085449219,
+      "id": "a1:28",
+      "text": {
+        "angle": 0,
+        "font_size": 23,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "知识复用",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 117,
+      "x": 1646,
+      "y": 442.94049072265625,
+      "z_index": 52
+    },
+    {
+      "angle": 0,
+      "height": 75.2959976196289,
+      "id": "a1:12",
+      "text": {
+        "angle": 0,
+        "font_size": 52,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "30→2",
+        "text_background_color_type": 0,
+        "text_color": "#0f8f6f",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 174,
+      "x": 470,
+      "y": 429.8219909667969,
+      "z_index": 18
+    },
+    {
+      "angle": 0,
+      "height": 26.06399917602539,
+      "id": "a1:16",
+      "text": {
+        "angle": 0,
+        "font_size": 18,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "58%",
+        "text_background_color_type": 0,
+        "text_color": "#3370ff",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 48,
+      "x": 672,
+      "y": 576.822998046875,
+      "z_index": 29
+    },
+    {
+      "angle": 0,
+      "height": 24.615999221801758,
+      "id": "a1:22",
+      "text": {
+        "angle": 0,
+        "font_size": 17,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "减少重复配置与人工切换",
+        "text_background_color_type": 0,
+        "text_color": "#646a73",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 197,
+      "x": 906,
+      "y": 530.99951171875,
+      "z_index": 38
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "ellipse"
+      },
+      "height": 14,
+      "id": "o1:10",
+      "style": {
+        "border_color": "#3370ff",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_style": "solid",
+        "border_width": "medium",
+        "fill_color": "#ffffff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 14,
+      "x": 448,
+      "y": 618,
+      "z_index": 26
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "ellipse"
+      },
+      "height": 16,
+      "id": "o1:12",
+      "style": {
+        "border_style": "none",
+        "fill_color": "#3370ff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 16,
+      "x": 637,
+      "y": 582,
+      "z_index": 28
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "round_rect"
+      },
+      "height": 376,
+      "id": "o1:13",
+      "style": {
+        "border_color": "#d9e1f2",
+        "border_color_type": 1,
+        "border_opacity": 100,
+        "border_radius": {
+          "bottom_left": 8,
+          "bottom_right": 8,
+          "top_left": 8,
+          "top_right": 8
+        },
+        "border_style": "solid",
+        "border_width": "narrow",
+        "fill_color": "#ffffff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 998,
+      "x": 842,
+      "y": 304,
+      "z_index": 30
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "ellipse"
+      },
+      "height": 44,
+      "id": "o1:15",
+      "style": {
+        "border_style": "none",
+        "fill_color": "#3370ff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 44,
+      "x": 896,
+      "y": 442,
+      "z_index": 34
+    },
+    {
+      "angle": 0,
+      "height": 26.06399917602539,
+      "id": "a1:23",
+      "text": {
+        "angle": 0,
+        "font_size": 18,
+        "font_weight": "bold",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "02",
+        "text_background_color_type": 0,
+        "text_color": "#ffffff",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 21,
+      "x": 1253.5,
+      "y": 450.822998046875,
+      "z_index": 43
+    },
+    {
+      "angle": 0,
+      "height": 26.06399917602539,
+      "id": "a1:27",
+      "text": {
+        "angle": 0,
+        "font_size": 18,
+        "font_weight": "bold",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "03",
+        "text_background_color_type": 0,
+        "text_color": "#ffffff",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 21,
+      "x": 1599.5,
+      "y": 450.822998046875,
+      "z_index": 51
+    },
+    {
+      "angle": 0,
+      "height": 60.816001892089844,
+      "id": "a1:1",
+      "text": {
+        "angle": 0,
+        "font_size": 42,
+        "font_weight": "bold",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "阶段复盘：从效率验证走向规模化闭环",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 876,
+      "x": 80,
+      "y": 20.586999893188477,
+      "z_index": 1
+    },
+    {
+      "angle": 0,
+      "height": 24.615999221801758,
+      "id": "a1:7",
+      "text": {
+        "angle": 0,
+        "font_size": 17,
+        "font_weight": "regular",
+        "horizontal_align": "left",
+        "italic": false,
+        "line_through": false,
+        "text": "结果不只看单点值，也看连续变化与目标差距",
+        "text_background_color_type": 0,
+        "text_color": "#646a73",
+        "text_color_type": 1,
+        "theme_text_background_color_code": -1,
+        "underline": false,
+        "vertical_align": "top"
+      },
+      "type": "text_shape",
+      "width": 356,
+      "x": 112,
+      "y": 357.99951171875,
+      "z_index": 11
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "ellipse"
+      },
+      "height": 20,
+      "id": "o1:22",
+      "style": {
+        "border_style": "none",
+        "fill_color": "#3370ff",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 20,
+      "x": 126,
+      "y": 806,
+      "z_index": 60
+    },
+    {
+      "angle": 0,
+      "composite_shape": {
+        "type": "ellipse"
+      },
+      "height": 16,
+      "id": "o1:26",
+      "style": {
+        "border_style": "none",
+        "fill_color": "#9a5b13",
+        "fill_color_type": 1,
+        "fill_opacity": 100
+      },
+      "text": {
+        "angle": 0,
+        "font_size": 14,
+        "font_weight": "regular",
+        "horizontal_align": "center",
+        "italic": false,
+        "line_through": false,
+        "text": "",
+        "text_background_color_type": 0,
+        "text_color": "#1f2329",
+        "text_color_type": 0,
+        "theme_text_background_color_code": -1,
+        "theme_text_color_code": -1,
+        "underline": false,
+        "vertical_align": "mid"
+      },
+      "type": "composite_shape",
+      "width": 16,
+      "x": 782,
+      "y": 818,
+      "z_index": 69
+    }
+  ]
+}

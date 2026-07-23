@@ -1,23 +1,56 @@
 # Feishu Whiteboard Design Director
 
-A complete visual-design-system Skill for editable Feishu/Lark whiteboards.
+A design-system Skill for editable Feishu/Lark whiteboards. It works with native
+`lark-whiteboard` instead of replacing it:
 
-![Eight complete visual systems](docs/style-gallery.svg)
+- this Skill inventories source meaning, selects a visual system and compiles an auditable design
+  contract;
+- native `lark-whiteboard` decides topology, coordinates and rendering, then writes and verifies the
+  live Feishu board.
 
-It automatically chooses a coherent design language, produces a deterministic design contract, then
-works with native `lark-whiteboard` for content reasoning, drawing, Feishu writing and live inspection.
-It does not replace the native whiteboard engine and never shortens source material to satisfy a design.
+The user supplies material and receives a board. Template, palette and engine choices remain
+automatic unless the user explicitly asks for a specific direction.
 
-## Design-system layers
+## Production path
 
-1. **Foundations** — medium rules, 12-column grid, spacing scale, typography, geometry and accessibility.
-2. **Eight style systems** — independent design DNA, semantic tokens, rhythm, component variants and chart palettes.
-3. **Component language** — metrics, trends, bridges, matrices, flows, lanes, roadmaps, capability maps and evidence forms.
-4. **Composition system** — relationship-led spatial grammar rather than fixed templates.
-5. **Quality standard** — local and Feishu-side inspection for content, layout and visual-system integrity.
+```text
+complete source
+    ↓
+semantic-brief.json
+    ↓
+design-contract.json
+    ↓
+native lark-whiteboard
+    ↓
+live Feishu query and scored review
+```
 
-Read the [design-system architecture](docs/design-system-architecture.md) for the full model and
-reference foundations.
+There is only one production entry point:
+
+```bash
+node skills/feishu-whiteboard-design/scripts/compile-design-contract.mjs \
+  --input semantic-brief.json \
+  --output design-contract.json \
+  --markdown design-contract.md
+```
+
+Old prose directives, independent style selectors and legacy renderers are not part of production.
+
+## What the system controls
+
+1. **Information integrity** — stable source references prevent critical claims, metrics, evidence,
+   risks and actions from disappearing.
+2. **Design foundations** — typography, spacing, grid, geometry, accessibility and Feishu medium
+   limits.
+3. **Visual systems** — eight coherent systems with semantic color roles and data palettes.
+4. **Composition grammar** — six semantic archetypes that organize a OnePage by relationships,
+   instead of repeating fixed modules.
+5. **Component language** — metrics, trends, comparisons, processes, evidence, risk and action forms.
+6. **Production contract** — a machine-readable contract constrains the native renderer without
+   forcing hand-written coordinates.
+7. **Live quality gate** — the Feishu board, not the local SVG, is the final product.
+
+See [Design System Architecture](docs/design-system-architecture.md).
 
 ## Install
 
@@ -25,42 +58,22 @@ reference foundations.
 npx skills add Marco-1123/feishu-whiteboard-design --skill feishu-whiteboard-design
 ```
 
-Also install and authenticate the official Feishu/Lark CLI Skills so native `lark-whiteboard` is available.
+Install and authenticate the official Feishu/Lark CLI Skills so native `lark-whiteboard` is
+available.
 
-## Use
+## Connection behavior
 
-Ask an Agent to create a polished Feishu whiteboard or OnePage. The Agent uses
-`feishu-whiteboard-design` first and native `lark-whiteboard` second. Users do not need to choose a
-style; the design director selects automatically unless a style is explicitly requested.
+The Skill checks the Lark session once per task. A verified session proceeds immediately. It never
+loops over login. A real authorization failure stops once with a clear message. One logical write
+uses one idempotency token; the only allowed transient retry reuses that token.
 
-## Visual systems
+## Validate
 
-- `Feishu Blue` — formal work reports and stage reviews.
-- `Apple Studio` — premium executive decisions and focused comparison.
-- `Linear Command` — technical systems, workflows and architecture.
-- `Editorial Data` — research, evidence and data narrative.
-- `Jade Operations` — operations, governance and capability systems.
-- `Cobalt Signal` — transformation, launch and innovation stories.
-- `Graphite Boardroom` — dark executive and high-stakes decision reviews.
-- `Signal Coral` — human, expressive and creative communication.
+```bash
+npm test
+npm run check
+node skills/feishu-whiteboard-design/scripts/check-lark-session.mjs
+```
 
-## V3 design exploration
-
-Six additional directions are isolated in an experimental area for visual screening before they can
-enter automatic selection: Carbon Grid, Fluent Layered, Material Expressive, Geist Mono, Polaris
-Warm and Pajamas Bold. They are adaptations of design-system principles for editable whiteboards,
-not copies of branded interfaces.
-
-- [Candidate comparison](docs/v3-style-candidates.svg)
-- [Research principles and selection notes](explorations/v3-style-candidates/README.md)
-- [Two-Skill linkage sample](examples/linkage-v3/fluent-layered-linkage.svg)
-
-The linkage sample intentionally passes the complete source to native `lark-whiteboard`; the design
-director supplies only visual rules. It verifies that richer design direction does not require the
-design Skill to own content, topology or Feishu production.
-
-## Project boundary
-
-This repository contains no legacy renderer, content-budget rules or historical scene templates. It is
-limited to visual direction and native-whiteboard coordination. Source semantics decide what appears;
-the design system decides how it looks and how visual quality is judged.
+The contract compiler and schemas are under
+`skills/feishu-whiteboard-design/`; a complex reference case is under `examples/contracts/`.

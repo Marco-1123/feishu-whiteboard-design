@@ -1,9 +1,0 @@
-{
-  "style": "auto",
-  "job": "stage-review",
-  "audience": "business management",
-  "tone": "formal",
-  "density": "compact",
-  "composition": "editorial-dashboard",
-  "signals": ["stage results", "progress metrics", "risks", "next actions"]
-}

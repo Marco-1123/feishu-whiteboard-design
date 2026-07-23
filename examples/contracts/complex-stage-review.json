@@ -1,0 +1,153 @@
+{
+  "version": "1.0",
+  "communication": {
+    "job": "stage-review",
+    "audience": "management",
+    "purpose": "解释阶段成果、关键变化、风险和下一阶段重点",
+    "tone": "formal",
+    "density": "balanced",
+    "preferredStyle": "auto"
+  },
+  "inventory": {
+    "claims": [
+      {
+        "id": "claim_main",
+        "text": "阶段主线整体达成，但规模化前必须统一指标口径与复盘机制。",
+        "importance": "critical",
+        "sourceRef": "section-1"
+      },
+      {
+        "id": "claim_driver",
+        "text": "效率提升主要来自入口统一、自动化分析和知识复用。",
+        "importance": "high",
+        "sourceRef": "section-2"
+      }
+    ],
+    "metrics": [
+      {
+        "id": "metric_progress",
+        "label": "阶段目标完成率",
+        "value": 78,
+        "unit": "%",
+        "context": "按已验收目标计算",
+        "importance": "high",
+        "denominator": 100,
+        "target": 85,
+        "direction": "up",
+        "sourceRef": "table-1"
+      },
+      {
+        "id": "metric_efficiency",
+        "label": "单次分析耗时",
+        "value": 2,
+        "unit": "分钟",
+        "context": "由原来的 30 分钟下降",
+        "importance": "high",
+        "direction": "down",
+        "sourceRef": "table-1"
+      },
+      {
+        "id": "metric_weekly",
+        "label": "周度闭环率",
+        "value": 58,
+        "unit": "%",
+        "context": "连续五周",
+        "importance": "medium",
+        "series": [41, 46, 45, 53, 58],
+        "direction": "up",
+        "sourceRef": "chart-1"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "evidence_coverage",
+        "text": "五类核心分析能力已上线，并在真实任务中连续运行四周。",
+        "detail": "量级、延时、配置、任务与知识问答",
+        "importance": "high",
+        "sourceRef": "section-3"
+      },
+      {
+        "id": "evidence_quality",
+        "text": "错误结论外发率保持为零。",
+        "importance": "medium",
+        "sourceRef": "section-3"
+      }
+    ],
+    "risks": [
+      {
+        "id": "risk_metric",
+        "text": "跨团队指标口径仍未完全统一。",
+        "detail": "会影响横向比较与复盘可信度",
+        "importance": "high",
+        "status": "待闭环",
+        "sourceRef": "section-4"
+      },
+      {
+        "id": "risk_permission",
+        "text": "权限边界需要持续验证。",
+        "importance": "medium",
+        "status": "关注",
+        "sourceRef": "section-4"
+      }
+    ],
+    "actions": [
+      {
+        "id": "action_dictionary",
+        "text": "补齐统一指标字典并固定双周复盘。",
+        "importance": "high",
+        "owner": "运营与数据团队",
+        "time": "两周内",
+        "sourceRef": "section-5"
+      },
+      {
+        "id": "action_scale",
+        "text": "选择三个高价值场景完成规模化验证。",
+        "importance": "medium",
+        "owner": "业务负责人",
+        "time": "下一阶段",
+        "sourceRef": "section-5"
+      }
+    ],
+    "groups": [
+      {
+        "id": "group_drivers",
+        "title": "三项效率驱动",
+        "summary": "入口统一、自动分析、知识复用",
+        "memberRefs": ["claim_driver", "evidence_coverage", "metric_efficiency"],
+        "importance": "high"
+      }
+    ]
+  },
+  "relationships": [
+    {
+      "type": "supports",
+      "from": "evidence_coverage",
+      "to": "claim_main",
+      "label": "能力覆盖支撑阶段判断"
+    },
+    {
+      "type": "measures",
+      "from": "metric_progress",
+      "to": "claim_main"
+    },
+    {
+      "type": "causes",
+      "from": "group_drivers",
+      "to": "metric_efficiency"
+    },
+    {
+      "type": "risks",
+      "from": "risk_metric",
+      "to": "claim_main"
+    },
+    {
+      "type": "progresses-to",
+      "from": "claim_main",
+      "to": "action_dictionary"
+    }
+  ],
+  "integrity": {
+    "sourceLength": 9200,
+    "uncertainRefs": ["risk_permission"]
+  }
+}

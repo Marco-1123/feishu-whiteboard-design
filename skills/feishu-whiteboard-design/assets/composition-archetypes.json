@@ -1,0 +1,47 @@
+{
+  "version": "1.0",
+  "archetypes": {
+    "editorial-dashboard": {
+      "jobs": ["general-report", "management-update", "data-narrative", "industry-report"],
+      "relationshipBias": ["measures", "supports", "contrasts"],
+      "description": "A dominant judgment with a compact metric band and two to four evidence-rich regions.",
+      "balance": "Use one wide anchor, a compact metric band, then an asymmetric 7/5 or 8/4 body. Close with a full-width evidence or action rail only when it has enough content.",
+      "preferredComponents": ["statement-block", "metric-card", "trend-chart", "status-board", "evidence-table"]
+    },
+    "stage-review": {
+      "jobs": ["stage-review", "board-update", "portfolio-review", "risk-review"],
+      "relationshipBias": ["progresses-to", "measures", "risks", "supports"],
+      "description": "Results, change drivers and next-stage priorities share one balanced reporting surface.",
+      "balance": "Keep results and metrics above the fold; place drivers beside risks or actions. Avoid repeating the same fact in a metric, evidence row and action row.",
+      "preferredComponents": ["statement-block", "metric-card", "trend-chart", "variance-bridge", "risk-register", "action-plan"]
+    },
+    "process-story": {
+      "jobs": ["workflow", "service-flow", "project-plan", "transformation", "change-communication"],
+      "relationshipBias": ["sequence", "progresses-to", "depends-on", "enables"],
+      "description": "A directional chain or phased route is the primary visual spine.",
+      "balance": "The main route owns the widest region. Inputs, risks, evidence and ownership attach near the relevant stage rather than forming generic bottom rows.",
+      "preferredComponents": ["process-chain", "swimlane", "roadmap", "status-board", "risk-register"]
+    },
+    "decision-comparison": {
+      "jobs": ["executive-decision", "recommendation", "focused-comparison", "product-strategy"],
+      "relationshipBias": ["contrasts", "supports", "risks"],
+      "description": "Criteria, alternatives and recommendation form the visual center of gravity.",
+      "balance": "Give the comparison surface most of the area. Embed risk and evidence into criteria or option details unless they need independent emphasis.",
+      "preferredComponents": ["statement-block", "comparison-matrix", "metric-card", "evidence-table", "risk-register"]
+    },
+    "system-map": {
+      "jobs": ["technical-system", "agent-architecture", "operating-model", "capability-map", "people-organization"],
+      "relationshipBias": ["contains", "depends-on", "enables", "sequence"],
+      "description": "Capabilities, layers and interfaces are organized as topology rather than prose sections.",
+      "balance": "The topology occupies the main field; outcomes, interfaces and maturity signals sit in compact edge regions.",
+      "preferredComponents": ["capability-map", "process-chain", "swimlane", "status-board", "metric-card"]
+    },
+    "evidence-landscape": {
+      "jobs": ["research-analysis", "evidence-review", "creative-strategy", "culture-story"],
+      "relationshipBias": ["supports", "contrasts", "causes"],
+      "description": "Claims and evidence are grouped into an editorial landscape with visible argument structure.",
+      "balance": "Use a strong thesis, one argument field and one evidence rail. Keep citations next to the claims they support.",
+      "preferredComponents": ["statement-block", "evidence-table", "trend-chart", "comparison-matrix", "capability-map"]
+    }
+  }
+}

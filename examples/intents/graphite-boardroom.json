@@ -1,9 +1,0 @@
-{
-  "style": "auto",
-  "job": "board-update",
-  "audience": "board and executives",
-  "tone": "dark",
-  "density": "airy",
-  "composition": "board-brief",
-  "signals": ["decision", "portfolio", "risk", "financial outcome"]
-}

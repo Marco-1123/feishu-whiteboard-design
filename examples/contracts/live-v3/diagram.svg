@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <rect x="0" y="0" width="1920" height="1080" fill="#F5F7FA"/>
+
+  <text x="80" y="70" font-family="Noto Sans SC, Arial" font-size="42" font-weight="700" fill="#1F2329">阶段复盘：从效率验证走向规模化闭环</text>
+  <text x="80" y="108" font-family="Noto Sans SC, Arial" font-size="19" fill="#646A73">阶段成果、变化驱动、关键风险与下一阶段重点的一页式汇报</text>
+
+  <rect x="80" y="140" width="1760" height="132" rx="8" fill="#FFFFFF" stroke="#D9E1F2" stroke-width="2"/>
+  <rect x="80" y="140" width="10" height="132" rx="5" fill="#3370FF"/>
+  <text x="120" y="180" font-family="Noto Sans SC, Arial" font-size="17" font-weight="700" fill="#3370FF">核心判断</text>
+  <text x="120" y="226" font-family="Noto Sans SC, Arial" font-size="29" font-weight="700" fill="#1F2329">阶段主线整体达成，但规模化前必须统一指标口径与复盘机制。</text>
+  <rect x="1560" y="178" width="230" height="54" rx="27" fill="#DCE7FF"/>
+  <text x="1675" y="212" text-anchor="middle" font-family="Noto Sans SC, Arial" font-size="18" font-weight="700" fill="#1456D9">阶段目标：85%</text>
+
+  <rect x="80" y="304" width="730" height="376" rx="8" fill="#FFFFFF" stroke="#D9E1F2" stroke-width="2"/>
+  <text x="112" y="348" font-family="Noto Sans SC, Arial" font-size="24" font-weight="700" fill="#1F2329">关键结果与趋势</text>
+  <text x="112" y="378" font-family="Noto Sans SC, Arial" font-size="17" fill="#646A73">结果不只看单点值，也看连续变化与目标差距</text>
+
+  <text x="112" y="433" font-family="Noto Sans SC, Arial" font-size="16" font-weight="700" fill="#646A73">目标完成率</text>
+  <text x="112" y="491" font-family="Noto Sans SC, Arial" font-size="52" font-weight="700" fill="#3370FF">78%</text>
+  <rect x="112" y="514" width="262" height="14" rx="7" fill="#E5EAF2"/>
+  <rect x="112" y="514" width="204" height="14" rx="7" fill="#3370FF"/>
+  <text x="389" y="528" font-family="Noto Sans SC, Arial" font-size="16" fill="#646A73">目标 85%</text>
+
+  <text x="470" y="433" font-family="Noto Sans SC, Arial" font-size="16" font-weight="700" fill="#646A73">单次分析耗时</text>
+  <text x="470" y="491" font-family="Noto Sans SC, Arial" font-size="52" font-weight="700" fill="#0F8F6F">30→2</text>
+  <text x="660" y="491" font-family="Noto Sans SC, Arial" font-size="20" font-weight="700" fill="#0F8F6F">分钟</text>
+  <text x="470" y="526" font-family="Noto Sans SC, Arial" font-size="16" fill="#646A73">入口统一与自动化分析带来主要改善</text>
+
+  <line x1="112" y1="585" x2="748" y2="585" stroke="#E5EAF2" stroke-width="2"/>
+  <text x="112" y="620" font-family="Noto Sans SC, Arial" font-size="16" font-weight="700" fill="#646A73">周度闭环率</text>
+  <polyline points="265,634 360,622 455,625 550,604 645,590" fill="none" stroke="#3370FF" stroke-width="5"/>
+  <circle cx="265" cy="634" r="7" fill="#FFFFFF" stroke="#3370FF" stroke-width="4"/>
+  <circle cx="360" cy="622" r="7" fill="#FFFFFF" stroke="#3370FF" stroke-width="4"/>
+  <circle cx="455" cy="625" r="7" fill="#FFFFFF" stroke="#3370FF" stroke-width="4"/>
+  <circle cx="550" cy="604" r="7" fill="#FFFFFF" stroke="#3370FF" stroke-width="4"/>
+  <circle cx="645" cy="590" r="8" fill="#3370FF"/>
+  <text x="672" y="598" font-family="Noto Sans SC, Arial" font-size="18" font-weight="700" fill="#3370FF">58%</text>
+
+  <rect x="842" y="304" width="998" height="376" rx="8" fill="#FFFFFF" stroke="#D9E1F2" stroke-width="2"/>
+  <text x="874" y="348" font-family="Noto Sans SC, Arial" font-size="24" font-weight="700" fill="#1F2329">效率改善的三项驱动</text>
+  <text x="874" y="378" font-family="Noto Sans SC, Arial" font-size="17" fill="#646A73">入口统一、自动分析与知识复用共同形成稳定闭环</text>
+
+  <rect x="874" y="420" width="270" height="176" rx="8" fill="#EEF3FF" stroke="#D9E1F2" stroke-width="2"/>
+  <circle cx="918" cy="464" r="22" fill="#3370FF"/>
+  <text x="918" y="472" text-anchor="middle" font-family="Noto Sans SC, Arial" font-size="18" font-weight="700" fill="#FFFFFF">01</text>
+  <text x="954" y="470" font-family="Noto Sans SC, Arial" font-size="23" font-weight="700" fill="#1F2329">入口统一</text>
+  <text x="906" y="520" font-family="Noto Sans SC, Arial" font-size="17" fill="#646A73">统一数据入口和任务触发方式</text>
+  <text x="906" y="551" font-family="Noto Sans SC, Arial" font-size="17" fill="#646A73">减少重复配置与人工切换</text>
+
+  <polyline points="1146,508 1190,508 1206,508" fill="none" stroke="#3370FF" stroke-width="4"/>
+  <polygon points="1218,508 1202,499 1202,517" fill="#3370FF"/>
+
+  <rect x="1220" y="420" width="270" height="176" rx="8" fill="#EEF3FF" stroke="#D9E1F2" stroke-width="2"/>
+  <circle cx="1264" cy="464" r="22" fill="#3370FF"/>
+  <text x="1264" y="472" text-anchor="middle" font-family="Noto Sans SC, Arial" font-size="18" font-weight="700" fill="#FFFFFF">02</text>
+  <text x="1300" y="470" font-family="Noto Sans SC, Arial" font-size="23" font-weight="700" fill="#1F2329">自动分析</text>
+  <text x="1252" y="520" font-family="Noto Sans SC, Arial" font-size="16" fill="#646A73">稳定完成查询、判断与证据回溯</text>
+  <text x="1252" y="551" font-family="Noto Sans SC, Arial" font-size="17" fill="#646A73">错误结论外发率保持为零</text>
+
+  <polyline points="1492,508 1536,508 1552,508" fill="none" stroke="#3370FF" stroke-width="4"/>
+  <polygon points="1564,508 1548,499 1548,517" fill="#3370FF"/>
+
+  <rect x="1566" y="420" width="240" height="176" rx="8" fill="#EEF3FF" stroke="#D9E1F2" stroke-width="2"/>
+  <circle cx="1610" cy="464" r="22" fill="#3370FF"/>
+  <text x="1610" y="472" text-anchor="middle" font-family="Noto Sans SC, Arial" font-size="18" font-weight="700" fill="#FFFFFF">03</text>
+  <text x="1646" y="470" font-family="Noto Sans SC, Arial" font-size="23" font-weight="700" fill="#1F2329">知识复用</text>
+  <text x="1598" y="520" font-family="Noto Sans SC, Arial" font-size="17" fill="#646A73">五类能力连续运行四周</text>
+  <text x="1598" y="551" font-family="Noto Sans SC, Arial" font-size="17" fill="#646A73">经验沉淀为可复用规则</text>
+
+  <rect x="874" y="620" width="932" height="36" rx="18" fill="#DCE7FF"/>
+  <text x="1340" y="644" text-anchor="middle" font-family="Noto Sans SC, Arial" font-size="17" font-weight="700" fill="#1456D9">效率提升不是单点工具收益，而是流程与知识共同形成的系统收益</text>
+
+  <rect x="80" y="712" width="620" height="276" rx="8" fill="#FFFFFF" stroke="#D9E1F2" stroke-width="2"/>
+  <text x="112" y="756" font-family="Noto Sans SC, Arial" font-size="23" font-weight="700" fill="#1F2329">关键证据</text>
+  <line x1="136" y1="806" x2="136" y2="930" stroke="#3370FF" stroke-width="4"/>
+  <circle cx="136" cy="816" r="10" fill="#3370FF"/>
+  <text x="168" y="812" font-family="Noto Sans SC, Arial" font-size="18" font-weight="700" fill="#1F2329">五类核心能力已上线</text>
+  <text x="168" y="842" font-family="Noto Sans SC, Arial" font-size="16" fill="#646A73">量级、延时、配置、任务与知识问答</text>
+  <circle cx="136" cy="906" r="10" fill="#3370FF"/>
+  <text x="168" y="902" font-family="Noto Sans SC, Arial" font-size="18" font-weight="700" fill="#1F2329">真实任务连续运行四周</text>
+  <text x="168" y="932" font-family="Noto Sans SC, Arial" font-size="16" fill="#646A73">错误结论外发率保持为零</text>
+
+  <rect x="730" y="712" width="440" height="276" rx="8" fill="#FFFFFF" stroke="#D9E1F2" stroke-width="2"/>
+  <text x="762" y="756" font-family="Noto Sans SC, Arial" font-size="23" font-weight="700" fill="#1F2329">风险与约束</text>
+  <rect x="762" y="790" width="376" height="72" rx="8" fill="#FFF4E8" stroke="#E7C49A" stroke-width="2"/>
+  <circle cx="790" cy="826" r="8" fill="#9A5B13"/>
+  <text x="814" y="818" font-family="Noto Sans SC, Arial" font-size="17" font-weight="700" fill="#1F2329">指标口径待统一</text>
+  <text x="814" y="845" font-family="Noto Sans SC, Arial" font-size="15" fill="#646A73">影响横向比较与复盘可信度</text>
+  <rect x="762" y="880" width="376" height="72" rx="8" fill="#F7F8FA" stroke="#D9E1F2" stroke-width="2"/>
+  <circle cx="790" cy="916" r="8" fill="#3370FF"/>
+  <text x="814" y="908" font-family="Noto Sans SC, Arial" font-size="17" font-weight="700" fill="#1F2329">权限边界持续验证</text>
+  <text x="814" y="935" font-family="Noto Sans SC, Arial" font-size="15" fill="#646A73">不确定项保持显式标记</text>
+
+  <rect x="1200" y="712" width="640" height="276" rx="8" fill="#FFFFFF" stroke="#D9E1F2" stroke-width="2"/>
+  <text x="1232" y="756" font-family="Noto Sans SC, Arial" font-size="23" font-weight="700" fill="#1F2329">下一阶段承诺</text>
+  <rect x="1232" y="790" width="576" height="78" rx="8" fill="#EEF3FF"/>
+  <text x="1260" y="819" font-family="Noto Sans SC, Arial" font-size="16" font-weight="700" fill="#3370FF">两周内 · 运营与数据团队</text>
+  <text x="1260" y="849" font-family="Noto Sans SC, Arial" font-size="18" font-weight="700" fill="#1F2329">补齐统一指标字典并固定双周复盘</text>
+  <rect x="1232" y="886" width="576" height="78" rx="8" fill="#F7F8FA" stroke="#D9E1F2" stroke-width="2"/>
+  <text x="1260" y="915" font-family="Noto Sans SC, Arial" font-size="16" font-weight="700" fill="#3370FF">下一阶段 · 业务负责人</text>
+  <text x="1260" y="945" font-family="Noto Sans SC, Arial" font-size="18" font-weight="700" fill="#1F2329">选择三个高价值场景完成规模化验证</text>
+
+  <text x="80" y="1036" font-family="Noto Sans SC, Arial" font-size="16" fill="#646A73">设计契约：Feishu Blue · Stage Review · 1920×1080 · 所有关键与中等信息已覆盖</text>
+</svg>

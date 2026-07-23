@@ -1,33 +1,29 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import os from 'node:os';
 import path from 'node:path';
-import { spawnSync } from 'node:child_process';
-import { recommendComponents, selectStyle } from '../skills/feishu-whiteboard-design/scripts/design-system.mjs';
+import {
+  compileDesignContract,
+  readDesignSystem,
+  selectStyle,
+  validateDesignContract,
+  validateSemanticBrief
+} from '../skills/feishu-whiteboard-design/scripts/design-system.mjs';
 
 const root = path.resolve(import.meta.dirname, '..');
 const skill = path.join(root, 'skills', 'feishu-whiteboard-design');
-const builder = path.join(skill, 'scripts', 'build-design-directive.mjs');
 const catalog = JSON.parse(fs.readFileSync(path.join(skill, 'assets', 'styles.json'), 'utf8'));
 const components = JSON.parse(fs.readFileSync(path.join(skill, 'assets', 'components.json'), 'utf8'));
 const foundations = JSON.parse(fs.readFileSync(path.join(skill, 'assets', 'foundations.json'), 'utf8'));
-
-function build(intent) {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'feishu-design-'));
-  const input = path.join(dir, 'intent.json');
-  const output = path.join(dir, 'directive.md');
-  fs.writeFileSync(input, JSON.stringify(intent));
-  const result = spawnSync(process.execPath, [builder, '--input', input, '--output', output], { encoding: 'utf8' });
-  return { result, output, directive: result.status === 0 ? fs.readFileSync(output, 'utf8') : '' };
-}
+const system = readDesignSystem();
+const complexBrief = JSON.parse(fs.readFileSync(path.join(root, 'examples', 'contracts', 'complex-stage-review.json'), 'utf8'));
 
 test('skill keeps visual design and content production separate', () => {
   const text = fs.readFileSync(path.join(skill, 'SKILL.md'), 'utf8');
-  assert.match(text, /Never summarize, drop, merge, rank or rewrite evidence/);
-  assert.match(text, /Never generate SVG, DSL, Mermaid, OpenAPI nodes or coordinates/);
-  assert.match(text, /Native `lark-whiteboard` owns information architecture/);
-  assert.match(text, /design system is a coherent set of choices, not a page mold/);
+  assert.match(text, /Do not generate SVG, DSL, Mermaid, OpenAPI nodes or coordinates/);
+  assert.match(text, /Native `lark-whiteboard` owns topology, coordinates/);
+  assert.match(text, /The JSON contract is authoritative/);
+  assert.match(text, /Do not ask the user to choose a/);
 });
 
 test('catalog contains eight complete design systems', () => {
@@ -70,32 +66,90 @@ test('low-confidence input falls back to Feishu Blue', () => {
   assert.equal(selection.confidence, 'low');
 });
 
-test('every system expands to a complete production directive', () => {
+test('every system compiles through the single authoritative production path', () => {
   for (const style of Object.keys(catalog.styles)) {
-    const { result, directive } = build({ style, job: 'general-report', density: 'balanced', composition: 'auto' });
-    assert.equal(result.status, 0, result.stderr);
-    for (const heading of ['Design DNA', 'Color system', 'Typography and spacing', 'Geometry and component language', 'Composition behavior', 'Feishu production and quality gate']) {
-      assert.match(directive, new RegExp(heading));
-    }
-    assert.match(directive, /Preserve important information/);
-    assert.match(directive, /query the live board back/);
+    const brief = structuredClone(complexBrief);
+    brief.communication.preferredStyle = style;
+    const contract = compileDesignContract(brief, system);
+    validateDesignContract(contract, brief, system);
+    assert.equal(contract.style.id, style);
+    assert.equal(contract.style.confidence, 'explicit');
+    assert.equal(contract.integrity.uncoveredRefs.length, 0);
+    assert.ok(contract.qualityGates.some((gate) => /Live Feishu image/.test(gate)));
   }
 });
 
-test('component recommendations are semantic candidates, not mandatory modules', () => {
-  const style = catalog.styles['editorial-data'];
-  const recommended = recommendComponents({ job: 'research-analysis' }, style, components);
-  assert.deepEqual(recommended.map((item) => item.id), ['statement-block', 'trend-chart', 'evidence-table', 'comparison-matrix']);
-  const { directive } = build({ style: 'editorial-data', job: 'research-analysis' });
-  assert.match(directive, /Candidate components \(not mandatory modules\)/);
-  assert.match(directive, /Use only when the source contains the required semantic structure/);
+test('unknown styles and invalid density fail before production', () => {
+  const unknown = structuredClone(complexBrief);
+  unknown.communication.preferredStyle = 'invented-style';
+  assert.throws(() => compileDesignContract(unknown, system), /Unknown style/);
+
+  const invalidDensity = structuredClone(complexBrief);
+  invalidDensity.communication.density = 'tiny';
+  assert.throws(() => compileDesignContract(invalidDensity, system), /Invalid density/);
 });
 
-test('unknown styles and invalid density fail instead of drifting', () => {
-  let built = build({ style: 'invented-style' });
-  assert.notEqual(built.result.status, 0);
-  assert.match(built.result.stderr, /Unknown style/);
-  built = build({ style: 'auto', density: 'tiny' });
-  assert.notEqual(built.result.status, 0);
-  assert.match(built.result.stderr, /Invalid density/);
+test('semantic brief preserves required source references in the design contract', () => {
+  validateSemanticBrief(complexBrief, system);
+  const contract = compileDesignContract(complexBrief, system);
+  validateDesignContract(contract, complexBrief, system);
+  assert.equal(contract.page.archetype, 'stage-review');
+  assert.equal(contract.integrity.uncoveredRefs.length, 0);
+  assert.ok(contract.integrity.requiredRefs.length >= 10);
+  assert.deepEqual(
+    [...contract.integrity.coveredRefs].sort(),
+    [...new Set(contract.regions.flatMap((region) => region.sourceRefs))].sort()
+  );
+  assert.ok(contract.page.aspectRatio.minimum >= 1.35);
+  assert.ok(contract.page.aspectRatio.maximum <= 2.1);
+});
+
+test('semantic differences produce different composition and component plans', () => {
+  const decision = structuredClone(complexBrief);
+  decision.communication.job = 'executive-decision';
+  decision.relationships = [
+    { type: 'contrasts', from: 'claim_main', to: 'claim_driver' },
+    { type: 'supports', from: 'evidence_coverage', to: 'claim_main' }
+  ];
+  const process = structuredClone(complexBrief);
+  process.communication.job = 'workflow';
+  process.relationships = [
+    { type: 'sequence', from: 'claim_main', to: 'claim_driver' },
+    { type: 'progresses-to', from: 'claim_driver', to: 'action_dictionary' }
+  ];
+  const decisionContract = compileDesignContract(decision, system);
+  const processContract = compileDesignContract(process, system);
+  assert.equal(decisionContract.page.archetype, 'decision-comparison');
+  assert.equal(processContract.page.archetype, 'process-story');
+  assert.ok(decisionContract.componentRules.allowed.includes('comparison-matrix'));
+  assert.ok(processContract.componentRules.allowed.includes('process-chain'));
+});
+
+test('optional semantic modules disappear when the source does not contain them', () => {
+  const brief = structuredClone(complexBrief);
+  brief.inventory.risks = [];
+  brief.inventory.actions = [];
+  brief.relationships = brief.relationships.filter((edge) =>
+    !['risk_metric', 'risk_permission', 'action_dictionary', 'action_scale'].includes(edge.from) &&
+    !['risk_metric', 'risk_permission', 'action_dictionary', 'action_scale'].includes(edge.to)
+  );
+  const contract = compileDesignContract(brief, system);
+  assert.ok(!contract.regions.some((region) => region.id === 'risks'));
+  assert.ok(!contract.regions.some((region) => region.id === 'actions'));
+  assert.ok(!contract.componentRules.allowed.includes('risk-register'));
+  assert.ok(!contract.componentRules.allowed.includes('action-plan'));
+});
+
+test('invalid references fail before visual production', () => {
+  const brief = structuredClone(complexBrief);
+  brief.relationships.push({ type: 'supports', from: 'missing_ref', to: 'claim_main' });
+  assert.throws(() => validateSemanticBrief(brief, system), /unknown references/);
+});
+
+test('connection contract forbids repeated login loops', () => {
+  const contract = compileDesignContract(complexBrief, system);
+  assert.equal(contract.connectionPolicy.statusChecksPerTask, 1);
+  assert.equal(contract.connectionPolicy.automaticLoginRetries, 0);
+  assert.equal(contract.connectionPolicy.writeRetries, 1);
+  assert.equal(contract.connectionPolicy.reuseIdempotencyToken, true);
 });

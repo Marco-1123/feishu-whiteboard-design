@@ -1,36 +1,66 @@
 # Design System Architecture
 
-This project is a visual-direction layer for native Feishu whiteboards. It does not summarize source
-material and it does not draw the board. Its output is a complete design contract that constrains how
-the native whiteboard Skill composes, styles and validates the result.
+This project is a design-control layer for native Feishu whiteboards. It does not draw the board and
+it does not replace native content reasoning. It turns complete source material into a traceable
+semantic inventory and a machine-readable design contract.
 
-## Five layers
+## Why two Skills
 
-1. **Foundations** define the medium boundary: editable native shapes, grid, spacing, typography,
-   geometry, density and accessibility.
-2. **Design systems** define eight coherent visual languages. Each language contains design DNA,
-   semantic color roles, type behavior, rhythm, component variants, composition preferences and
-   data-visualization palettes.
-3. **Component language** maps information semantics to visual forms. A metric, trend, comparison,
-   process, evidence chain and risk register are different structures, not interchangeable cards.
-4. **Composition grammar** selects spatial relationships from the source structure. It permits grids,
-   lanes, editorial columns, causal chains, maps and mixed canvases without enforcing a fixed page
-   template.
-5. **Quality gate** checks content preservation, alignment, overflow, color semantics, hierarchy and
-   the final board returned by Feishu.
+The design Skill is strongest at visual coherence, hierarchy, composition and quality governance.
+Native `lark-whiteboard` is strongest at diagram topology, coordinates, editable node generation and
+Feishu writing. Keeping those responsibilities separate avoids both failure modes:
 
-## Why this is not a palette library
+- unrestricted native generation can drift in style and spacing;
+- a closed custom renderer can become rigid, repetitive and destructive to content.
 
-A palette only decides colors. A design system also decides what receives emphasis, how information
-is grouped, how dense the page may become, which components express a semantic relationship, how
-charts encode categories and exceptions, and how the final board is inspected. Switching systems
-therefore changes the visual argument, not only the paint.
+The design contract is the interface between them.
 
-## Selection model
+## Seven layers
 
-The Agent infers a design job, audience and tone. It scores all systems and returns one selected
-system with confidence and reasons. Low-confidence inputs fall back to Feishu Blue. Users may name a
-system explicitly, but ordinary users are not required to make a design decision.
+1. **Semantic inventory**
+   Preserves claims, metrics, evidence, risks, actions, groups and relationships with stable source
+   references. It is a loss-prevention map, not a shortened article.
+
+2. **Foundations**
+   Defines typography, spacing, grid, geometry, accessibility, density and native Feishu constraints.
+
+3. **Visual systems**
+   Defines eight coherent languages. Each has design DNA, semantic color roles, chart palettes,
+   rhythm, typography behavior and component variants.
+
+4. **Composition archetypes**
+   Uses communication purpose and source relationships to select an editorial dashboard, stage
+   review, process story, decision comparison, system map or evidence landscape. Archetypes are
+   strategies, not fixed templates.
+
+5. **Component grammar**
+   Maps semantic structures to visual forms. Metrics, trends, variance, comparison, process,
+   evidence, risk and action are not interchangeable cards.
+
+6. **Design contract**
+   Declares the visual system, aspect-ratio range, hierarchy, information-shaped regions, allowed
+   components, data encodings, content coverage and quality gates. It deliberately omits exact
+   coordinates so native whiteboard retains layout intelligence.
+
+7. **Live governance**
+   Queries the Feishu board and checks content coverage, composition, typography, color semantics,
+   editability and visual defects. A successful API response is not sufficient.
+
+## Production invariant
+
+Pass exactly three inputs to native whiteboard:
+
+1. complete source material;
+2. `semantic-brief.json`;
+3. `design-contract.json`.
+
+The source remains the truth. The semantic brief proves coverage. The design contract controls form.
+
+## Connection invariant
+
+Authentication is checked once. A verified session proceeds without login. Automatic login retries
+are zero. A failed check stops once. This prevents the repeated reconnect behavior caused by stale
+status interpretation or mixed CLI/Skill versions.
 
 ## Reference foundations
 
@@ -40,6 +70,5 @@ system explicitly, but ordinary users are not required to make a design decision
 - [Atlassian design foundations](https://atlassian.design/foundations/)
 - [Atlassian data visualization guidance](https://atlassian.design/foundations/data-visualization/)
 
-These references inform hierarchy, harmony, consistency, semantic tokens and accessibility. The
-systems in this repository are original whiteboard-specific implementations rather than replicas of
-those products.
+These sources inform hierarchy, semantic tokens, accessibility and data encoding. The whiteboard
+systems in this repository are original implementations, not replicas of branded interfaces.

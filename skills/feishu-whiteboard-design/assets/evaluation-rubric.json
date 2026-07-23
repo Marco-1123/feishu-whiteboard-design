@@ -1,0 +1,86 @@
+{
+  "version": "1.0",
+  "passingScore": 82,
+  "dimensions": [
+    {
+      "id": "content-integrity",
+      "weight": 25,
+      "gate": true,
+      "criteria": [
+        "All critical and high-importance source references appear",
+        "Numbers retain labels, units, context and direction",
+        "No claim is invented, merged into a different meaning or silently dropped"
+      ]
+    },
+    {
+      "id": "semantic-fit",
+      "weight": 15,
+      "gate": false,
+      "criteria": [
+        "Visual grammar matches comparison, time, flow, hierarchy, status or evidence",
+        "Components are used only when their data requirements exist",
+        "The reading path answers the communication purpose"
+      ]
+    },
+    {
+      "id": "hierarchy",
+      "weight": 15,
+      "gate": false,
+      "criteria": [
+        "One dominant anchor is visible at first glance",
+        "Primary, secondary and supporting information are visually distinct",
+        "Repeated peers share baselines and typography"
+      ]
+    },
+    {
+      "id": "spatial-composition",
+      "weight": 15,
+      "gate": true,
+      "criteria": [
+        "The board uses both axes and avoids mechanical full-width stacking",
+        "No accidental holes, narrow closing strip or head-heavy composition",
+        "Canvas aspect ratio remains within the design contract"
+      ]
+    },
+    {
+      "id": "typography-layout",
+      "weight": 10,
+      "gate": true,
+      "criteria": [
+        "No text overflow, clipping, rule collision or edge crowding",
+        "Wrapping follows semantic boundaries",
+        "Body text meets the minimum readable size"
+      ]
+    },
+    {
+      "id": "visual-coherence",
+      "weight": 10,
+      "gate": false,
+      "criteria": [
+        "Color variation has explicit semantic meaning",
+        "Typography, geometry and spacing belong to one system",
+        "The result is formal enough for workplace reporting"
+      ]
+    },
+    {
+      "id": "feishu-fidelity",
+      "weight": 10,
+      "gate": true,
+      "criteria": [
+        "Main text and shapes remain editable native nodes",
+        "Connectors attach to node boundaries",
+        "The live Feishu export matches the inspected local result"
+      ]
+    }
+  ],
+  "fatalFailures": [
+    "missing-critical-source-reference",
+    "text-overflow",
+    "clipping",
+    "unintended-overlap",
+    "canvas-aspect-out-of-range",
+    "empty-structural-hole",
+    "meaningless-color-variation",
+    "live-board-not-verified"
+  ]
+}
