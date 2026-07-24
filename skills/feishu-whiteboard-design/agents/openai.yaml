@@ -1,4 +1,4 @@
 interface:
   display_name: "飞书画板设计导演"
-  short_description: "自动识别信息语义，编译可校验的设计契约，并指导飞书原生画板完成创作"
-  default_prompt: "先建立不丢信息的 semantic-brief.json，再自动编译 design-contract.json；随后调用原生 lark-whiteboard 按契约完成可编辑画板，并对飞书侧最终图片做完整性、排版和设计质量验收。不要让用户选择模板或渲染器。"
+  short_description: "为飞书原生画板生成不可绕过的设计契约、视觉系统与跨 Agent 审计回执"
+  default_prompt: "先保存完整原文并建立 semantic-brief.json，再用唯一生产命令生成且校验 native-handoff.json。只有日志出现 DESIGN_HANDOFF=verified 后，才可调用原生 lark-whiteboard；原生画板不得覆盖已选视觉系统和构图。完成后查询飞书侧图片并报告 handoff ID、风格、构图、契约指纹和验收结果。"

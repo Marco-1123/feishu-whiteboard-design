@@ -18,23 +18,25 @@ complete source
     ↓
 semantic-brief.json
     ↓
-design-contract.json
+sealed native-handoff.json
     ↓
 native lark-whiteboard
     ↓
 live Feishu query and scored review
 ```
 
-There is only one production entry point:
+There is only one creative-production entry point:
 
 ```bash
-node skills/feishu-whiteboard-design/scripts/compile-design-contract.mjs \
-  --input semantic-brief.json \
-  --output design-contract.json \
-  --markdown design-contract.md
+node skills/feishu-whiteboard-design/scripts/prepare-native-production.mjs \
+  --source source-material.md \
+  --brief semantic-brief.json \
+  --output-dir whiteboard-production
 ```
 
-Old prose directives, independent style selectors and legacy renderers are not part of production.
+It embeds the complete source, semantic brief and design contract in a hashed native handoff. Native
+production is blocked unless `verify-native-handoff.mjs` prints `DESIGN_HANDOFF=verified`. Old prose
+directives, independent style selectors and legacy renderers are not part of production.
 
 ## What the system controls
 
@@ -47,9 +49,11 @@ Old prose directives, independent style selectors and legacy renderers are not p
 4. **Composition grammar** — six semantic archetypes that organize a OnePage by relationships,
    instead of repeating fixed modules.
 5. **Component language** — metrics, trends, comparisons, processes, evidence, risk and action forms.
-6. **Production contract** — a machine-readable contract constrains the native renderer without
-   forcing hand-written coordinates.
-7. **Live quality gate** — the Feishu board, not the local SVG, is the final product.
+6. **Sealed production handoff** — a self-contained, hashed payload prevents cross-Agent fallback to
+   native default styling.
+7. **Activation receipt** — logs and final delivery expose the selected style, composition,
+   contract fingerprint and handoff ID.
+8. **Live quality gate** — the Feishu board, not the local SVG, is the final product.
 
 See [Design System Architecture](docs/design-system-architecture.md).
 

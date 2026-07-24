@@ -1,4 +1,4 @@
-# Native Whiteboard Handoff
+# Verified Native Whiteboard Handoff
 
 The design system and `lark-whiteboard` have separate ownership. Neither may silently absorb the
 other's responsibilities.
@@ -25,22 +25,37 @@ other's responsibilities.
 
 ## Handoff payload
 
-Pass exactly three inputs:
+Creative production receives one sealed artifact:
 
-1. The complete source material, unchanged and unabridged.
-2. `semantic-brief.json`.
-3. `design-contract.json`.
+1. `whiteboard-production/native-handoff.json`.
 
-The JSON design contract is authoritative. Do not replace it with an informal prompt or a list of
-style adjectives.
+It embeds the complete source material, semantic brief, design contract, hashes and activation
+receipt. `native-handoff.md` is only the readable directive. Never replace the JSON handoff with an
+informal prompt, a list of style adjectives or a screenshot.
 
 Use this instruction:
 
-> Create the complete editable Feishu whiteboard from the source material using the native
-> lark-whiteboard workflow. Treat design-contract.json as the authoritative visual and composition
-> contract. Preserve every required semantic reference. Choose coordinates and the native rendering
-> route, but remain inside the declared aspect ratio, hierarchy, region plan and component grammar.
-> Render, inspect, correct, write to Feishu, query it back and evaluate the live result.
+> First verify native-handoff.json with the design Skill verifier. Create the complete editable
+> Feishu whiteboard from its embedded source using the native lark-whiteboard workflow. Treat
+> payload.designContract as authoritative. Do not use the native default style. Preserve every
+> required semantic reference. Choose coordinates and rendering route inside the declared ratio,
+> hierarchy, region plan and component grammar. Render, inspect, correct, write, query and evaluate
+> the live result. Report the handoff ID, style, composition and contract fingerprint.
+
+## Mandatory gate
+
+Before reading the native creative workflow, run:
+
+```bash
+node "$SKILL_DIR/scripts/verify-native-handoff.mjs" \
+  --handoff whiteboard-production/native-handoff.json
+```
+
+Proceed only when the output includes both `DESIGN_SKILL=active` and
+`DESIGN_HANDOFF=verified`. A missing file, invalid hash or missing receipt blocks production.
+
+The six activation lines must remain visible in execution logs. They are the cross-Agent proof that
+the design system materially participated.
 
 ## Connection and write policy
 
@@ -59,3 +74,6 @@ inside the allowed aspect-ratio range.
 
 If the contract and native route disagree on implementation, preserve the contract's semantic roles
 and visual character while following the native route's technical constraints.
+
+The native route may change topology or coordinates, but it may not replace the selected palette,
+hierarchy, composition archetype or allowed component grammar with its own defaults.

@@ -2,6 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
+import os from 'node:os';
+import { spawnSync } from 'node:child_process';
 import {
   compileDesignContract,
   readDesignSystem,
@@ -9,6 +11,12 @@ import {
   validateDesignContract,
   validateSemanticBrief
 } from '../skills/feishu-whiteboard-design/scripts/design-system.mjs';
+import {
+  activationReceiptLines,
+  buildNativeHandoff,
+  SKILL_VERSION,
+  verifyNativeHandoff
+} from '../skills/feishu-whiteboard-design/scripts/native-handoff.mjs';
 
 const root = path.resolve(import.meta.dirname, '..');
 const skill = path.join(root, 'skills', 'feishu-whiteboard-design');
@@ -21,10 +29,16 @@ const complexBrief = JSON.parse(fs.readFileSync(path.join(root, 'examples', 'con
 
 test('skill keeps visual design and content production separate', () => {
   const text = fs.readFileSync(path.join(skill, 'SKILL.md'), 'utf8');
+  const packageJson = JSON.parse(fs.readFileSync(path.join(root, 'package.json'), 'utf8'));
+  assert.equal(packageJson.version, SKILL_VERSION);
+  assert.match(text, new RegExp(`version: "${SKILL_VERSION.replaceAll('.', '\\.')}"`));
   assert.match(text, /Do not generate SVG, DSL, Mermaid, OpenAPI nodes or coordinates/);
   assert.match(text, /Native `lark-whiteboard` owns topology, coordinates/);
-  assert.match(text, /The JSON contract is authoritative/);
-  assert.match(text, /Do not ask the user to choose a/);
+  assert.match(text, /native-handoff\.json` is authoritative/);
+  assert.match(text, /Do not ask the user to\s+choose a/);
+  assert.match(text, /Never enter native whiteboard creation directly/);
+  assert.match(text, /DESIGN_HANDOFF=verified/);
+  assert.match(text, /Do not silently fall back to native defaults/);
 });
 
 test('catalog contains nine complete design systems', () => {
@@ -162,4 +176,62 @@ test('connection contract forbids repeated login loops', () => {
   assert.equal(contract.connectionPolicy.automaticLoginRetries, 0);
   assert.equal(contract.connectionPolicy.writeRetries, 1);
   assert.equal(contract.connectionPolicy.reuseIdempotencyToken, true);
+});
+
+test('sealed handoff embeds source, brief, contract and an auditable activation receipt', () => {
+  const sourceText = '# Complete source\n\nA full source payload with metrics, evidence, risks and actions.';
+  const handoff = buildNativeHandoff({
+    sourceText,
+    sourceName: 'source-material.md',
+    brief: complexBrief
+  });
+  verifyNativeHandoff(handoff);
+  assert.equal(handoff.designSkill.status, 'active');
+  assert.equal(handoff.source.content, sourceText);
+  assert.equal(handoff.activationReceipt.style, 'semi-enterprise');
+  assert.equal(handoff.activationReceipt.composition, 'stage-review');
+  assert.equal(handoff.payload.designContract.integrity.uncoveredRefs.length, 0);
+  const receipt = activationReceiptLines(handoff).join('\n');
+  assert.match(receipt, /DESIGN_SKILL=active/);
+  assert.match(receipt, /DESIGN_HANDOFF=verified/);
+  assert.match(receipt, /DESIGN_HANDOFF_ID=fwbd-/);
+});
+
+test('tampered native handoff is blocked before production', () => {
+  const handoff = buildNativeHandoff({
+    sourceText: 'Original complete source',
+    sourceName: 'source-material.md',
+    brief: complexBrief
+  });
+  handoff.payload.designContract.style.id = 'apple-studio';
+  assert.throws(() => verifyNativeHandoff(handoff), /design contract hash mismatch/);
+});
+
+test('single production command emits all handoff artifacts and verifies them', () => {
+  const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'feishu-whiteboard-handoff-'));
+  const sourcePath = path.join(temp, 'source-material.md');
+  const briefPath = path.join(temp, 'semantic-brief.json');
+  const outputDir = path.join(temp, 'production');
+  fs.writeFileSync(sourcePath, '# Complete stage review\n\nPreserve this source unchanged.\n');
+  fs.writeFileSync(briefPath, `${JSON.stringify(complexBrief, null, 2)}\n`);
+
+  const prepare = spawnSync(process.execPath, [
+    path.join(skill, 'scripts', 'prepare-native-production.mjs'),
+    '--source', sourcePath,
+    '--brief', briefPath,
+    '--output-dir', outputDir
+  ], { encoding: 'utf8' });
+  assert.equal(prepare.status, 0, prepare.stderr);
+  assert.match(prepare.stdout, /DESIGN_HANDOFF=verified/);
+  for (const file of ['design-contract.json', 'native-handoff.json', 'native-handoff.md', 'activation-receipt.txt']) {
+    assert.ok(fs.existsSync(path.join(outputDir, file)), `missing ${file}`);
+  }
+
+  const verify = spawnSync(process.execPath, [
+    path.join(skill, 'scripts', 'verify-native-handoff.mjs'),
+    '--handoff', path.join(outputDir, 'native-handoff.json')
+  ], { encoding: 'utf8' });
+  assert.equal(verify.status, 0, verify.stderr);
+  assert.match(verify.stdout, /DESIGN_STYLE=semi-enterprise/);
+  assert.match(verify.stdout, /DESIGN_COMPOSITION=stage-review/);
 });

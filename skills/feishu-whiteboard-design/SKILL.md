@@ -1,24 +1,30 @@
 ---
 name: feishu-whiteboard-design
 metadata:
-  version: "3.1.0"
+  version: "3.2.0"
 description: >
-  Direct the visual design of editable Feishu/Lark whiteboards. Analyze source semantics without
-  dropping information, automatically select a coherent design system and composition archetype,
-  compile a machine-readable design contract, then hand production to native lark-whiteboard.
-  Use for OnePages, reports, reviews, dashboards, decisions, processes, system maps, research and
-  complex visual summaries. This Skill controls design and quality; native lark-whiteboard controls
-  rendering and Feishu writing.
+  Mandatory design-orchestration layer for creating or beautifying editable Feishu/Lark
+  whiteboards. Always use before native lark-whiteboard when the user asks to create a OnePage,
+  report, review, dashboard, decision view, process, system map, research summary or any new visual
+  board. Preserve source meaning, select a coherent visual system and composition, seal them into a
+  verified native handoff, then use lark-whiteboard for rendering and Feishu writing. Do not use for
+  export-only or raw-node inspection requests.
 ---
 
 # Feishu Whiteboard Design Director
 
-Turn complete source material into an auditable visual contract. Do not ask the user to choose a
-template, palette or engine by default.
+Turn complete source material into a sealed, auditable native-production handoff. This Skill is the
+primary orchestrator; native `lark-whiteboard` is the production capability. Do not ask the user to
+choose a template, palette or engine by default.
 
-## Required workflow
+## Non-bypassable production path
 
-### 1. Inventory source meaning
+Never enter native whiteboard creation directly. A creative board task is blocked until
+`verify-native-handoff.mjs` prints `DESIGN_HANDOFF=verified`.
+
+### 1. Materialize and inventory the complete source
+
+Save the complete user material unchanged as `source-material.md`. Do not substitute a summary.
 
 Read [design-constitution.md](references/design-constitution.md) and
 [semantic-model.md](references/semantic-model.md).
@@ -35,49 +41,67 @@ Critical, high and medium items are required coverage.
 
 Validate conceptually against `assets/semantic-brief.schema.json`.
 
-### 2. Compile the design contract
+### 2. Prepare one sealed native handoff
 
 Run:
 
 ```bash
-node "$SKILL_DIR/scripts/compile-design-contract.mjs" \
-  --input semantic-brief.json \
-  --output design-contract.json \
-  --markdown design-contract.md
+node "$SKILL_DIR/scripts/prepare-native-production.mjs" \
+  --source source-material.md \
+  --brief semantic-brief.json \
+  --output-dir whiteboard-production
 ```
 
-The compiler automatically selects:
+This single production command validates the brief, selects the design system and composition,
+compiles the contract, embeds the complete source, computes hashes and creates:
 
-- one of nine complete visual systems;
-- a semantic composition archetype;
-- page aspect-ratio bounds and spatial balance;
-- visual hierarchy and two to eight content-shaped regions;
-- allowed component grammar and data encodings;
-- content-integrity coverage and quality gates.
+- `native-handoff.json`: authoritative, self-contained payload for native production;
+- `native-handoff.md`: human-readable visual and composition directive;
+- `design-contract.json`: design inspection artifact;
+- `activation-receipt.txt`: cross-Agent audit marker.
 
 Every style runs on a shared enterprise foundation adapted from Semi Design. For complex systems,
 data-heavy reports or dense operational material, read
 [semi-design-adaptation.md](references/semi-design-adaptation.md). Reuse the foundation's spacing,
 type, semantic color and data encoding rules; do not copy web UI chrome.
 
-Read [design-contract.md](references/design-contract.md) only when the contract needs interpretation.
-The JSON contract is authoritative.
+Read [design-contract.md](references/design-contract.md) only when interpretation is necessary.
+`native-handoff.json` is authoritative for production.
 
-### 3. Produce with native whiteboard
+### 3. Verify before invoking native whiteboard
 
-Read [native-whiteboard-handoff.md](references/native-whiteboard-handoff.md). Pass exactly:
+Run:
 
-1. the complete source material;
-2. `semantic-brief.json`;
-3. `design-contract.json`.
+```bash
+node "$SKILL_DIR/scripts/verify-native-handoff.mjs" \
+  --handoff whiteboard-production/native-handoff.json
+```
 
+The log must contain all six activation lines:
+
+```text
+DESIGN_SKILL=active
+DESIGN_HANDOFF=verified
+DESIGN_STYLE=<style-id>
+DESIGN_COMPOSITION=<archetype>
+DESIGN_CONTRACT=<sha256>
+DESIGN_HANDOFF_ID=<id>
+```
+
+Missing or mismatched output is a hard stop. Do not silently fall back to native defaults.
+
+### 4. Produce with native whiteboard
+
+Read [native-whiteboard-handoff.md](references/native-whiteboard-handoff.md), then read both
+generated handoff files. Pass the complete `native-handoff.json` payload to the native workflow.
 Native `lark-whiteboard` owns topology, coordinates, SVG/DSL/Mermaid route selection, editable node
-generation, Feishu writing and live-board query.
+generation, Feishu writing and live-board query. It does not own visual style selection after a
+verified handoff exists.
 
-Before any Feishu operation, run `scripts/check-lark-session.mjs` once. Never loop over login. One
+Before any Feishu operation, run `check-lark-session.mjs` once. Never loop over login. One
 logical write gets one idempotency token; a single transient retry must reuse it.
 
-### 4. Evaluate the live board
+### 5. Evaluate and report the live board
 
 Query the board image from Feishu, then use
 [evaluation-governance.md](references/evaluation-governance.md) and
@@ -94,6 +118,16 @@ Reject the board when:
 
 The passing score is 82, and every gated dimension must pass.
 
+The final response must report:
+
+- design handoff ID;
+- selected visual system;
+- selected composition;
+- contract fingerprint;
+- live-board evaluation result.
+
+If these fields are absent, do not claim the design Skill was used.
+
 ## Design boundaries
 
 - Design may reorganize visual form, never source truth.
@@ -104,6 +138,8 @@ The passing score is 82, and every gated dimension must pass.
 - Do not generate SVG, DSL, Mermaid, OpenAPI nodes or coordinates in this Skill.
 - Do not call the legacy structured whiteboard renderer.
 - Do not deliver from local render alone; the live Feishu board is the product.
+- Do not call native creative production before the verified activation receipt exists.
+- Do not describe the linkage as successful merely because the final board resembles a style.
 
 ## Progressive references
 
@@ -127,3 +163,5 @@ The passing score is 82, and every gated dimension must pass.
 - `assets/styles.json`: nine automatic visual systems, with `semi-enterprise` as the safe default.
 - `assets/components.json`: semantic component grammar.
 - `assets/evaluation-rubric.json`: weighted review and fatal failures.
+- `scripts/prepare-native-production.mjs`: only supported creative-production entry point.
+- `scripts/verify-native-handoff.mjs`: hard gate before native production.

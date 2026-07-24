@@ -1,6 +1,9 @@
 #!/usr/bin/env node
 
-import { readDesignSystem } from './design-system.mjs';
+import fs from 'node:fs';
+import path from 'node:path';
+import { readDesignSystem, skillDir } from './design-system.mjs';
+import { SKILL_VERSION } from './native-handoff.mjs';
 
 function rgb(hex) {
   if (!/^#[0-9A-F]{6}$/i.test(hex)) throw new Error(`Invalid color: ${hex}`);
@@ -18,6 +21,11 @@ function contrast(a, b) {
 }
 
 const { foundations, semiFoundation, components, catalog, archetypes, rubric } = readDesignSystem();
+const skillText = fs.readFileSync(path.join(skillDir, 'SKILL.md'), 'utf8');
+if (!skillText.includes(`version: "${SKILL_VERSION}"`)) throw new Error('Skill and native handoff versions differ');
+for (const script of ['native-handoff.mjs', 'prepare-native-production.mjs', 'verify-native-handoff.mjs']) {
+  if (!fs.existsSync(path.join(skillDir, 'scripts', script))) throw new Error(`Missing production handoff script: ${script}`);
+}
 const styleEntries = Object.entries(catalog.styles);
 if (styleEntries.length !== 9) throw new Error(`Expected 9 design systems, found ${styleEntries.length}`);
 if (Object.keys(components.components).length < 14) throw new Error('Component grammar is incomplete');
