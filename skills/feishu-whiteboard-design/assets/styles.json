@@ -1,6 +1,58 @@
 {
   "version": 2,
   "styles": {
+    "semi-enterprise": {
+      "name": "Semi Enterprise",
+      "family": "enterprise-workbench",
+      "expression": "restrained",
+      "formality": "high",
+      "selection": {
+        "jobs": ["general-report", "stage-review", "project-plan", "management-update", "operations-summary", "complex-summary"],
+        "audiences": ["management", "team", "cross-functional"],
+        "tones": ["formal", "neutral", "clear"],
+        "keywords": ["复盘", "汇报", "总结", "阶段", "规划", "周报", "半年"],
+        "fallbackRank": 1
+      },
+      "dna": {
+        "promise": "Make dense enterprise information feel direct, coherent and immediately actionable.",
+        "hierarchy": "Semi typography and spacing establish order first; brand blue and semantic color clarify state and data.",
+        "rhythm": "Compact but breathable, modular without becoming a card wall.",
+        "signature": ["Semi blue anchor", "quiet gray workbench", "semantic status marker", "direct-label data field"]
+      },
+      "palette": {
+        "canvas": "#F9F9F9", "surface": "#FFFFFF", "surfaceRaised": "#FFFFFF", "surfaceSubtle": "#F2F3F5",
+        "ink": "#1C1F23", "inkSecondary": "#555B61", "border": "#E6E8EA", "divider": "#ECEEF0",
+        "brand": "#0064FA", "brandStrong": "#004FB3", "brandSoft": "#EAF5FF", "info": "#5769FF",
+        "success": "#3BB346", "warning": "#FC8800", "danger": "#F93920", "highlight": "#8ED4E7"
+      },
+      "typography": { "scaleMultiplier": 1.02, "titleWeight": 600, "bodyWeight": 400, "numeralStyle": "semi-direct", "defaultAlignment": "left" },
+      "spacing": { "densityBias": "balanced", "panelPadding": 24, "sectionGap": 32, "internalGap": 16 },
+      "geometry": { "radius": 6, "border": "1px Semi neutral", "connector": "2px brand blue with explicit attachment", "rule": "quiet", "enclosure": "semantic" },
+      "composition": {
+        "grid": "12-column Semi workbench grid with content-shaped spans",
+        "asymmetry": "medium",
+        "preferredArchetypes": ["review-dashboard", "stage-report", "operating-map", "editorial-dashboard"],
+        "pageRhythm": "clear anchor, mixed analytical field, operational close",
+        "closing": "balanced decision, risk or action region sized by actual information weight"
+      },
+      "components": {
+        "statement-block": "white surface with one Semi blue anchor and generous text width",
+        "metric-card": "quiet white metric field with direct value, unit, target and semantic status",
+        "trend-chart": "Semi DV categorical or sequential palette with direct labels and restrained grid",
+        "process-chain": "content-sized neutral nodes with brand-blue active path and attached connectors",
+        "status-board": "compact semantic rows pairing color with explicit status text",
+        "comparison-matrix": "neutral table with one brand-soft recommendation and semantic exceptions"
+      },
+      "dataViz": {
+        "categorical": ["#5769FF", "#8ED4E7", "#F58700", "#DCB7FC", "#4A9CF7", "#F3CC35", "#FE8090", "#8BD7D2"],
+        "sequential": ["#EAF5FF", "#CFE7FF", "#96C7FF", "#4A9CF7", "#0064FA"],
+        "peerSeries": "single blue family unless categories are genuinely different",
+        "exception": "Semi warning or danger only for sourced exception and always paired with text",
+        "grid": "quiet neutral rules",
+        "label": "direct labels with exact value, unit, target and uncertainty"
+      },
+      "avoid": ["interactive UI chrome", "decorative categorical color", "equal cards for unequal information", "small web-scale body text", "shadow-heavy panels"]
+    },
     "feishu-blue": {
       "name": "Feishu Blue",
       "family": "work-platform",
@@ -11,7 +63,7 @@
         "audiences": ["management", "team", "cross-functional"],
         "tones": ["formal", "neutral", "clear"],
         "keywords": ["复盘", "汇报", "规划", "项目", "阶段", "经营"],
-        "fallbackRank": 1
+        "fallbackRank": 2
       },
       "dna": {
         "promise": "Fast comprehension in a familiar Feishu work context.",

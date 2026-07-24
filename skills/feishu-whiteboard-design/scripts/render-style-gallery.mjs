@@ -10,12 +10,13 @@ const { catalog } = readDesignSystem();
 const entries = Object.entries(catalog.styles);
 
 const width = 2160;
-const height = 1220;
 const margin = 64;
 const gap = 28;
 const columns = 4;
 const panelWidth = (width - margin * 2 - gap * (columns - 1)) / columns;
 const panelHeight = 480;
+const rows = Math.ceil(entries.length / columns);
+const height = 150 + rows * panelHeight + (rows - 1) * gap + margin;
 
 const esc = (value) => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 const wrapWords = (value, maxChars, maxLines = 2) => {
@@ -52,7 +53,7 @@ const parts = [
   `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}">`,
   `<rect width="${width}" height="${height}" fill="#EEF1F5"/>`,
   `<text x="${margin}" y="72" font-size="40" font-weight="700" fill="#1F2329">Feishu Whiteboard Design Systems</text>`,
-  `<text x="${margin}" y="108" font-size="18" fill="#646A73">Eight complete visual languages: foundations, semantic color, components, data visualization and composition</text>`
+  `<text x="${margin}" y="108" font-size="18" fill="#646A73">Nine complete visual languages: foundations, semantic color, components, data visualization and composition</text>`
 ];
 
 entries.forEach(([id, style], index) => {

@@ -43,8 +43,8 @@ export function selectStyle(intent, catalog) {
   const top = scored[0];
   const margin = top.score - (scored[1]?.score ?? 0);
   if (top.score === 0) {
-    const style = catalog.styles['feishu-blue'];
-    return { id: 'feishu-blue', style, confidence: 'low', reasons: ['safe work-report default'] };
+    const style = catalog.styles['semi-enterprise'];
+    return { id: 'semi-enterprise', style, confidence: 'low', reasons: ['Semi enterprise work-report default'] };
   }
   const confidence = top.score >= 8 && margin >= 3 ? 'high' : top.score >= 5 ? 'medium' : 'low';
   return { id: top.id, style: top.style, confidence, reasons: top.reasons };

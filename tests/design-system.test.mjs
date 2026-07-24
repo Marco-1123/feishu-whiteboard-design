@@ -27,8 +27,8 @@ test('skill keeps visual design and content production separate', () => {
   assert.match(text, /Do not ask the user to choose a/);
 });
 
-test('catalog contains eight complete design systems', () => {
-  assert.equal(Object.keys(catalog.styles).length, 8);
+test('catalog contains nine complete design systems', () => {
+  assert.equal(Object.keys(catalog.styles).length, 9);
   for (const style of Object.values(catalog.styles)) {
     assert.ok(style.dna.promise && style.dna.hierarchy && style.dna.rhythm);
     assert.ok(Object.keys(style.palette).length >= foundations.semanticColorRoles.length);
@@ -57,7 +57,7 @@ test('component grammar covers data, topology, evidence and action', () => {
 
 test('automatic selection maps distinct jobs to distinct systems', () => {
   const cases = [
-    [{ style: 'auto', job: 'stage-review', audience: 'management', tone: 'formal' }, 'feishu-blue'],
+    [{ style: 'auto', job: 'stage-review', audience: 'management', tone: 'formal' }, 'semi-enterprise'],
     [{ style: 'auto', job: 'executive-decision', audience: 'executive', tone: 'premium' }, 'apple-studio'],
     [{ style: 'auto', job: 'technical-system', audience: 'technical', tone: 'technical' }, 'linear-command'],
     [{ style: 'auto', job: 'research-analysis', audience: 'research', tone: 'editorial' }, 'editorial-data'],
@@ -69,9 +69,9 @@ test('automatic selection maps distinct jobs to distinct systems', () => {
   for (const [intent, expected] of cases) assert.equal(selectStyle(intent, catalog).id, expected);
 });
 
-test('low-confidence input falls back to Feishu Blue', () => {
+test('low-confidence input falls back to Semi Enterprise', () => {
   const selection = selectStyle({ style: 'auto', signals: ['unclassified'] }, catalog);
-  assert.equal(selection.id, 'feishu-blue');
+  assert.equal(selection.id, 'semi-enterprise');
   assert.equal(selection.confidence, 'low');
 });
 

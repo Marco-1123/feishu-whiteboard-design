@@ -5,6 +5,7 @@ components and chart behavior. It never dictates the factual sections.
 
 | Style | Design character | Best communication jobs |
 |---|---|---|
+| `semi-enterprise` | Semi Design enterprise workbench with clear data semantics | Default reports, reviews, summaries, plans and management updates |
 | `feishu-blue` | Familiar, formal, fast-scanning work platform | Reviews, plans, management updates, general reports |
 | `apple-studio` | Premium minimalism driven by space and type | Executive decisions, recommendations, product strategy |
 | `linear-command` | Precise technical grid and explicit topology | Architecture, workflows, Agent systems, operating models |
@@ -20,7 +21,7 @@ components and chart behavior. It never dictates the factual sections.
 2. Match the dominant communication job, not isolated keywords.
 3. Use audience and tone as secondary signals.
 4. Prefer the more formal profile when candidates tie.
-5. Default to `feishu-blue` at low confidence.
+5. Default to `semi-enterprise` at low confidence.
 6. Do not ask the user to choose unless comparison itself is requested.
 
 Style selection is compiled inside the authoritative design contract. Run

@@ -1,7 +1,7 @@
 ---
 name: feishu-whiteboard-design
 metadata:
-  version: "3.0.0"
+  version: "3.1.0"
 description: >
   Direct the visual design of editable Feishu/Lark whiteboards. Analyze source semantics without
   dropping information, automatically select a coherent design system and composition archetype,
@@ -48,7 +48,7 @@ node "$SKILL_DIR/scripts/compile-design-contract.mjs" \
 
 The compiler automatically selects:
 
-- one of eight complete visual systems;
+- one of nine complete visual systems;
 - a semantic composition archetype;
 - page aspect-ratio bounds and spatial balance;
 - visual hierarchy and two to eight content-shaped regions;
@@ -124,6 +124,6 @@ The passing score is 82, and every gated dimension must pass.
 - `assets/composition-archetypes.json`: semantic composition strategies.
 - `assets/foundations.json`: medium, type, grid, spacing and accessibility primitives.
 - `assets/semi-foundation.json`: ByteDance Semi Design tokens adapted for whiteboard use.
-- `assets/styles.json`: eight automatic visual systems.
+- `assets/styles.json`: nine automatic visual systems, with `semi-enterprise` as the safe default.
 - `assets/components.json`: semantic component grammar.
 - `assets/evaluation-rubric.json`: weighted review and fatal failures.

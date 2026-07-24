@@ -42,7 +42,8 @@ Old prose directives, independent style selectors and legacy renderers are not p
    risks and actions from disappearing.
 2. **Design foundations** — typography, spacing, grid, geometry, accessibility and Feishu medium
    limits.
-3. **Visual systems** — eight coherent systems with semantic color roles and data palettes.
+3. **Visual systems** — nine coherent systems with semantic color roles and data palettes;
+   `semi-enterprise` is the default for general work reports.
 4. **Composition grammar** — six semantic archetypes that organize a OnePage by relationships,
    instead of repeating fixed modules.
 5. **Component language** — metrics, trends, comparisons, processes, evidence, risk and action forms.

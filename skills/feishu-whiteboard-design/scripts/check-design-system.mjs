@@ -19,7 +19,7 @@ function contrast(a, b) {
 
 const { foundations, semiFoundation, components, catalog, archetypes, rubric } = readDesignSystem();
 const styleEntries = Object.entries(catalog.styles);
-if (styleEntries.length !== 8) throw new Error(`Expected 8 design systems, found ${styleEntries.length}`);
+if (styleEntries.length !== 9) throw new Error(`Expected 9 design systems, found ${styleEntries.length}`);
 if (Object.keys(components.components).length < 14) throw new Error('Component grammar is incomplete');
 if (foundations.typography.roles.body.size < foundations.medium.minimumReadableBodyPx) throw new Error('Body type violates medium minimum');
 if (Object.keys(archetypes.archetypes).length !== 6) throw new Error('Composition archetype system is incomplete');

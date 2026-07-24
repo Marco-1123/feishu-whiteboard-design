@@ -1,8 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="2160" height="1220" viewBox="0 0 2160 1220">
-<rect width="2160" height="1220" fill="#EEF1F5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="2160" height="1710" viewBox="0 0 2160 1710">
+<rect width="2160" height="1710" fill="#EEF1F5"/>
 <text x="64" y="72" font-size="40" font-weight="700" fill="#1F2329">Feishu Whiteboard Design Systems</text>
-<text x="64" y="108" font-size="18" fill="#646A73">Eight complete visual languages: foundations, semantic color, components, data visualization and composition</text>
+<text x="64" y="108" font-size="18" fill="#646A73">Nine complete visual languages: foundations, semantic color, components, data visualization and composition</text>
 <g transform="translate(64 150)">
+<rect width="487" height="480" rx="6" fill="#F9F9F9" stroke="#E6E8EA" stroke-width="2"/>
+<rect x="24" y="24" width="439" height="72" rx="6" fill="#FFFFFF" stroke="#E6E8EA"/>
+<rect x="24" y="24" width="8" height="72" rx="4" fill="#0064FA"/>
+<text x="48" y="52" font-size="13" font-weight="700" fill="#0064FA">ENTERPRISE-WORKBENCH</text>
+<text x="48" y="82" font-size="24" font-weight="700" fill="#1C1F23">Semi Enterprise</text>
+<text x="24" y="125" font-size="14" fill="#555B61"><tspan x="24" dy="0">Make dense enterprise information feel direct, coherent</tspan><tspan x="24" dy="17">and immediately actionable.</tspan></text>
+<rect x="24" y="154" width="128" height="116" rx="6" fill="#FFFFFF" stroke="#E6E8EA"/>
+<text x="40" y="180" font-size="14" fill="#555B61">KEY SIGNAL</text>
+<text x="40" y="226" font-size="40" font-weight="700" fill="#0064FA">78%</text>
+<text x="40" y="252" font-size="13" fill="#555B61">target progress</text>
+<rect x="166" y="154" width="297" height="116" rx="6" fill="#F2F3F5" stroke="#E6E8EA"/>
+<text x="184" y="183" font-size="16" font-weight="650" fill="#1C1F23">Design rhythm</text>
+<text x="184" y="207" font-size="13" fill="#555B61"><tspan x="184" dy="0">Compact but breathable, modular</tspan><tspan x="184" dy="16">without becoming a card wall.</tspan></text>
+<line x1="184" y1="238" x2="443" y2="238" stroke="#ECEEF0" stroke-width="2"/>
+<circle cx="200" cy="238" r="7" fill="#0064FA"/><circle cx="421" cy="238" r="7" fill="#3BB346"/>
+<rect x="24" y="288" width="439" height="104" rx="6" fill="#FFFFFF" stroke="#E6E8EA"/>
+<text x="40" y="316" font-size="15" font-weight="650" fill="#1C1F23">Semantic palette</text>
+<rect x="40" y="336" width="38" height="30" rx="4" fill="#0064FA"/>
+<rect x="90" y="336" width="38" height="30" rx="4" fill="#004FB3"/>
+<rect x="140" y="336" width="38" height="30" rx="4" fill="#5769FF"/>
+<rect x="190" y="336" width="38" height="30" rx="4" fill="#3BB346"/>
+<rect x="240" y="336" width="38" height="30" rx="4" fill="#FC8800"/>
+<rect x="290" y="336" width="38" height="30" rx="4" fill="#F93920"/>
+<rect x="340" y="336" width="38" height="30" rx="4" fill="#8ED4E7"/>
+<text x="40" y="382" font-size="12" fill="#555B61">structure · information · status · exception</text>
+<rect x="24" y="410" width="439" height="42" rx="6" fill="#EAF5FF"/>
+<text x="40" y="436" font-size="13" font-weight="650" fill="#004FB3">review-dashboard  ·  stage-report</text>
+</g>
+<g transform="translate(579 150)">
 <rect width="487" height="480" rx="6" fill="#F5F7FA" stroke="#D9E1F2" stroke-width="2"/>
 <rect x="24" y="24" width="439" height="72" rx="6" fill="#FFFFFF" stroke="#D9E1F2"/>
 <rect x="24" y="24" width="8" height="72" rx="4" fill="#3370FF"/>
@@ -31,7 +60,7 @@
 <rect x="24" y="410" width="439" height="42" rx="6" fill="#DCE7FF"/>
 <text x="40" y="436" font-size="13" font-weight="650" fill="#1456D9">review-dashboard  ·  stage-report</text>
 </g>
-<g transform="translate(579 150)">
+<g transform="translate(1094 150)">
 <rect width="487" height="480" rx="8" fill="#F5F5F7" stroke="#D2D2D7" stroke-width="2"/>
 <rect x="24" y="24" width="439" height="72" rx="8" fill="#FFFFFF" stroke="#D2D2D7"/>
 <rect x="24" y="24" width="8" height="72" rx="4" fill="#0071E3"/>
@@ -60,7 +89,7 @@
 <rect x="24" y="410" width="439" height="42" rx="8" fill="#E4F1FF"/>
 <text x="40" y="436" font-size="13" font-weight="650" fill="#0058B0">executive-decision  ·  recommendation-board</text>
 </g>
-<g transform="translate(1094 150)">
+<g transform="translate(1609 150)">
 <rect width="487" height="480" rx="4" fill="#F7F7F8" stroke="#D7D8E0" stroke-width="2"/>
 <rect x="24" y="24" width="439" height="72" rx="4" fill="#FFFFFF" stroke="#D7D8E0"/>
 <rect x="24" y="24" width="8" height="72" rx="4" fill="#5E6AD2"/>
@@ -89,7 +118,7 @@
 <rect x="24" y="410" width="439" height="42" rx="4" fill="#E8E9FF"/>
 <text x="40" y="436" font-size="13" font-weight="650" fill="#3D45A5">system-map  ·  workflow</text>
 </g>
-<g transform="translate(1609 150)">
+<g transform="translate(64 658)">
 <rect width="487" height="480" rx="2" fill="#F7F3EA" stroke="#C9D2DA" stroke-width="2"/>
 <rect x="24" y="24" width="439" height="72" rx="2" fill="#FFFCF6" stroke="#C9D2DA"/>
 <rect x="24" y="24" width="8" height="72" rx="4" fill="#245B8A"/>
@@ -118,7 +147,7 @@
 <rect x="24" y="410" width="439" height="42" rx="2" fill="#DDE8F1"/>
 <text x="40" y="436" font-size="13" font-weight="650" fill="#173F63">editorial-dashboard  ·  research-landscape</text>
 </g>
-<g transform="translate(64 658)">
+<g transform="translate(579 658)">
 <rect width="487" height="480" rx="6" fill="#F3F6F4" stroke="#CFDDD7" stroke-width="2"/>
 <rect x="24" y="24" width="439" height="72" rx="6" fill="#FFFFFF" stroke="#CFDDD7"/>
 <rect x="24" y="24" width="8" height="72" rx="4" fill="#1F8C72"/>
@@ -147,7 +176,7 @@
 <rect x="24" y="410" width="439" height="42" rx="6" fill="#DDF1EA"/>
 <text x="40" y="436" font-size="13" font-weight="650" fill="#356D61">operating-model  ·  service-blueprint</text>
 </g>
-<g transform="translate(579 658)">
+<g transform="translate(1094 658)">
 <rect width="487" height="480" rx="3" fill="#F7F4EC" stroke="#C9D1EA" stroke-width="2"/>
 <rect x="24" y="24" width="439" height="72" rx="3" fill="#FFFFFF" stroke="#C9D1EA"/>
 <rect x="24" y="24" width="8" height="72" rx="4" fill="#315EFB"/>
@@ -176,7 +205,7 @@
 <rect x="24" y="410" width="439" height="42" rx="3" fill="#DDE5FF"/>
 <text x="40" y="436" font-size="13" font-weight="650" fill="#193BA8">transformation-story  ·  vision-board</text>
 </g>
-<g transform="translate(1094 658)">
+<g transform="translate(1609 658)">
 <rect width="487" height="480" rx="4" fill="#17181B" stroke="#454851" stroke-width="2"/>
 <rect x="24" y="24" width="439" height="72" rx="4" fill="#292B30" stroke="#454851"/>
 <rect x="24" y="24" width="8" height="72" rx="4" fill="#8B93FF"/>
@@ -205,7 +234,7 @@
 <rect x="24" y="410" width="439" height="42" rx="4" fill="#303557"/>
 <text x="40" y="436" font-size="13" font-weight="650" fill="#F5F5F7">board-update  ·  portfolio-dashboard</text>
 </g>
-<g transform="translate(1609 658)">
+<g transform="translate(64 1166)">
 <rect width="487" height="480" rx="4" fill="#FFF7F4" stroke="#E7CAC4" stroke-width="2"/>
 <rect x="24" y="24" width="439" height="72" rx="4" fill="#FFFFFF" stroke="#E7CAC4"/>
 <rect x="24" y="24" width="8" height="72" rx="4" fill="#E04B3F"/>
