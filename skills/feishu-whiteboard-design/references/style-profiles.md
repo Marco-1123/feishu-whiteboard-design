@@ -5,7 +5,7 @@ components and chart behavior. It never dictates the factual sections.
 
 | Style | Design character | Best communication jobs |
 |---|---|---|
-| `semi-enterprise` | Semi Design enterprise workbench with clear data semantics | Default reports, reviews, summaries, plans and management updates |
+| `semi-enterprise` | Semi Design enterprise workbench using the proven Feishu blue family and clear data semantics | Default reports, reviews, summaries, plans and management updates |
 | `feishu-blue` | Familiar, formal, fast-scanning work platform | Reviews, plans, management updates, general reports |
 | `apple-studio` | Premium minimalism driven by space and type | Executive decisions, recommendations, product strategy |
 | `linear-command` | Precise technical grid and explicit topology | Architecture, workflows, Agent systems, operating models |

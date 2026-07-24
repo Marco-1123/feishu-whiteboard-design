@@ -43,7 +43,7 @@ Old prose directives, independent style selectors and legacy renderers are not p
 2. **Design foundations** — typography, spacing, grid, geometry, accessibility and Feishu medium
    limits.
 3. **Visual systems** — nine coherent systems with semantic color roles and data palettes;
-   `semi-enterprise` is the default for general work reports.
+   `semi-enterprise` is the default for general work reports. It combines Semi's enterprise foundations with the proven Feishu blue family.
 4. **Composition grammar** — six semantic archetypes that organize a OnePage by relationships,
    instead of repeating fixed modules.
 5. **Component language** — metrics, trends, comparisons, processes, evidence, risk and action forms.

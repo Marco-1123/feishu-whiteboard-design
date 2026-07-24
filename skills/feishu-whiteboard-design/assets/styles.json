@@ -2,7 +2,7 @@
   "version": 2,
   "styles": {
     "semi-enterprise": {
-      "name": "Semi Enterprise",
+      "name": "Semi Enterprise Blue",
       "family": "enterprise-workbench",
       "expression": "restrained",
       "formality": "high",
@@ -17,12 +17,12 @@
         "promise": "Make dense enterprise information feel direct, coherent and immediately actionable.",
         "hierarchy": "Semi typography and spacing establish order first; brand blue and semantic color clarify state and data.",
         "rhythm": "Compact but breathable, modular without becoming a card wall.",
-        "signature": ["Semi blue anchor", "quiet gray workbench", "semantic status marker", "direct-label data field"]
+        "signature": ["Feishu blue anchor", "quiet gray workbench", "semantic status marker", "direct-label data field"]
       },
       "palette": {
         "canvas": "#F9F9F9", "surface": "#FFFFFF", "surfaceRaised": "#FFFFFF", "surfaceSubtle": "#F2F3F5",
         "ink": "#1C1F23", "inkSecondary": "#555B61", "border": "#E6E8EA", "divider": "#ECEEF0",
-        "brand": "#0064FA", "brandStrong": "#004FB3", "brandSoft": "#EAF5FF", "info": "#5769FF",
+        "brand": "#3370FF", "brandStrong": "#1456D9", "brandSoft": "#EEF3FF", "info": "#5B8CFF",
         "success": "#3BB346", "warning": "#FC8800", "danger": "#F93920", "highlight": "#8ED4E7"
       },
       "typography": { "scaleMultiplier": 1.02, "titleWeight": 600, "bodyWeight": 400, "numeralStyle": "semi-direct", "defaultAlignment": "left" },
@@ -45,7 +45,7 @@
       },
       "dataViz": {
         "categorical": ["#5769FF", "#8ED4E7", "#F58700", "#DCB7FC", "#4A9CF7", "#F3CC35", "#FE8090", "#8BD7D2"],
-        "sequential": ["#EAF5FF", "#CFE7FF", "#96C7FF", "#4A9CF7", "#0064FA"],
+        "sequential": ["#EEF3FF", "#DCE7FF", "#C9DAFF", "#91B4FF", "#5B8CFF", "#3370FF"],
         "peerSeries": "single blue family unless categories are genuinely different",
         "exception": "Semi warning or danger only for sourced exception and always paired with text",
         "grid": "quiet neutral rules",

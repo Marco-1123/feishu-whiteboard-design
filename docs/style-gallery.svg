@@ -5,31 +5,31 @@
 <g transform="translate(64 150)">
 <rect width="487" height="480" rx="6" fill="#F9F9F9" stroke="#E6E8EA" stroke-width="2"/>
 <rect x="24" y="24" width="439" height="72" rx="6" fill="#FFFFFF" stroke="#E6E8EA"/>
-<rect x="24" y="24" width="8" height="72" rx="4" fill="#0064FA"/>
-<text x="48" y="52" font-size="13" font-weight="700" fill="#0064FA">ENTERPRISE-WORKBENCH</text>
-<text x="48" y="82" font-size="24" font-weight="700" fill="#1C1F23">Semi Enterprise</text>
+<rect x="24" y="24" width="8" height="72" rx="4" fill="#3370FF"/>
+<text x="48" y="52" font-size="13" font-weight="700" fill="#3370FF">ENTERPRISE-WORKBENCH</text>
+<text x="48" y="82" font-size="24" font-weight="700" fill="#1C1F23">Semi Enterprise Blue</text>
 <text x="24" y="125" font-size="14" fill="#555B61"><tspan x="24" dy="0">Make dense enterprise information feel direct, coherent</tspan><tspan x="24" dy="17">and immediately actionable.</tspan></text>
 <rect x="24" y="154" width="128" height="116" rx="6" fill="#FFFFFF" stroke="#E6E8EA"/>
 <text x="40" y="180" font-size="14" fill="#555B61">KEY SIGNAL</text>
-<text x="40" y="226" font-size="40" font-weight="700" fill="#0064FA">78%</text>
+<text x="40" y="226" font-size="40" font-weight="700" fill="#3370FF">78%</text>
 <text x="40" y="252" font-size="13" fill="#555B61">target progress</text>
 <rect x="166" y="154" width="297" height="116" rx="6" fill="#F2F3F5" stroke="#E6E8EA"/>
 <text x="184" y="183" font-size="16" font-weight="650" fill="#1C1F23">Design rhythm</text>
 <text x="184" y="207" font-size="13" fill="#555B61"><tspan x="184" dy="0">Compact but breathable, modular</tspan><tspan x="184" dy="16">without becoming a card wall.</tspan></text>
 <line x1="184" y1="238" x2="443" y2="238" stroke="#ECEEF0" stroke-width="2"/>
-<circle cx="200" cy="238" r="7" fill="#0064FA"/><circle cx="421" cy="238" r="7" fill="#3BB346"/>
+<circle cx="200" cy="238" r="7" fill="#3370FF"/><circle cx="421" cy="238" r="7" fill="#3BB346"/>
 <rect x="24" y="288" width="439" height="104" rx="6" fill="#FFFFFF" stroke="#E6E8EA"/>
 <text x="40" y="316" font-size="15" font-weight="650" fill="#1C1F23">Semantic palette</text>
-<rect x="40" y="336" width="38" height="30" rx="4" fill="#0064FA"/>
-<rect x="90" y="336" width="38" height="30" rx="4" fill="#004FB3"/>
-<rect x="140" y="336" width="38" height="30" rx="4" fill="#5769FF"/>
+<rect x="40" y="336" width="38" height="30" rx="4" fill="#3370FF"/>
+<rect x="90" y="336" width="38" height="30" rx="4" fill="#1456D9"/>
+<rect x="140" y="336" width="38" height="30" rx="4" fill="#5B8CFF"/>
 <rect x="190" y="336" width="38" height="30" rx="4" fill="#3BB346"/>
 <rect x="240" y="336" width="38" height="30" rx="4" fill="#FC8800"/>
 <rect x="290" y="336" width="38" height="30" rx="4" fill="#F93920"/>
 <rect x="340" y="336" width="38" height="30" rx="4" fill="#8ED4E7"/>
 <text x="40" y="382" font-size="12" fill="#555B61">structure · information · status · exception</text>
-<rect x="24" y="410" width="439" height="42" rx="6" fill="#EAF5FF"/>
-<text x="40" y="436" font-size="13" font-weight="650" fill="#004FB3">review-dashboard  ·  stage-report</text>
+<rect x="24" y="410" width="439" height="42" rx="6" fill="#EEF3FF"/>
+<text x="40" y="436" font-size="13" font-weight="650" fill="#1456D9">review-dashboard  ·  stage-report</text>
 </g>
 <g transform="translate(579 150)">
 <rect width="487" height="480" rx="6" fill="#F5F7FA" stroke="#D9E1F2" stroke-width="2"/>
